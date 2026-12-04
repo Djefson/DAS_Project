@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "building_footprint",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "element": "way", "id": 87805362, "building": "apartments", "height": "31.5", "roof:height": "5", "roof:shape": "gabled", "start_date": "1962", "addr:city": null, "addr:country": null, "addr:housenumber": null, "addr:postcode": null, "addr:street": null, "alt_name": null, "amenity": null, "denomination": null, "email": null, "name": null, "name:en": null, "operator": null, "phone": null, "religion": null, "website": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 12.9049751, 57.721573299999989 ], [ 12.9049391, 57.721610199999986 ], [ 12.9048123, 57.721575199999975 ], [ 12.9047488, 57.7216401 ], [ 12.9048172, 57.721659399999972 ], [ 12.9047475, 57.7217306 ], [ 12.904871, 57.721765 ], [ 12.9049016, 57.721732799999984 ], [ 12.9050409, 57.721771899999986 ], [ 12.905179, 57.7216311 ], [ 12.9049751, 57.721573299999989 ] ] ] } }
+]
+}

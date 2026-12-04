@@ -8,3 +8,40 @@ __pycache__/
 **/eplusout.*
 **/eplusout/
 **/EnergyPlus-*.app/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Large OpenStreetMap extracts
+*.osm.pbf
+
+# EnergyPlus generated simulation outputs
+eplusout.err
+eplusout.audit
+eplusout.bnd
+eplusout.dbg
+eplusout.dxf
+eplusout.eio
+eplusout.end
+eplusout.eso
+eplusout.mdd
+eplusout.mtd
+eplusout.mtr
+eplusout.rdd
+eplusout.shd
+eplusout.sql
+eplusout.csv
+
+# Generated temporary files
+.DS_Store
+*.tmp
+*.bak
+*.log
+
+# Generated visualization and temporary simulation directories
+visualizations/energyplus_results/

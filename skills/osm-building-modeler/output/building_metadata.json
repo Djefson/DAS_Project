@@ -1,0 +1,165 @@
+{
+    "project": "OSM to EnergyPlus Building Model",
+    "target_address": "Fjällgatan 32, Borås, Sweden",
+    "energyplus_version": "26.1",
+    "coordinates": {
+        "latitude": 57.7215884,
+        "longitude": 12.9050223
+    },
+    "weather_station": {
+        "name": "Dalsjöfors",
+        "latitude": 57.717,
+        "longitude": 13.083,
+        "timezone": 1.0,
+        "elevation_m": 259.0,
+        "source": "/Users/josephnishimwe/Desktop/DAS_Project/skills/eppd-modeler/export/SWE_VG_Dalsjofors.025361_TMYx.2011-2025.epw"
+    },
+    "osm_tags": {
+        "building": "apartments",
+        "height": "31.5",
+        "start_date": "1962",
+        "osm_type": "way",
+        "footprint_area_m2": 365.6603416944791,
+        "_distance": 0.0,
+        "_area": 365.660341698987
+    },
+    "footprint": {
+        "footprint_area_m2": 365.660341698987,
+        "footprint_perimeter_m": 87.99239042821485,
+        "width_m": 25.58747729967581,
+        "depth_m": 21.982243441045284,
+        "vertex_count": 10,
+        "source_crs": "EPSG:32633",
+        "geometry_type": "Polygon",
+        "local_coordinates_m": [
+            [
+                13.24624906887766,
+                0.0
+            ],
+            [
+                25.58747729967581,
+                6.057400933466852
+            ],
+            [
+                17.84825234953314,
+                21.982243441045284
+            ],
+            [
+                9.418358411290683,
+                17.887121012434363
+            ],
+            [
+                7.706974393804558,
+                21.5272202109918
+            ],
+            [
+                0.2341377908596769,
+                17.926107698120177
+            ],
+            [
+                4.139666238683276,
+                9.873433004133403
+            ],
+            [
+                0.0,
+                7.851405301131308
+            ],
+            [
+                3.5580153866903856,
+                0.5113166971132159
+            ],
+            [
+                11.22946064977441,
+                4.17313539236784
+            ]
+        ]
+    },
+    "building_estimates": {
+        "osm_height_m": 31.5,
+        "osm_building_levels": null,
+        "osm_roof_levels": 0,
+        "estimated_total_height_m": 31.5,
+        "estimated_floor_count": 10,
+        "estimated_floor_height_m": 3.15,
+        "height_source": "OSM height tag",
+        "floor_count_source": "Estimated from OSM height / floor height"
+    },
+    "osm_geometry_workflow": {
+        "address_geocoding": "Implemented with OSMnx geocode",
+        "nearby_building_query_radius_m": 30,
+        "live_osmnx_query_enabled": false,
+        "building_selection": "Verified OSM ID 87805362; projected-distance check to geocoded address",
+        "metric_projection": "Local UTM CRS selected from target longitude",
+        "height_and_floor_estimation": "OSM building:levels and height tags with documented fallback",
+        "footprint_extrusion": "Native IDF surface generation; one thermal zone per estimated floor",
+        "surface_matching": "Explicit reciprocal Surface boundary references for inter-floor pairs",
+        "geomeppy": "Not used; native IDF generation already creates the building surfaces and adjacency references",
+        "idf_output": "/Users/josephnishimwe/Desktop/DAS_Project/skills/osm-building-modeler/output/Swedish_Apartment_Building.idf"
+    },
+    "geometry": {
+        "external_wall_count": 100,
+        "ground_floor_count": 1,
+        "inter_floor_surface_count": 18,
+        "roof_count": 1,
+        "window_count": 100,
+        "total_surface_count": 120
+    },
+    "confirmed_system_information": {
+        "heating_emitters": "Water-based radiators",
+        "heat_source": "District heating",
+        "source": "User-provided information"
+    },
+    "provisional_assumptions": {
+        "district_heating_supply_temperature_C": 70.0,
+        "district_heating_return_temperature_target_C": 40.0,
+        "return_temperature_note": "Target only; actual return is calculated by EnergyPlus and is not fixed at 40 C",
+        "zone_heating_setpoint_C": 21.0,
+        "zone_heating_setback_C": 18.0,
+        "window_to_wall_ratio_target": 0.2,
+        "glazing_U_value_W_m2K": 1.6,
+        "glazing_SHGC": 0.55,
+        "infiltration_ACH": 0.3,
+        "outdoor_air_L_s_person": 7.0,
+        "outdoor_air_L_s_m2": 0.3,
+        "lighting_power_density_W_m2": 5.0,
+        "equipment_power_density_W_m2": 4.0,
+        "occupancy_density_persons_m2": 0.03,
+        "radiator_UA_W_K": 250.0,
+        "radiator_design_capacity_W_per_zone": 8000.0,
+        "radiator_maximum_water_flow_m3_s_per_zone": 0.00012,
+        "district_heating_nominal_capacity_W": 100000.0,
+        "district_heating_pump_design_flow_m3_s": 0.0012,
+        "construction_layers": "Generic assumed assemblies; not verified as-built construction",
+        "window_geometry": "One centered window per sufficiently long exterior wall segment and floor; not surveyed"
+    },
+    "model_status": {
+        "osm_building_identification": "Implemented - OSM ID 87805362; address/footprint distance is checked",
+        "nearby_osm_building_query": "Optional OSMnx 30 m live query; disabled by default, local OSM extract is fallback",
+        "metric_projection": "Implemented - local UTM CRS",
+        "footprint_extraction": "Implemented from local OSM GeoJSON",
+        "footprint_extrusion": "Implemented by native IDF surface generation; geomeppy is not required",
+        "interior_surface_matching": "Implemented using reciprocal EnergyPlus Surface boundary references",
+        "10_thermal_zones": "Implemented when OSM-derived floor estimate is 10",
+        "exterior_walls": "Implemented with layered assumed construction",
+        "roof_and_ground_floor": "Implemented with layered assumed constructions",
+        "windows": "Generated as FenestrationSurface:Detailed assumptions",
+        "occupancy": "People objects and schedules generated",
+        "lighting": "Lights objects and schedules generated",
+        "equipment": "ElectricEquipment objects and schedules generated",
+        "heating": "Hydronic convective water baseboards generated per zone",
+        "ventilation": "Zone ventilation outdoor-air design flow generated",
+        "infiltration": "Zone infiltration design flow generated",
+        "district_heating": "DistrictHeating:Water source and PlantLoop topology generated; EnergyPlus validation required",
+        "hourly_outputs": "Zone, baseboard, district-heating and facility meters requested",
+        "calibration": "Pending measured-data calibration"
+    },
+    "limitations": [
+        "OSM does not establish actual construction, glazing, occupancy, ventilation or radiator sizing.",
+        "Floor count is estimated from OSM height where building:levels is absent.",
+        "The building is simplified to one thermal zone per floor.",
+        "Window geometry is algorithmic and must be replaced by measured window geometry.",
+        "The 70/40 C temperatures are provisional design assumptions, not measured operating data.",
+        "The plant loop and all IDF objects must be validated with the installed EnergyPlus 26.1 executable.",
+        "No claim of ASHRAE Guideline 14 compliance or calibration is made by this generator."
+    ]
+}

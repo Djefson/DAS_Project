@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "fjallgatan32-target-building",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "addr:city": null, "addr:country": null, "addr:housenumber": null, "addr:postcode": null, "addr:street": null, "email": null, "name": null, "opening_hours": null, "operator": null, "phone": null, "visible": true, "website": null, "building": "apartments", "amenity": null, "building:levels": null, "height": "31.5", "start_date": "1962", "id": 87805362, "timestamp": 1788437793, "version": 9, "tags": { "roof:height": "5", "roof:shape": "gabled" }, "osm_type": "way", "footprint_area_m2": 365.66034169447909 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 12.9049751, 57.7215733 ], [ 12.905179, 57.7216311 ], [ 12.9050409, 57.7217719 ], [ 12.9049016, 57.7217328 ], [ 12.904871, 57.721765 ], [ 12.9047475, 57.7217306 ], [ 12.9048172, 57.7216594 ], [ 12.9047488, 57.7216401 ], [ 12.9048123, 57.7215752 ], [ 12.9049391, 57.7216102 ], [ 12.9049751, 57.7215733 ] ] ] } }
+]
+}

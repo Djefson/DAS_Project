@@ -1,0 +1,4 @@
+scenario,label,annual_district_heating_kWh,average_hourly_demand_kW,peak_hourly_average_demand_kW,peak_timestamp_reference_calendar
+baseline,Baseline,9065.275051306136,1.0348487501491024,3.5002697379456307,2011-01-06 03:00:00
+lpd_reduced,Lighting -20%,9162.922182517772,1.0459956829358188,3.5054616547206408,2011-01-06 03:00:00
+epd_1wsf,Equipment 1 W/sqft,8811.19049236891,1.0058436635124328,3.486248551094365,2011-01-06 03:00:00

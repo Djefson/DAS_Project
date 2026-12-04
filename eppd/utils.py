@@ -255,7 +255,7 @@ def get_batch_eso(cases):
 
     for case_name in cases:
         eso_path = Path(case_name + ".eso")
-        intdat = read_eso(eso_path).data
+        intdat = read_eso(eso_path)
         setattr(eso, case_name, intdat)
         eso.esosum[case_name] = intdat.sum().groupby(level=0).sum()
     return eso

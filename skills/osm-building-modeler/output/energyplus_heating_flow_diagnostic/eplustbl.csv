@@ -1,0 +1,2653 @@
+Program Version:,EnergyPlus, Version 26.1.0-6f2e40d102, YMD=2026.11.27 13:00
+Tabular Output Report in Format: ,Comma
+
+Building:,OSM_Swedish_Building
+Environment:,ANNUAL_SIMULATION ** Dalsjofors VG SWE SRC-TMYx WMO#=025361
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Annual Building Utility Performance Summary
+FOR:,Entire Facility
+Values gathered over      8760.00 hours
+
+Site and Source Energy
+
+,,Total Energy [GJ],Energy Per Total Building Area [MJ/m2],Energy Per Conditioned Building Area [MJ/m2]
+,Total Site Energy,475.54,130.05,130.05
+,Net Site Energy,475.54,130.05,130.05
+,Total Source Energy,1506.03,411.87,411.87
+,Net Source Energy,1506.03,411.87,411.87
+
+
+Site to Source Energy Conversion Factors
+
+,,Site=>Source Conversion Factor
+,Electricity,3.167
+,Natural Gas,1.084
+,District Cooling,1.056
+,District Heating Water,3.613
+,District Heating Steam,1.200
+,Gasoline,1.050
+,Diesel,1.050
+,Coal,1.050
+,Fuel Oil No 1,1.050
+,Fuel Oil No 2,1.050
+,Propane,1.050
+,Other Fuel 1,1.000
+,Other Fuel 2,1.000
+
+
+Building Area
+
+,,Area [m2]
+,Total Building Area,3656.61
+,Net Conditioned Building Area,3656.61
+,Unconditioned Building Area,0.00
+
+
+End Uses
+
+,,Electricity [GJ],Natural Gas [GJ],Gasoline [GJ],Diesel [GJ],Coal [GJ],Fuel Oil No 1 [GJ],Fuel Oil No 2 [GJ],Propane [GJ],Other Fuel 1 [GJ],Other Fuel 2 [GJ],District Cooling [GJ],District Heating Water [GJ],District Heating Steam [GJ],Water [m3]
+,Heating,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Cooling,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Lighting,244.75,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Lighting,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Equipment,230.63,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Equipment,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Fans,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Pumps,0.16,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Rejection,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Humidification,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Recovery,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Water Systems,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Refrigeration,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Generators,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,,,,,,,,,,,,,,,
+,Total End Uses,475.54,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+End Uses By Subcategory
+
+,,Subcategory,Electricity [GJ],Natural Gas [GJ],Gasoline [GJ],Diesel [GJ],Coal [GJ],Fuel Oil No 1 [GJ],Fuel Oil No 2 [GJ],Propane [GJ],Other Fuel 1 [GJ],Other Fuel 2 [GJ],District Cooling [GJ],District Heating Water [GJ],District Heating Steam [GJ],Water [m3]
+,Heating,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Cooling,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Lighting,General,244.75,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Lighting,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Equipment,Plug Loads,230.63,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Equipment,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Fans,Ventilation (simple),0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Pumps,General,0.16,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Rejection,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Humidification,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Recovery,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Water Systems,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Refrigeration,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Generators,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+End Uses By Space Type
+
+,,Space Type,Electricity [GJ],Natural Gas [GJ],Gasoline [GJ],Diesel [GJ],Coal [GJ],Fuel Oil No 1 [GJ],Fuel Oil No 2 [GJ],Propane [GJ],Other Fuel 1 [GJ],Other Fuel 2 [GJ],District Cooling [GJ],District Heating Water [GJ],District Heating Steam [GJ],Water [m3]
+,Heating,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Cooling,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Lighting,GENERAL,244.75,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Lighting,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Equipment,GENERAL,230.63,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Equipment,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Fans,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Pumps,Unassigned,0.16,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Rejection,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Humidification,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Recovery,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Water Systems,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Refrigeration,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Generators,Unassigned,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+Normalized Metrics
+Utility Use Per Conditioned Floor Area
+
+,,Electricity Intensity [MJ/m2],Natural Gas Intensity [MJ/m2],Gasoline Intensity [MJ/m2],Diesel Intensity [MJ/m2],Coal Intensity [MJ/m2],Fuel Oil No 1 Intensity [MJ/m2],Fuel Oil No 2 Intensity [MJ/m2],Propane Intensity [MJ/m2],Other Fuel 1 Intensity [MJ/m2],Other Fuel 2 Intensity [MJ/m2],District Cooling Intensity [MJ/m2],District Heating Water Intensity [MJ/m2],District Heating Steam Intensity [MJ/m2],Water Intensity [m3/m2]
+,Lighting,66.93,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,HVAC,0.04,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Other,63.07,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Total,130.05,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+Utility Use Per Total Floor Area
+
+,,Electricity Intensity [MJ/m2],Natural Gas Intensity [MJ/m2],Gasoline Intensity [MJ/m2],Diesel Intensity [MJ/m2],Coal Intensity [MJ/m2],Fuel Oil No 1 Intensity [MJ/m2],Fuel Oil No 2 Intensity [MJ/m2],Propane Intensity [MJ/m2],Other Fuel 1 Intensity [MJ/m2],Other Fuel 2 Intensity [MJ/m2],District Cooling Intensity [MJ/m2],District Heating Water Intensity [MJ/m2],District Heating Steam Intensity [MJ/m2],Water Intensity [m3/m2]
+,Lighting,66.93,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,
+,HVAC,0.04,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,
+,Other,63.07,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,
+,Total,130.05,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,
+
+
+Electric Loads Satisfied
+
+,,Electricity [GJ],Percent Electricity [%]
+,Fuel-Fired Power Generation,0.000,0.00
+,High Temperature Geothermal*,0.000,0.00
+,Photovoltaic Power,0.000,0.00
+,Wind Power,0.000,0.00
+,Power Conversion,0.000,0.00
+,Net Decrease in On-Site Storage,0.000,0.00
+,Total On-Site Electric Sources,0.000,0.00
+,,,
+,Electricity Coming From Utility,475.539,100.00
+,Surplus Electricity Going To Utility,0.000,0.00
+,Net Electricity From Utility,475.539,100.00
+,,,
+,Total On-Site and Utility Electric Sources,475.539,100.00
+,Total Electricity End Uses,475.539,100.00
+
+
+On-Site Thermal Sources
+
+,,Heat [GJ],Percent Heat [%]
+,Water-Side Heat Recovery,0.00,
+,Air to Air Heat Recovery for Cooling,0.00,
+,Air to Air Heat Recovery for Heating,0.00,
+,High-Temperature Geothermal*,0.00,
+,Solar Water Thermal,0.00,
+,Solar Air Thermal,0.00,
+,Total On-Site Thermal Sources,0.00,
+
+
+Water Source Summary
+
+,,Water [m3],Percent Water [%]
+,Rainwater Collection,0.00,-
+,Condensate Collection,0.00,-
+,Groundwater Well,0.00,-
+,Total On Site Water Sources,0.00,-
+,-,-,-
+,Initial Storage,0.00,-
+,Final Storage,0.00,-
+,Change in Storage,0.00,-
+,-,-,-
+,Water Supplied by Utility,0.00,-
+,-,-,-
+,Total On Site, Change in Storage, and Utility Water Sources,0.00,-
+,Total Water End Uses,0.00,-
+
+
+Setpoint Not Met Criteria
+
+,,Degrees [deltaC]
+,Tolerance for Zone Heating Setpoint Not Met Time,0.20
+,Tolerance for Zone Cooling Setpoint Not Met Time,0.20
+
+
+Comfort and Setpoint Not Met Summary
+
+,,Facility [Hours]
+,Time Setpoint Not Met During Occupied Heating,5824.00
+,Time Setpoint Not Met During Occupied Cooling,1064.33
+,Time Not Comfortable Based on Simple ASHRAE 55-2004,6829.00
+
+
+Note 1: An asterisk (*) indicates that the feature is not yet implemented.
+----------------------------------------------------------------------------------------------------
+REPORT:,Input Verification and Results Summary
+FOR:,Entire Facility
+General
+
+,,Value
+,Program Version and Build,EnergyPlus, Version 26.1.0-6f2e40d102, YMD=2026.11.27 13:00
+,RunPeriod,ANNUAL_SIMULATION
+,Weather File,Dalsjofors VG SWE SRC-TMYx WMO#=025361
+,Latitude [deg],57.72
+,Longitude [deg],13.08
+,Elevation [m],259.00
+,Time Zone,1.00
+,North Axis Angle [deg],0.00
+,Rotation for Appendix G [deg],0.00
+,Hours Simulated [hrs],8760.00
+
+
+ENVELOPE
+Window-Wall Ratio
+
+,,Total,North (315 to 45 deg),East (45 to 135 deg),South (135 to 225 deg),West (225 to 315 deg)
+,Gross Wall Area [m2],2771.76,701.64,684.44,700.82,684.86
+,Above Ground Wall Area [m2],2771.76,701.64,684.44,700.82,684.86
+,Window Opening Area [m2],554.35,140.33,136.89,140.16,136.97
+,Gross Window-Wall Ratio [%],20.00,20.00,20.00,20.00,20.00
+,Above Ground Window-Wall Ratio [%],20.00,20.00,20.00,20.00,20.00
+
+
+Conditioned Window-Wall Ratio
+
+,,Total,North (315 to 45 deg),East (45 to 135 deg),South (135 to 225 deg),West (225 to 315 deg)
+,Gross Wall Area [m2],2771.76,701.64,684.44,700.82,684.86
+,Above Ground Wall Area [m2],2771.76,701.64,684.44,700.82,684.86
+,Window Opening Area [m2],554.35,140.33,136.89,140.16,136.97
+,Gross Window-Wall Ratio [%],20.00,20.00,20.00,20.00,20.00
+,Above Ground Window-Wall Ratio [%],20.00,20.00,20.00,20.00,20.00
+
+
+Skylight-Roof Ratio
+
+,,Total
+,Gross Roof Area [m2],365.66
+,Skylight Area [m2],0.00
+,Skylight-Roof Ratio [%],0.00
+
+
+PERFORMANCE
+Zone Summary
+
+,,Area [m2],Conditioned (Y/N),Part of Total Floor Area (Y/N),Volume [m3],Multipliers,Above Ground Gross Wall Area [m2],Underground Gross Wall Area [m2],Window Glass Area [m2],Opening Area [m2],Lighting [W/m2],People [m2 per person],Plug and Process [W/m2]
+,THERMAL_ZONE_FLOOR_1,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,THERMAL_ZONE_FLOOR_2,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,THERMAL_ZONE_FLOOR_3,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,THERMAL_ZONE_FLOOR_4,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,THERMAL_ZONE_FLOOR_5,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,THERMAL_ZONE_FLOOR_6,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,THERMAL_ZONE_FLOOR_7,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,THERMAL_ZONE_FLOOR_8,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,THERMAL_ZONE_FLOOR_9,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,THERMAL_ZONE_FLOOR_10,365.66,Yes,Yes,1151.83,1.00,277.18,0.00,55.44,55.44,5.0000,33.33,4.0000
+,Total,3656.61,,,11518.31,,2771.76,0.00,554.35,554.35,5.0000,33.33,4.0000
+,Conditioned Total,3656.61,,,11518.31,,2771.76,0.00,554.35,554.35,5.0000,33.33,4.0000
+,Unconditioned Total,0.00,,,0.00,,0.00,0.00,0.00,0.00,,,
+,Not Part of Total,0.00,,,0.00,,0.00,0.00,0.00,0.00,,,
+
+
+Space Summary
+
+,,Area [m2],Conditioned (Y/N),Part of Total Floor Area (Y/N),Multipliers,Zone Name,Space Type,Radiant/Solar Enclosure Name,Lighting [W/m2],People [m2 per person],Plug and Process [W/m2],Tags
+,THERMAL_ZONE_FLOOR_1,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_1,GENERAL,THERMAL_ZONE_FLOOR_1,5.0000,33.33,4.0000,
+,THERMAL_ZONE_FLOOR_2,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_2,GENERAL,THERMAL_ZONE_FLOOR_2,5.0000,33.33,4.0000,
+,THERMAL_ZONE_FLOOR_3,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_3,GENERAL,THERMAL_ZONE_FLOOR_3,5.0000,33.33,4.0000,
+,THERMAL_ZONE_FLOOR_4,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_4,GENERAL,THERMAL_ZONE_FLOOR_4,5.0000,33.33,4.0000,
+,THERMAL_ZONE_FLOOR_5,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_5,GENERAL,THERMAL_ZONE_FLOOR_5,5.0000,33.33,4.0000,
+,THERMAL_ZONE_FLOOR_6,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_6,GENERAL,THERMAL_ZONE_FLOOR_6,5.0000,33.33,4.0000,
+,THERMAL_ZONE_FLOOR_7,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_7,GENERAL,THERMAL_ZONE_FLOOR_7,5.0000,33.33,4.0000,
+,THERMAL_ZONE_FLOOR_8,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_8,GENERAL,THERMAL_ZONE_FLOOR_8,5.0000,33.33,4.0000,
+,THERMAL_ZONE_FLOOR_9,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_9,GENERAL,THERMAL_ZONE_FLOOR_9,5.0000,33.33,4.0000,
+,THERMAL_ZONE_FLOOR_10,365.66,Yes,Yes,1.00,THERMAL_ZONE_FLOOR_10,GENERAL,THERMAL_ZONE_FLOOR_10,5.0000,33.33,4.0000,
+,Total,3656.61,,,,,,,5.0000,33.33,4.0000,
+,Conditioned Total,3656.61,,,,,,,5.0000,33.33,4.0000,
+,Unconditioned Total,0.00,,,,,,,0.0000,0.00,0.0000,
+,Not Part of Total,0.00,,,,,,,0.0000,0.00,0.0000,
+
+
+Space Type Summary
+
+,,Total Area [m2],Conditioned Area [m2],Unconditioned Area [m2],Not Part of Total Area [m2],Lighting [W/m2],People [m2 per person],Plug and Process [W/m2]
+,GENERAL,3656.61,3656.61,0.00,0.00,5.0000,33.33,4.0000
+,Total,3656.61,3656.61,0.00,0.00,,,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Demand End Use Components Summary
+FOR:,Entire Facility
+End Uses
+
+,,Electricity [W],Natural Gas [W],Gasoline [W],Diesel [W],Coal [W],Fuel Oil No 1 [W],Fuel Oil No 2 [W],Propane [W],Other Fuel 1 [W],Other Fuel 2 [W],District Cooling [W],District Heating Water [W],District Heating Steam [W],Water [m3/s]
+,Time of Peak,02-JAN-08:19,-,-,-,-,-,-,-,-,-,-,-,-,-
+,Heating,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Cooling,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Lighting,14626.42,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Lighting,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Equipment,9507.18,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Equipment,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Fans,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Pumps,250.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Rejection,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Humidification,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Recovery,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Water Systems,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Refrigeration,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Generators,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,,,,,,,,,,,,,,,
+,Total End Uses,24383.60,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+End Uses By Subcategory
+
+,,Subcategory,Electricity [W],Natural Gas [W],Gasoline [W],Diesel [W],Coal [W],Fuel Oil No 1 [W],Fuel Oil No 2 [W],Propane [W],Other Fuel 1 [W],Other Fuel 2 [W],District Cooling [W],District Heating Water [W],District Heating Steam [W],Water [m3/s]
+,Heating,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Cooling,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Lighting,General,14626.42,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Lighting,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Equipment,Plug Loads,9507.18,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Equipment,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Fans,Ventilation (simple),0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Pumps,General,250.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Rejection,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Humidification,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Recovery,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Water Systems,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Refrigeration,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Generators,General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Source Energy End Use Components Summary
+FOR:,Entire Facility
+Values gathered over      8760.00 hours
+
+Source Energy End Use Components Summary
+
+,,Source Electricity [GJ],Source Natural Gas [GJ],Source Gasoline [GJ],Source Diesel [GJ],Source Coal [GJ],Source Fuel Oil No 1 [GJ],Source Fuel Oil No 2 [GJ],Source Propane [GJ],Source Other Fuel 1 [GJ],Source Other Fuel 2 [GJ],Source District Cooling [GJ],Source District Heating Water [GJ],Source District Heating Steam [GJ]
+,Heating,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Cooling,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Lighting,775.12,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Lighting,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Equipment,730.40,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Equipment,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Fans,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Pumps,0.51,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Rejection,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Humidification,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Recovery,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Water Systems,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Refrigeration,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Generators,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,,,,,,,,,,,,,,
+,Total Source Energy End Use Components,1506.03,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+Normalized Metrics
+Source Energy End Use Components Per Conditioned Floor Area
+
+,,Source Electricity [MJ/m2],Source Natural Gas [MJ/m2],Source Gasoline [MJ/m2],Source Diesel [MJ/m2],Source Coal [MJ/m2],Source Fuel Oil No 1 [MJ/m2],Source Fuel Oil No 2 [MJ/m2],Source Propane [MJ/m2],Source Other Fuel 1 [MJ/m2],Source Other Fuel 2 [MJ/m2],Source District Cooling [MJ/m2],Source District Heating Water [MJ/m2],Source District Heating Steam [MJ/m2]
+,Heating,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Cooling,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Lighting,211.98,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Lighting,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Equipment,199.75,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Equipment,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Fans,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Pumps,0.14,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Rejection,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Humidification,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Recovery,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Water Systems,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Refrigeration,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Generators,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,,,,,,,,,,,,,,
+,Total Source Energy End Use Components,411.87,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+Source Energy End Use Components Per Total Floor Area
+
+,,Source Electricity [MJ/m2],Source Natural Gas [MJ/m2],Source Gasoline [MJ/m2],Source Diesel [MJ/m2],Source Coal [MJ/m2],Source Fuel Oil No 1 [MJ/m2],Source Fuel Oil No 2 [MJ/m2],Source Propane [MJ/m2],Source Other Fuel 1 [MJ/m2],Source Other Fuel 2 [MJ/m2],Source District Cooling [MJ/m2],Source District Heating Water [MJ/m2],Source District Heating Steam [MJ/m2]
+,Heating,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Cooling,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Lighting,211.98,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Lighting,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Equipment,199.75,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Equipment,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Fans,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Pumps,0.14,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Rejection,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Humidification,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Recovery,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Water Systems,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Refrigeration,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Generators,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,,,,,,,,,,,,,,
+,Total Source Energy End Use Components,411.87,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Component Sizing Summary
+FOR:,Entire Facility
+PlantLoop
+
+,,Maximum Loop Flow Rate [m3/s],Plant Loop Volume [m3],Design Supply Temperature [C],Design Return Temperature [C],Sizing Option,Minimum Loop Flow Rate [m3/s]
+,DISTRICT_HEATING_LOOP,0.001200,0.144000,-999.0,-999.0,NonCoincident,0.000000
+User-Specified values were used. Design Size values were used if no User-Specified values were provided.
+
+
+DistrictHeating:Water
+
+,,User-Specified Nominal Capacity [W]
+,PURCHASED_DISTRICT_HEATING,100000.00
+User-Specified values were used. Design Size values were used if no User-Specified values were provided.
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Surface Shadowing Summary
+FOR:,Entire Facility
+Surfaces (Walls, Roofs, etc) that may be Shadowed by Other Surfaces
+
+,,Possible Shadow Receivers
+,EXTERNAL_WALL_F1_E3,EXTERNAL_WALL_F1_E4 | EXTERNAL_WALL_F2_E4 | EXTERNAL_WALL_F3_E4 | EXTERNAL_WALL_F4_E4 | EXTERNAL_WALL_F5_E4 | EXTERNAL_WALL_F6_E4 | EXTERNAL_WALL_F7_E4 | EXTERNAL_WALL_F8_E4 | EXTERNAL_WALL_F9_E4 | EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F1_E4,EXTERNAL_WALL_F1_E3 | EXTERNAL_WALL_F2_E3 | EXTERNAL_WALL_F3_E3 | EXTERNAL_WALL_F4_E3 | EXTERNAL_WALL_F5_E3 | EXTERNAL_WALL_F6_E3 | EXTERNAL_WALL_F7_E3 | EXTERNAL_WALL_F8_E3 | EXTERNAL_WALL_F9_E3 | EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F1_E6,EXTERNAL_WALL_F1_E7 | EXTERNAL_WALL_F2_E7 | EXTERNAL_WALL_F3_E7 | EXTERNAL_WALL_F4_E7 | EXTERNAL_WALL_F5_E7 | EXTERNAL_WALL_F6_E7 | EXTERNAL_WALL_F7_E7 | EXTERNAL_WALL_F8_E7 | EXTERNAL_WALL_F9_E7 | EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F1_E7,EXTERNAL_WALL_F1_E6 | EXTERNAL_WALL_F2_E6 | EXTERNAL_WALL_F3_E6 | EXTERNAL_WALL_F4_E6 | EXTERNAL_WALL_F5_E6 | EXTERNAL_WALL_F6_E6 | EXTERNAL_WALL_F7_E6 | EXTERNAL_WALL_F8_E6 | EXTERNAL_WALL_F9_E6 | EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F1_E9,EXTERNAL_WALL_F1_E10 | EXTERNAL_WALL_F2_E10 | EXTERNAL_WALL_F3_E10 | EXTERNAL_WALL_F4_E10 | EXTERNAL_WALL_F5_E10 | EXTERNAL_WALL_F6_E10 | EXTERNAL_WALL_F7_E10 | EXTERNAL_WALL_F8_E10 | EXTERNAL_WALL_F9_E10 | EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F1_E10,EXTERNAL_WALL_F1_E9 | EXTERNAL_WALL_F2_E9 | EXTERNAL_WALL_F3_E9 | EXTERNAL_WALL_F4_E9 | EXTERNAL_WALL_F5_E9 | EXTERNAL_WALL_F6_E9 | EXTERNAL_WALL_F7_E9 | EXTERNAL_WALL_F8_E9 | EXTERNAL_WALL_F9_E9 | EXTERNAL_WALL_F10_E9 |
+,EXTERNAL_WALL_F2_E3,EXTERNAL_WALL_F2_E4 | EXTERNAL_WALL_F3_E4 | EXTERNAL_WALL_F4_E4 | EXTERNAL_WALL_F5_E4 | EXTERNAL_WALL_F6_E4 | EXTERNAL_WALL_F7_E4 | EXTERNAL_WALL_F8_E4 | EXTERNAL_WALL_F9_E4 | EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F2_E4,EXTERNAL_WALL_F2_E3 | EXTERNAL_WALL_F3_E3 | EXTERNAL_WALL_F4_E3 | EXTERNAL_WALL_F5_E3 | EXTERNAL_WALL_F6_E3 | EXTERNAL_WALL_F7_E3 | EXTERNAL_WALL_F8_E3 | EXTERNAL_WALL_F9_E3 | EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F2_E6,EXTERNAL_WALL_F2_E7 | EXTERNAL_WALL_F3_E7 | EXTERNAL_WALL_F4_E7 | EXTERNAL_WALL_F5_E7 | EXTERNAL_WALL_F6_E7 | EXTERNAL_WALL_F7_E7 | EXTERNAL_WALL_F8_E7 | EXTERNAL_WALL_F9_E7 | EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F2_E7,EXTERNAL_WALL_F2_E6 | EXTERNAL_WALL_F3_E6 | EXTERNAL_WALL_F4_E6 | EXTERNAL_WALL_F5_E6 | EXTERNAL_WALL_F6_E6 | EXTERNAL_WALL_F7_E6 | EXTERNAL_WALL_F8_E6 | EXTERNAL_WALL_F9_E6 | EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F2_E9,EXTERNAL_WALL_F2_E10 | EXTERNAL_WALL_F3_E10 | EXTERNAL_WALL_F4_E10 | EXTERNAL_WALL_F5_E10 | EXTERNAL_WALL_F6_E10 | EXTERNAL_WALL_F7_E10 | EXTERNAL_WALL_F8_E10 | EXTERNAL_WALL_F9_E10 | EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F2_E10,EXTERNAL_WALL_F2_E9 | EXTERNAL_WALL_F3_E9 | EXTERNAL_WALL_F4_E9 | EXTERNAL_WALL_F5_E9 | EXTERNAL_WALL_F6_E9 | EXTERNAL_WALL_F7_E9 | EXTERNAL_WALL_F8_E9 | EXTERNAL_WALL_F9_E9 | EXTERNAL_WALL_F10_E9 |
+,EXTERNAL_WALL_F3_E3,EXTERNAL_WALL_F3_E4 | EXTERNAL_WALL_F4_E4 | EXTERNAL_WALL_F5_E4 | EXTERNAL_WALL_F6_E4 | EXTERNAL_WALL_F7_E4 | EXTERNAL_WALL_F8_E4 | EXTERNAL_WALL_F9_E4 | EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F3_E4,EXTERNAL_WALL_F3_E3 | EXTERNAL_WALL_F4_E3 | EXTERNAL_WALL_F5_E3 | EXTERNAL_WALL_F6_E3 | EXTERNAL_WALL_F7_E3 | EXTERNAL_WALL_F8_E3 | EXTERNAL_WALL_F9_E3 | EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F3_E6,EXTERNAL_WALL_F3_E7 | EXTERNAL_WALL_F4_E7 | EXTERNAL_WALL_F5_E7 | EXTERNAL_WALL_F6_E7 | EXTERNAL_WALL_F7_E7 | EXTERNAL_WALL_F8_E7 | EXTERNAL_WALL_F9_E7 | EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F3_E7,EXTERNAL_WALL_F3_E6 | EXTERNAL_WALL_F4_E6 | EXTERNAL_WALL_F5_E6 | EXTERNAL_WALL_F6_E6 | EXTERNAL_WALL_F7_E6 | EXTERNAL_WALL_F8_E6 | EXTERNAL_WALL_F9_E6 | EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F3_E9,EXTERNAL_WALL_F3_E10 | EXTERNAL_WALL_F4_E10 | EXTERNAL_WALL_F5_E10 | EXTERNAL_WALL_F6_E10 | EXTERNAL_WALL_F7_E10 | EXTERNAL_WALL_F8_E10 | EXTERNAL_WALL_F9_E10 | EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F3_E10,EXTERNAL_WALL_F3_E9 | EXTERNAL_WALL_F4_E9 | EXTERNAL_WALL_F5_E9 | EXTERNAL_WALL_F6_E9 | EXTERNAL_WALL_F7_E9 | EXTERNAL_WALL_F8_E9 | EXTERNAL_WALL_F9_E9 | EXTERNAL_WALL_F10_E9 |
+,EXTERNAL_WALL_F4_E3,EXTERNAL_WALL_F4_E4 | EXTERNAL_WALL_F5_E4 | EXTERNAL_WALL_F6_E4 | EXTERNAL_WALL_F7_E4 | EXTERNAL_WALL_F8_E4 | EXTERNAL_WALL_F9_E4 | EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F4_E4,EXTERNAL_WALL_F4_E3 | EXTERNAL_WALL_F5_E3 | EXTERNAL_WALL_F6_E3 | EXTERNAL_WALL_F7_E3 | EXTERNAL_WALL_F8_E3 | EXTERNAL_WALL_F9_E3 | EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F4_E6,EXTERNAL_WALL_F4_E7 | EXTERNAL_WALL_F5_E7 | EXTERNAL_WALL_F6_E7 | EXTERNAL_WALL_F7_E7 | EXTERNAL_WALL_F8_E7 | EXTERNAL_WALL_F9_E7 | EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F4_E7,EXTERNAL_WALL_F4_E6 | EXTERNAL_WALL_F5_E6 | EXTERNAL_WALL_F6_E6 | EXTERNAL_WALL_F7_E6 | EXTERNAL_WALL_F8_E6 | EXTERNAL_WALL_F9_E6 | EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F4_E9,EXTERNAL_WALL_F4_E10 | EXTERNAL_WALL_F5_E10 | EXTERNAL_WALL_F6_E10 | EXTERNAL_WALL_F7_E10 | EXTERNAL_WALL_F8_E10 | EXTERNAL_WALL_F9_E10 | EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F4_E10,EXTERNAL_WALL_F4_E9 | EXTERNAL_WALL_F5_E9 | EXTERNAL_WALL_F6_E9 | EXTERNAL_WALL_F7_E9 | EXTERNAL_WALL_F8_E9 | EXTERNAL_WALL_F9_E9 | EXTERNAL_WALL_F10_E9 |
+,EXTERNAL_WALL_F5_E3,EXTERNAL_WALL_F5_E4 | EXTERNAL_WALL_F6_E4 | EXTERNAL_WALL_F7_E4 | EXTERNAL_WALL_F8_E4 | EXTERNAL_WALL_F9_E4 | EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F5_E4,EXTERNAL_WALL_F5_E3 | EXTERNAL_WALL_F6_E3 | EXTERNAL_WALL_F7_E3 | EXTERNAL_WALL_F8_E3 | EXTERNAL_WALL_F9_E3 | EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F5_E6,EXTERNAL_WALL_F5_E7 | EXTERNAL_WALL_F6_E7 | EXTERNAL_WALL_F7_E7 | EXTERNAL_WALL_F8_E7 | EXTERNAL_WALL_F9_E7 | EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F5_E7,EXTERNAL_WALL_F5_E6 | EXTERNAL_WALL_F6_E6 | EXTERNAL_WALL_F7_E6 | EXTERNAL_WALL_F8_E6 | EXTERNAL_WALL_F9_E6 | EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F5_E9,EXTERNAL_WALL_F5_E10 | EXTERNAL_WALL_F6_E10 | EXTERNAL_WALL_F7_E10 | EXTERNAL_WALL_F8_E10 | EXTERNAL_WALL_F9_E10 | EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F5_E10,EXTERNAL_WALL_F5_E9 | EXTERNAL_WALL_F6_E9 | EXTERNAL_WALL_F7_E9 | EXTERNAL_WALL_F8_E9 | EXTERNAL_WALL_F9_E9 | EXTERNAL_WALL_F10_E9 |
+,EXTERNAL_WALL_F6_E3,EXTERNAL_WALL_F6_E4 | EXTERNAL_WALL_F7_E4 | EXTERNAL_WALL_F8_E4 | EXTERNAL_WALL_F9_E4 | EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F6_E4,EXTERNAL_WALL_F6_E3 | EXTERNAL_WALL_F7_E3 | EXTERNAL_WALL_F8_E3 | EXTERNAL_WALL_F9_E3 | EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F6_E6,EXTERNAL_WALL_F6_E7 | EXTERNAL_WALL_F7_E7 | EXTERNAL_WALL_F8_E7 | EXTERNAL_WALL_F9_E7 | EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F6_E7,EXTERNAL_WALL_F6_E6 | EXTERNAL_WALL_F7_E6 | EXTERNAL_WALL_F8_E6 | EXTERNAL_WALL_F9_E6 | EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F6_E9,EXTERNAL_WALL_F6_E10 | EXTERNAL_WALL_F7_E10 | EXTERNAL_WALL_F8_E10 | EXTERNAL_WALL_F9_E10 | EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F6_E10,EXTERNAL_WALL_F6_E9 | EXTERNAL_WALL_F7_E9 | EXTERNAL_WALL_F8_E9 | EXTERNAL_WALL_F9_E9 | EXTERNAL_WALL_F10_E9 |
+,EXTERNAL_WALL_F7_E3,EXTERNAL_WALL_F7_E4 | EXTERNAL_WALL_F8_E4 | EXTERNAL_WALL_F9_E4 | EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F7_E4,EXTERNAL_WALL_F7_E3 | EXTERNAL_WALL_F8_E3 | EXTERNAL_WALL_F9_E3 | EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F7_E6,EXTERNAL_WALL_F7_E7 | EXTERNAL_WALL_F8_E7 | EXTERNAL_WALL_F9_E7 | EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F7_E7,EXTERNAL_WALL_F7_E6 | EXTERNAL_WALL_F8_E6 | EXTERNAL_WALL_F9_E6 | EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F7_E9,EXTERNAL_WALL_F7_E10 | EXTERNAL_WALL_F8_E10 | EXTERNAL_WALL_F9_E10 | EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F7_E10,EXTERNAL_WALL_F7_E9 | EXTERNAL_WALL_F8_E9 | EXTERNAL_WALL_F9_E9 | EXTERNAL_WALL_F10_E9 |
+,EXTERNAL_WALL_F8_E3,EXTERNAL_WALL_F8_E4 | EXTERNAL_WALL_F9_E4 | EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F8_E4,EXTERNAL_WALL_F8_E3 | EXTERNAL_WALL_F9_E3 | EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F8_E6,EXTERNAL_WALL_F8_E7 | EXTERNAL_WALL_F9_E7 | EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F8_E7,EXTERNAL_WALL_F8_E6 | EXTERNAL_WALL_F9_E6 | EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F8_E9,EXTERNAL_WALL_F8_E10 | EXTERNAL_WALL_F9_E10 | EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F8_E10,EXTERNAL_WALL_F8_E9 | EXTERNAL_WALL_F9_E9 | EXTERNAL_WALL_F10_E9 |
+,EXTERNAL_WALL_F9_E3,EXTERNAL_WALL_F9_E4 | EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F9_E4,EXTERNAL_WALL_F9_E3 | EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F9_E6,EXTERNAL_WALL_F9_E7 | EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F9_E7,EXTERNAL_WALL_F9_E6 | EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F9_E9,EXTERNAL_WALL_F9_E10 | EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F9_E10,EXTERNAL_WALL_F9_E9 | EXTERNAL_WALL_F10_E9 |
+,EXTERNAL_WALL_F10_E3,EXTERNAL_WALL_F10_E4 |
+,EXTERNAL_WALL_F10_E4,EXTERNAL_WALL_F10_E3 |
+,EXTERNAL_WALL_F10_E6,EXTERNAL_WALL_F10_E7 |
+,EXTERNAL_WALL_F10_E7,EXTERNAL_WALL_F10_E6 |
+,EXTERNAL_WALL_F10_E9,EXTERNAL_WALL_F10_E10 |
+,EXTERNAL_WALL_F10_E10,EXTERNAL_WALL_F10_E9 |
+
+
+Subsurfaces (Windows and Doors) that may be Shadowed by Surfaces
+
+,,Possible Shadow Receivers
+,EXTERNAL_WALL_F1_E1,WINDOW_F1_E1 |
+,EXTERNAL_WALL_F1_E2,WINDOW_F1_E2 |
+,EXTERNAL_WALL_F1_E3,WINDOW_F1_E3 |
+,EXTERNAL_WALL_F1_E4,WINDOW_F1_E4 |
+,EXTERNAL_WALL_F1_E5,WINDOW_F1_E5 |
+,EXTERNAL_WALL_F1_E6,WINDOW_F1_E6 |
+,EXTERNAL_WALL_F1_E7,WINDOW_F1_E7 |
+,EXTERNAL_WALL_F1_E8,WINDOW_F1_E8 |
+,EXTERNAL_WALL_F1_E9,WINDOW_F1_E9 |
+,EXTERNAL_WALL_F1_E10,WINDOW_F1_E10 |
+,EXTERNAL_WALL_F2_E1,WINDOW_F2_E1 |
+,EXTERNAL_WALL_F2_E2,WINDOW_F2_E2 |
+,EXTERNAL_WALL_F2_E3,WINDOW_F2_E3 |
+,EXTERNAL_WALL_F2_E4,WINDOW_F2_E4 |
+,EXTERNAL_WALL_F2_E5,WINDOW_F2_E5 |
+,EXTERNAL_WALL_F2_E6,WINDOW_F2_E6 |
+,EXTERNAL_WALL_F2_E7,WINDOW_F2_E7 |
+,EXTERNAL_WALL_F2_E8,WINDOW_F2_E8 |
+,EXTERNAL_WALL_F2_E9,WINDOW_F2_E9 |
+,EXTERNAL_WALL_F2_E10,WINDOW_F2_E10 |
+,EXTERNAL_WALL_F3_E1,WINDOW_F3_E1 |
+,EXTERNAL_WALL_F3_E2,WINDOW_F3_E2 |
+,EXTERNAL_WALL_F3_E3,WINDOW_F3_E3 |
+,EXTERNAL_WALL_F3_E4,WINDOW_F3_E4 |
+,EXTERNAL_WALL_F3_E5,WINDOW_F3_E5 |
+,EXTERNAL_WALL_F3_E6,WINDOW_F3_E6 |
+,EXTERNAL_WALL_F3_E7,WINDOW_F3_E7 |
+,EXTERNAL_WALL_F3_E8,WINDOW_F3_E8 |
+,EXTERNAL_WALL_F3_E9,WINDOW_F3_E9 |
+,EXTERNAL_WALL_F3_E10,WINDOW_F3_E10 |
+,EXTERNAL_WALL_F4_E1,WINDOW_F4_E1 |
+,EXTERNAL_WALL_F4_E2,WINDOW_F4_E2 |
+,EXTERNAL_WALL_F4_E3,WINDOW_F4_E3 |
+,EXTERNAL_WALL_F4_E4,WINDOW_F4_E4 |
+,EXTERNAL_WALL_F4_E5,WINDOW_F4_E5 |
+,EXTERNAL_WALL_F4_E6,WINDOW_F4_E6 |
+,EXTERNAL_WALL_F4_E7,WINDOW_F4_E7 |
+,EXTERNAL_WALL_F4_E8,WINDOW_F4_E8 |
+,EXTERNAL_WALL_F4_E9,WINDOW_F4_E9 |
+,EXTERNAL_WALL_F4_E10,WINDOW_F4_E10 |
+,EXTERNAL_WALL_F5_E1,WINDOW_F5_E1 |
+,EXTERNAL_WALL_F5_E2,WINDOW_F5_E2 |
+,EXTERNAL_WALL_F5_E3,WINDOW_F5_E3 |
+,EXTERNAL_WALL_F5_E4,WINDOW_F5_E4 |
+,EXTERNAL_WALL_F5_E5,WINDOW_F5_E5 |
+,EXTERNAL_WALL_F5_E6,WINDOW_F5_E6 |
+,EXTERNAL_WALL_F5_E7,WINDOW_F5_E7 |
+,EXTERNAL_WALL_F5_E8,WINDOW_F5_E8 |
+,EXTERNAL_WALL_F5_E9,WINDOW_F5_E9 |
+,EXTERNAL_WALL_F5_E10,WINDOW_F5_E10 |
+,EXTERNAL_WALL_F6_E1,WINDOW_F6_E1 |
+,EXTERNAL_WALL_F6_E2,WINDOW_F6_E2 |
+,EXTERNAL_WALL_F6_E3,WINDOW_F6_E3 |
+,EXTERNAL_WALL_F6_E4,WINDOW_F6_E4 |
+,EXTERNAL_WALL_F6_E5,WINDOW_F6_E5 |
+,EXTERNAL_WALL_F6_E6,WINDOW_F6_E6 |
+,EXTERNAL_WALL_F6_E7,WINDOW_F6_E7 |
+,EXTERNAL_WALL_F6_E8,WINDOW_F6_E8 |
+,EXTERNAL_WALL_F6_E9,WINDOW_F6_E9 |
+,EXTERNAL_WALL_F6_E10,WINDOW_F6_E10 |
+,EXTERNAL_WALL_F7_E1,WINDOW_F7_E1 |
+,EXTERNAL_WALL_F7_E2,WINDOW_F7_E2 |
+,EXTERNAL_WALL_F7_E3,WINDOW_F7_E3 |
+,EXTERNAL_WALL_F7_E4,WINDOW_F7_E4 |
+,EXTERNAL_WALL_F7_E5,WINDOW_F7_E5 |
+,EXTERNAL_WALL_F7_E6,WINDOW_F7_E6 |
+,EXTERNAL_WALL_F7_E7,WINDOW_F7_E7 |
+,EXTERNAL_WALL_F7_E8,WINDOW_F7_E8 |
+,EXTERNAL_WALL_F7_E9,WINDOW_F7_E9 |
+,EXTERNAL_WALL_F7_E10,WINDOW_F7_E10 |
+,EXTERNAL_WALL_F8_E1,WINDOW_F8_E1 |
+,EXTERNAL_WALL_F8_E2,WINDOW_F8_E2 |
+,EXTERNAL_WALL_F8_E3,WINDOW_F8_E3 |
+,EXTERNAL_WALL_F8_E4,WINDOW_F8_E4 |
+,EXTERNAL_WALL_F8_E5,WINDOW_F8_E5 |
+,EXTERNAL_WALL_F8_E6,WINDOW_F8_E6 |
+,EXTERNAL_WALL_F8_E7,WINDOW_F8_E7 |
+,EXTERNAL_WALL_F8_E8,WINDOW_F8_E8 |
+,EXTERNAL_WALL_F8_E9,WINDOW_F8_E9 |
+,EXTERNAL_WALL_F8_E10,WINDOW_F8_E10 |
+,EXTERNAL_WALL_F9_E1,WINDOW_F9_E1 |
+,EXTERNAL_WALL_F9_E2,WINDOW_F9_E2 |
+,EXTERNAL_WALL_F9_E3,WINDOW_F9_E3 |
+,EXTERNAL_WALL_F9_E4,WINDOW_F9_E4 |
+,EXTERNAL_WALL_F9_E5,WINDOW_F9_E5 |
+,EXTERNAL_WALL_F9_E6,WINDOW_F9_E6 |
+,EXTERNAL_WALL_F9_E7,WINDOW_F9_E7 |
+,EXTERNAL_WALL_F9_E8,WINDOW_F9_E8 |
+,EXTERNAL_WALL_F9_E9,WINDOW_F9_E9 |
+,EXTERNAL_WALL_F9_E10,WINDOW_F9_E10 |
+,EXTERNAL_WALL_F10_E1,WINDOW_F10_E1 |
+,EXTERNAL_WALL_F10_E2,WINDOW_F10_E2 |
+,EXTERNAL_WALL_F10_E3,WINDOW_F10_E3 |
+,EXTERNAL_WALL_F10_E4,WINDOW_F10_E4 |
+,EXTERNAL_WALL_F10_E5,WINDOW_F10_E5 |
+,EXTERNAL_WALL_F10_E6,WINDOW_F10_E6 |
+,EXTERNAL_WALL_F10_E7,WINDOW_F10_E7 |
+,EXTERNAL_WALL_F10_E8,WINDOW_F10_E8 |
+,EXTERNAL_WALL_F10_E9,WINDOW_F10_E9 |
+,EXTERNAL_WALL_F10_E10,WINDOW_F10_E10 |
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Adaptive Comfort Summary
+FOR:,Entire Facility
+Time Not Meeting the Adaptive Comfort Models during Occupied Hours
+
+,,ASHRAE55 90% Acceptability Limits [Hours],ASHRAE55 80% Acceptability Limits  [Hours],CEN15251 Category I Acceptability Limits [Hours],CEN15251 Category II Acceptability Limits [Hours],CEN15251 Category III Acceptability Limits [Hours]
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Initialization Summary
+FOR:,Entire Facility
+Version
+
+,,Version ID
+,1,26.1
+
+
+Timesteps per Hour
+
+,,#TimeSteps,Minutes per TimeStep {minutes}
+,1,6,10
+
+
+System Convergence Limits
+
+,,Minimum System TimeStep {minutes},Max HVAC Iterations,Minimum Plant Iterations,Maximum Plant Iterations
+,1,1,20,2,8
+
+
+Simulation Control
+
+,,Do Zone Sizing,Do System Sizing,Do Plant Sizing,Do Design Days,Do Weather Simulation,Do HVAC Sizing Simulation
+,1,No,No,No,No,Yes,No
+
+
+Performance Precision Tradeoffs
+
+,,Use Coil Direct Simulation,Zone Radiant Exchange Algorithm,Override Mode,Number of Timestep In Hour,Force Euler Method,Minimum Number of Warmup Days,Force Suppress All Begin Environment Resets,Minimum System Timestep,MaxZoneTempDiff,MaxAllowedDelTemp
+,1,No,ScriptF,Normal,6,No,1,No,1.0,0.300,2.0000E-003
+
+
+Output Reporting Tolerances
+
+,,Tolerance for Time Heating Setpoint Not Met,Tolerance for Zone Cooling Setpoint Not Met Time
+,1,0.200,0.200
+
+
+Site:GroundTemperature:BuildingSurface
+
+,,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+,1,18.00,18.00,18.00,18.00,18.00,18.00,18.00,18.00,18.00,18.00,18.00,18.00
+
+
+Site:GroundTemperature:FCfactorMethod
+
+,,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+,1,0.64,-0.05,1.18,3.11,8.16,12.05,14.68,15.48,14.11,11.09,7.05,3.30
+
+
+Site:GroundTemperature:Shallow
+
+,,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+,1,13.00,13.00,13.00,13.00,13.00,13.00,13.00,13.00,13.00,13.00,13.00,13.00
+
+
+Site:GroundTemperature:Deep
+
+,,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+,1,16.00,16.00,16.00,16.00,16.00,16.00,16.00,16.00,16.00,16.00,16.00,16.00
+
+
+Site:GroundReflectance
+
+,,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+,1,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20
+
+
+Site:GroundReflectance:SnowModifier
+
+,,Normal,Daylighting {dimensionless}
+,1,1.000,1.000
+
+
+Site:GroundReflectance:Snow
+
+,,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+,1,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20
+
+
+Site:GroundReflectance:Snow:Daylighting
+
+,,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+,1,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20
+
+
+Environment:Weather Station
+
+,,Wind Sensor Height Above Ground {m},Wind Speed Profile Exponent {},Wind Speed Profile Boundary Layer Thickness {m},Air Temperature Sensor Height Above Ground {m},Wind Speed Modifier Coefficient-Internal,Temperature Modifier Coefficient-Internal
+,1,10.000,0.140,270.000,1.500,1.586,9.750E-003
+
+
+Site:Location
+
+,,Location Name,Latitude {N+/S- Deg},Longitude {E+/W- Deg},Time Zone Number {GMT+/-},Elevation {m},Standard Pressure at Elevation {Pa},Standard RhoAir at Elevation
+,1,Dalsjofors VG SWE SRC-TMYx WMO#=025361,57.72,13.08,1.00,259.00,98252,1.1678
+
+
+Site Water Mains Temperature Information
+
+,,Calculation Method{},Water Mains Temperature Schedule Name{},Annual Average Outdoor Air Temperature{C},Maximum Difference In Monthly Average Outdoor Air Temperatures{deltaC},Fixed Default Water Mains Temperature{C}
+,1,FixedDefault,NA,NA,NA,10.0
+
+
+Building Information
+
+,,Building Name,North Axis {deg},Terrain,Loads Convergence Tolerance Value,Temperature Convergence Tolerance Value,Solar Distribution,Maximum Number of Warmup Days,Minimum Number of Warmup Days
+,1,OSM_Swedish_Building,0.000,Suburbs,4.00000E-002,0.40000,FullExterior,25,6
+
+
+Inside Convection Algorithm
+
+,,Algorithm {Simple
+,,TARP
+,,CeilingDiffuser
+,,AdaptiveConvectionAlgorithm}
+,1,TARP
+
+
+Outside Convection Algorithm
+
+,,Algorithm {SimpleCombined
+,,TARP
+,,MoWitt
+,,DOE-2
+,,AdaptiveConvectionAlgorithm}
+,1,DOE-2
+
+
+Sky Radiance Distribution
+
+,,Value {Anisotropic}
+,1,Anisotropic
+
+
+Zone Air Solution Algorithm
+
+,,Algorithm {ThirdOrderBackwardDifference,Space Heat Balance Sizing,Space Heat Balance Simulation
+,,AnalyticalSolution,,
+,,EulerMethod},,
+,1,ThirdOrderBackwardDifference,No,No
+
+
+Zone Air Carbon Dioxide Balance Simulation
+
+,,Simulation {Yes/No},Carbon Dioxide Concentration
+,1,No,N/A
+
+
+Zone Air Generic Contaminant Balance Simulation
+
+,,Simulation {Yes/No},Generic Contaminant Concentration
+,1,No,N/A
+
+
+Zone Air Mass Flow Balance Simulation
+
+,,Enforce Mass Balance,Adjust Zone Mixing and Return {AdjustMixingOnly,Adjust Zone Infiltration {AddInfiltration,Infiltration Zones {MixingSourceZonesOnly
+,,,AdjustReturnOnly,AdjustInfiltration,AllZones}
+,,,AdjustMixingThenReturn,None},
+,,,AdjustReturnThenMixing,,
+,,,None},,
+,1,No,N/A,N/A,N/A
+
+
+HVACSystemRootFindingAlgorithm
+
+,,Value {RegulaFalsi
+,,Bisection
+,,BisectionThenRegulaFalsi
+,,RegulaFalsiThenBisection}
+,1,RegulaFalsi
+
+
+Environment:Site Atmospheric Variation
+
+,,Wind Speed Profile Exponent {},Wind Speed Profile Boundary Layer Thickness {m},Air Temperature Gradient Coefficient {K/m}
+,1,0.220,370.000,6.500000E-003
+
+
+Shadowing/Sun Position Calculations Annual Simulations
+
+,,Shading Calculation Method,Shading Calculation Update Frequency Method,Shading Calculation Update Frequency {days},Maximum Figures in Shadow Overlap Calculations {},Polygon Clipping Algorithm,Pixel Counting Resolution,Sky Diffuse Modeling Algorithm,Output External Shading Calculation Results,Disable Self-Shading Within Shading Zone Groups,Disable Self-Shading From Shading Zone Groups to Other Zones
+,1,PolygonClipping,Periodic,20,15000,SutherlandHodgman,512,SimpleSkyDiffuseModeling,No,No,No
+
+
+Surface Geometry
+
+,,Starting Corner,Vertex Input Direction,Coordinate System,Daylight Reference Point Coordinate System,Rectangular (Simple) Surface Coordinate System
+,1,UpperLeftCorner,Counterclockwise,WorldCoordinateSystem,WorldCoordinateSystem,WorldCoordinateSystem
+
+
+Surface Heat Transfer Algorithm
+
+,,Value {CTF - ConductionTransferFunction,Inside Surface Max Temperature Limit{C},Surface Convection Coefficient Lower Limit {W/m2-K},Surface Convection Coefficient Upper Limit {W/m2-K}
+,,EMPD - MoisturePenetrationDepthConductionTransferFunction,,,
+,,CondFD - ConductionFiniteDifference,,,
+,,HAMT - CombinedHeatAndMoistureFiniteElement} - Description,,,
+,1,CTF - ConductionTransferFunction,200,0.10,1000.0
+
+
+Shading Summary
+
+,,Number of Fixed Detached Shades,Number of Building Detached Shades,Number of Attached Shades
+,1,0,0,0
+
+
+Zone Summary
+
+,,Number of Zones,Number of Zone Surfaces,Number of SubSurfaces
+,1,10,220,100
+
+
+Zone Information
+
+,,Zone Name,North Axis {deg},Origin X-Coordinate {m},Origin Y-Coordinate {m},Origin Z-Coordinate {m},Centroid X-Coordinate {m},Centroid Y-Coordinate {m},Centroid Z-Coordinate {m},Type,Zone Multiplier,Zone List Multiplier,Minimum X {m},Maximum X {m},Minimum Y {m},Maximum Y {m},Minimum Z {m},Maximum Z {m},Ceiling Height {m},Volume {m3},Zone Inside Convection Algorithm {Simple-Detailed-CeilingDiffuser-TrombeWall},Zone Outside Convection Algorithm {Simple-Detailed-Tarp-MoWitt-DOE-2-BLAST},Floor Area {m2},Exterior Gross Wall Area {m2},Exterior Net Wall Area {m2},Exterior Window Area {m2},Number of Surfaces,Number of SubSurfaces,Number of Shading SubSurfaces,Part of Total Building Area
+,1,THERMAL_ZONE_FLOOR_1,0.0,0.00,0.00,0.00,9.90,10.78,1.58,1,1,1,0.00,25.59,0.00,21.98,0.00,3.15,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+,2,THERMAL_ZONE_FLOOR_2,0.0,0.00,0.00,0.00,9.90,10.78,4.73,1,1,1,0.00,25.59,0.00,21.98,3.15,6.30,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+,3,THERMAL_ZONE_FLOOR_3,0.0,0.00,0.00,0.00,9.90,10.78,7.88,1,1,1,0.00,25.59,0.00,21.98,6.30,9.45,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+,4,THERMAL_ZONE_FLOOR_4,0.0,0.00,0.00,0.00,9.90,10.78,11.03,1,1,1,0.00,25.59,0.00,21.98,9.45,12.60,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+,5,THERMAL_ZONE_FLOOR_5,0.0,0.00,0.00,0.00,9.90,10.78,14.18,1,1,1,0.00,25.59,0.00,21.98,12.60,15.75,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+,6,THERMAL_ZONE_FLOOR_6,0.0,0.00,0.00,0.00,9.90,10.78,17.33,1,1,1,0.00,25.59,0.00,21.98,15.75,18.90,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+,7,THERMAL_ZONE_FLOOR_7,0.0,0.00,0.00,0.00,9.90,10.78,20.48,1,1,1,0.00,25.59,0.00,21.98,18.90,22.05,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+,8,THERMAL_ZONE_FLOOR_8,0.0,0.00,0.00,0.00,9.90,10.78,23.63,1,1,1,0.00,25.59,0.00,21.98,22.05,25.20,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+,9,THERMAL_ZONE_FLOOR_9,0.0,0.00,0.00,0.00,9.90,10.78,26.78,1,1,1,0.00,25.59,0.00,21.98,25.20,28.35,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+,10,THERMAL_ZONE_FLOOR_10,0.0,0.00,0.00,0.00,9.90,10.78,29.93,1,1,1,0.00,25.59,0.00,21.98,28.35,31.50,3.15,1151.83,TARP,DOE-2,365.66,277.18,221.74,55.44,12,10,0,Yes
+
+
+Zone Internal Gains Nominal
+
+,,Zone Name,Floor Area {m2},# Occupants,Area per Occupant {m2/person},Occupant per Area {person/m2},Interior Lighting {W/m2},Electric Load {W/m2},Gas Load {W/m2},Other Load {W/m2},Hot Water Eq {W/m2},Steam Equipment {W/m2},Sum Loads per Area {W/m2},Outdoor Controlled Baseboard Heat
+,1,THERMAL_ZONE_FLOOR_1,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+,2,THERMAL_ZONE_FLOOR_2,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+,3,THERMAL_ZONE_FLOOR_3,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+,4,THERMAL_ZONE_FLOOR_4,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+,5,THERMAL_ZONE_FLOOR_5,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+,6,THERMAL_ZONE_FLOOR_6,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+,7,THERMAL_ZONE_FLOOR_7,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+,8,THERMAL_ZONE_FLOOR_8,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+,9,THERMAL_ZONE_FLOOR_9,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+,10,THERMAL_ZONE_FLOOR_10,365.66,11.0,33.333,3.000E-002,5.000,4.000,0.000,0.000,0.000,0.000,9.000,No
+
+
+People Internal Gains Nominal
+
+,,Name,Schedule Name,Zone Name,Zone Floor Area {m2},# Zone Occupants,Number of People {},People/Floor Area {person/m2},Floor Area per person {m2/person},Fraction Radiant,Fraction Convected,Sensible Fraction Calculation,Activity level,ASHRAE 55 Warnings,Carbon Dioxide Generation Rate,Minimum Number of People for All Day Types,Maximum Number of People for All Day Types,Minimum Number of People for Weekdays,Maximum Number of People for Weekdays,Minimum Number of People for Weekends/Holidays,Maximum Number of People for Weekends /Holidays,Minimum Number of People for Summer Design Days,Maximum Number of People for Summer Design Days,Minimum Number of People for Winter Design Days,Maximum Number of People for Winter Design Days
+,1,PEOPLE_F1,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_1,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+,2,PEOPLE_F2,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_2,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+,3,PEOPLE_F3,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_3,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+,4,PEOPLE_F4,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_4,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+,5,PEOPLE_F5,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_5,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+,6,PEOPLE_F6,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_6,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+,7,PEOPLE_F7,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_7,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+,8,PEOPLE_F8,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_8,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+,9,PEOPLE_F9,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_9,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+,10,PEOPLE_F10,OCCUPANCY_SCHEDULE,THERMAL_ZONE_FLOOR_10,365.66,11.0,11.0,3.000E-002,33.333,0.300,0.700,AutoCalculate,ACTIVITY_LEVEL_SCHEDULE,No,0.0000,0.5,9.9,0.5,9.9,0.5,4.9,1.1,1.1,9.9,9.9
+
+
+Lights Internal Gains Nominal
+
+,,Name,Schedule Name,Zone Name,Zone Floor Area {m2},# Zone Occupants,Lighting Level {W},Lights/Floor Area {W/m2},Lights per person {W/person},Fraction Return Air,Fraction Radiant,Fraction Short Wave,Fraction Convected,Fraction Replaceable,End-Use,Minimum Lighting Level for All Day Types {W},Maximum Lighting Level for All Day Types {W},Minimum Lighting Level for Weekdays {W},Maximum Lighting Level for Weekdays {W},Minimum Lighting Level for Weekends/Holidays {W},Maximum Lighting Level for Weekends /Holidays {W},Minimum Lighting Level for Summer Design Days {W},Maximum Lighting Level for Summer Design Days {W},Minimum Lighting Level for Winter Design Days {W},Maximum Lighting Level for Winter Design Days {W}
+,1,LIGHTS_F1,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_1,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+,2,LIGHTS_F2,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_2,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+,3,LIGHTS_F3,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_3,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+,4,LIGHTS_F4,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_4,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+,5,LIGHTS_F5,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_5,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+,6,LIGHTS_F6,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_6,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+,7,LIGHTS_F7,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_7,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+,8,LIGHTS_F8,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_8,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+,9,LIGHTS_F9,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_9,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+,10,LIGHTS_F10,LIGHTING_SCHEDULE,THERMAL_ZONE_FLOOR_10,365.66,11.0,1828.303,5.000,166.667,0.000,0.320,0.200,0.480,1.000,General,182.830,1462.642,182.830,1462.6,182.830,914.151,365.661,365.661,1462.642,1462.642
+
+
+ElectricEquipment Internal Gains Nominal
+
+,,Name,Schedule Name,Zone Name,Zone Floor Area {m2},# Zone Occupants,Equipment Level {W},Equipment/Floor Area {W/m2},Equipment per person {W/person},Fraction Latent,Fraction Radiant,Fraction Lost,Fraction Convected,End-Use SubCategory,Minimum Equipment Level for All Day Types {W},Maximum Equipment Level for All Day Types {W},Minimum Equipment Level for Weekdays {W},Maximum Equipment Level for Weekdays {W},Minimum Equipment Level for Weekends/Holidays {W},Maximum Equipment Level for Weekends /Holidays {W},Minimum Equipment Level for Summer Design Days {W},Maximum Equipment Level for Summer Design Days {W},Minimum Equipment Level for Winter Design Days {W},Maximum Equipment Level for Winter Design Days {W}
+,1,EQUIPMENT_F1,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_1,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+,2,EQUIPMENT_F2,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_2,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+,3,EQUIPMENT_F3,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_3,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+,4,EQUIPMENT_F4,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_4,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+,5,EQUIPMENT_F5,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_5,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+,6,EQUIPMENT_F6,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_6,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+,7,EQUIPMENT_F7,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_7,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+,8,EQUIPMENT_F8,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_8,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+,9,EQUIPMENT_F9,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_9,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+,10,EQUIPMENT_F10,EQUIPMENT_SCHEDULE,THERMAL_ZONE_FLOOR_10,365.66,11.0,1462.642,4.000,133.333,0.000,0.200,0.000,0.800,Plug Loads,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718,292.528,950.718
+
+
+ZoneInfiltration Airflow Stats Nominal
+
+,,Name,Input Object,Schedule Name,Zone Name,Zone Floor Area {m2},# Zone Occupants,Design Volume Flow Rate {m3/s},Volume Flow Rate/Floor Area {m3/s-m2},Volume Flow Rate/Exterior Surface Area {m3/s-m2},ACH - Air Changes per Hour,Equation A - Constant Term Coefficient {},Equation B - Temperature Term Coefficient {1/C},Equation C - Velocity Term Coefficient {s/m},Equation D - Velocity Squared Term Coefficient {s2/m2}
+,1,INFILTRATION_F1,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_1,365.66,11.0,9.599E-002,2.625E-004,3.463E-004,0.300,1.000,0.000,0.000,0.000
+,2,INFILTRATION_F2,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_2,365.66,11.0,9.599E-002,2.625E-004,3.463E-004,0.300,1.000,0.000,0.000,0.000
+,3,INFILTRATION_F3,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_3,365.66,11.0,9.599E-002,2.625E-004,3.463E-004,0.300,1.000,0.000,0.000,0.000
+,4,INFILTRATION_F4,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_4,365.66,11.0,9.599E-002,2.625E-004,3.463E-004,0.300,1.000,0.000,0.000,0.000
+,5,INFILTRATION_F5,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_5,365.66,11.0,9.599E-002,2.625E-004,3.463E-004,0.300,1.000,0.000,0.000,0.000
+,6,INFILTRATION_F6,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_6,365.66,11.0,9.599E-002,2.625E-004,3.463E-004,0.300,1.000,0.000,0.000,0.000
+,7,INFILTRATION_F7,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_7,365.66,11.0,9.599E-002,2.625E-004,3.463E-004,0.300,1.000,0.000,0.000,0.000
+,8,INFILTRATION_F8,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_8,365.66,11.0,9.599E-002,2.625E-004,3.463E-004,0.300,1.000,0.000,0.000,0.000
+,9,INFILTRATION_F9,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_9,365.66,11.0,9.599E-002,2.625E-004,3.463E-004,0.300,1.000,0.000,0.000,0.000
+,10,INFILTRATION_F10,ZoneInfiltration:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_10,365.66,11.0,9.599E-002,2.625E-004,1.493E-004,0.300,1.000,0.000,0.000,0.000
+
+
+ZoneVentilation Airflow Stats Nominal
+
+,,Name,Input Object,Schedule Name,Zone Name,Zone Floor Area {m2},# Zone Occupants,Design Volume Flow Rate {m3/s},Volume Flow Rate/Floor Area {m3/s-m2},Volume Flow Rate/person Area {m3/s-person},ACH - Air Changes per Hour,Fan Type {Exhaust;Intake;Natural},Fan Pressure Rise {Pa},Fan Efficiency {},Equation A - Constant Term Coefficient {},Equation B - Temperature Term Coefficient {1/C},Equation C - Velocity Term Coefficient {s/m},Equation D - Velocity Squared Term Coefficient {s2/m2},Minimum Indoor Temperature{C}/Schedule,Maximum Indoor Temperature{C}/Schedule,Delta Temperature{C}/Schedule,Minimum Outdoor Temperature{C}/Schedule,Maximum Outdoor Temperature{C}/Schedule,Maximum WindSpeed{m/s}
+,1,OUTDOOR_AIR_F1,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_1,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+,2,OUTDOOR_AIR_F2,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_2,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+,3,OUTDOOR_AIR_F3,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_3,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+,4,OUTDOOR_AIR_F4,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_4,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+,5,OUTDOOR_AIR_F5,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_5,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+,6,OUTDOOR_AIR_F6,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_6,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+,7,OUTDOOR_AIR_F7,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_7,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+,8,OUTDOOR_AIR_F8,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_8,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+,9,OUTDOOR_AIR_F9,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_9,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+,10,OUTDOOR_AIR_F10,ZoneVentilation:DesignFlowRate,ALWAYS_ON,THERMAL_ZONE_FLOOR_10,365.66,11.0,0.186,5.100E-004,1.700E-002,0.583,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-100.00,100.00,-100.00,-100.00,100.00,40.00
+
+
+AirFlow Model
+
+,,Simple
+,1,Simple
+
+
+RoomAir Model
+
+,,Zone Name,Mixing/Mundt/UCSDDV/UCSDCV/UCSDUFI/UCSDUFE/User Defined
+,1,THERMAL_ZONE_FLOOR_1,Mixing/Well-Stirred
+,2,THERMAL_ZONE_FLOOR_2,Mixing/Well-Stirred
+,3,THERMAL_ZONE_FLOOR_3,Mixing/Well-Stirred
+,4,THERMAL_ZONE_FLOOR_4,Mixing/Well-Stirred
+,5,THERMAL_ZONE_FLOOR_5,Mixing/Well-Stirred
+,6,THERMAL_ZONE_FLOOR_6,Mixing/Well-Stirred
+,7,THERMAL_ZONE_FLOOR_7,Mixing/Well-Stirred
+,8,THERMAL_ZONE_FLOOR_8,Mixing/Well-Stirred
+,9,THERMAL_ZONE_FLOOR_9,Mixing/Well-Stirred
+,10,THERMAL_ZONE_FLOOR_10,Mixing/Well-Stirred
+
+
+AirflowNetwork Model:Control
+
+,,No Multizone or Distribution/Multizone with Distribution/Multizone without Distribution/Multizone with Distribution only during Fan Operation
+,1,NoMultizoneOrDistribution
+
+
+Zone Volume Capacitance Multiplier
+
+,,Sensible Heat Capacity Multiplier,Moisture Capacity Multiplier,Carbon Dioxide Capacity Multiplier,Generic Contaminant Capacity Multiplier
+,1,1.000,1.000,1.000,1.000
+
+
+Component Sizing Information
+
+,,Component Type,Component Name,Input Field Description,Value
+,1,PlantLoop,DISTRICT_HEATING_LOOP,Maximum Loop Flow Rate [m3/s],1.20000E-003
+,2,PlantLoop,DISTRICT_HEATING_LOOP,Plant Loop Volume [m3],0.14400
+,3,PlantLoop,DISTRICT_HEATING_LOOP,Design Supply Temperature [C],-999.00000
+,4,PlantLoop,DISTRICT_HEATING_LOOP,Design Return Temperature [C],-999.00000
+,5,PlantLoop,DISTRICT_HEATING_LOOP,Sizing Option,NonCoincident
+,6,PlantLoop,DISTRICT_HEATING_LOOP,Minimum Loop Flow Rate [m3/s],0.00000
+,7,DistrictHeating:Water,PURCHASED_DISTRICT_HEATING,User-Specified Nominal Capacity [W],100000.00000
+
+
+Environment
+
+,,Environment Name,Environment Type,Start Date,End Date,Start DayOfWeek,Duration {#days},Source:Start DayOfWeek,Use Daylight Saving,Use Holidays,Apply Weekend Holiday Rule,Use Rain Values,Use Snow Values,Sky Temperature Model
+,1,ANNUAL_SIMULATION,WeatherFileRunPeriod,01/01/2007,12/31/2007,Monday,365,Use RunPeriod Specified Day,Yes,Yes,No,Yes,Yes,Clark and Allen
+
+
+Environment:Daylight Saving
+
+,,Daylight Saving Indicator,Source,Start Date,End Date
+,1,No,,,
+
+
+Environment:WarmupDays
+
+,,NumberofWarmupDays
+,1,9
+
+
+Tabular Report
+
+,,Style,Unit Conversion,Format Reals
+,1,COMMA,None,Yes
+
+
+Warmup Convergence Information
+
+,,Zone Name,Environment Type/Name,Average Warmup Temperature Difference {deltaC},Std Dev Warmup Temperature Difference {deltaC},Max Temperature Pass/Fail Convergence,Min Temperature Pass/Fail Convergence,Average Warmup Load Difference {W},Std Dev Warmup Load Difference {W},Heating Load Pass/Fail Convergence,Cooling Load Pass/Fail Convergence
+,1,THERMAL_ZONE_FLOOR_1,RunPeriod: ANNUAL_SIMULATION,4.2060716843E-002,5.8107855759E-002,Pass,Pass,0.0000000000,0.0000000000,Pass,Pass
+,2,THERMAL_ZONE_FLOOR_2,RunPeriod: ANNUAL_SIMULATION,4.4670182472E-002,6.1427342410E-002,Pass,Pass,0.0000000000,0.0000000000,Pass,Pass
+,3,THERMAL_ZONE_FLOOR_3,RunPeriod: ANNUAL_SIMULATION,4.5338204728E-002,6.1807253246E-002,Pass,Pass,1.2425922882E-002,6.4409913695E-002,Pass,Pass
+,4,THERMAL_ZONE_FLOOR_4,RunPeriod: ANNUAL_SIMULATION,4.5695973355E-002,6.1865630144E-002,Pass,Pass,1.5484746184E-002,9.3184413623E-002,Pass,Pass
+,5,THERMAL_ZONE_FLOOR_5,RunPeriod: ANNUAL_SIMULATION,4.5845374475E-002,6.1882350068E-002,Pass,Pass,1.3422205524E-002,7.0570961500E-002,Pass,Pass
+,6,THERMAL_ZONE_FLOOR_6,RunPeriod: ANNUAL_SIMULATION,4.5902408706E-002,6.1858758493E-002,Pass,Pass,1.2993812434E-002,6.7658185223E-002,Pass,Pass
+,7,THERMAL_ZONE_FLOOR_7,RunPeriod: ANNUAL_SIMULATION,4.5915807983E-002,6.1785513815E-002,Pass,Pass,1.3301024272E-002,6.9618930940E-002,Pass,Pass
+,8,THERMAL_ZONE_FLOOR_8,RunPeriod: ANNUAL_SIMULATION,4.5892566032E-002,6.1609122424E-002,Pass,Pass,1.4696728818E-002,8.0051694190E-002,Pass,Pass
+,9,THERMAL_ZONE_FLOOR_9,RunPeriod: ANNUAL_SIMULATION,4.5978079440E-002,6.1454227153E-002,Pass,Pass,2.0129986050E-002,0.1331346774,Pass,Pass
+,10,THERMAL_ZONE_FLOOR_10,RunPeriod: ANNUAL_SIMULATION,4.6148830607E-002,6.2170895067E-002,Pass,Pass,1.0813547505E-002,6.3242856995E-002,Pass,Pass
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Annual Heat Emissions Report
+FOR:,Entire Facility
+Annual Heat Emissions Summary
+
+,,Envelope Convection,Zone Exfiltration,Zone Exhaust Air,HVAC Relief Air,HVAC Reject Heat,Total
+,Heat Emissions [GJ],1623.12,869.71,0.00,0.00,0.00,2492.83
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Annual Thermal Resilience Summary
+FOR:,Entire Facility
+Heat Index Hours
+
+,,Safe (≤ 26.7°C) [hr],Caution (> 26.7°C, ≤ 32.2°C) [hr],Extreme Caution (> 32.2°C, ≤ 39.4°C) [hr],Danger (> 39.4°C, ≤ 51.7°C) [hr],Extreme Danger (> 51.7°C) [hr]
+,THERMAL_ZONE_FLOOR_1,8172.33,562.50,25.17,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,8056.00,663.83,40.17,0.00,0.00
+,THERMAL_ZONE_FLOOR_3,7994.67,718.33,47.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_4,7973.50,736.83,49.67,0.00,0.00
+,THERMAL_ZONE_FLOOR_5,7964.83,744.33,50.83,0.00,0.00
+,THERMAL_ZONE_FLOOR_6,7965.17,744.00,50.83,0.00,0.00
+,THERMAL_ZONE_FLOOR_7,7971.50,738.67,49.83,0.00,0.00
+,THERMAL_ZONE_FLOOR_8,7985.50,726.83,47.67,0.00,0.00
+,THERMAL_ZONE_FLOOR_9,8012.50,704.83,42.67,0.00,0.00
+,THERMAL_ZONE_FLOOR_10,8075.67,655.67,28.67,0.00,0.00
+,Min,7964.83,562.50,25.17,0.00,0.00
+,Max,8172.33,744.33,50.83,0.00,0.00
+,Average,8017.17,699.58,43.25,0.00,0.00
+,Sum,80171.67,6995.83,432.50,0.00,0.00
+
+
+Heat Index OccupantHours
+
+,,Safe (≤ 26.7°C) [hr],Caution (> 26.7°C, ≤ 32.2°C) [hr],Extreme Caution (> 32.2°C, ≤ 39.4°C) [hr],Danger (> 39.4°C, ≤ 51.7°C) [hr],Extreme Danger (> 51.7°C) [hr]
+,THERMAL_ZONE_FLOOR_1,35015.54,3214.52,163.18,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,34397.12,3743.90,252.21,0.00,0.00
+,THERMAL_ZONE_FLOOR_3,34074.97,4022.45,295.82,0.00,0.00
+,THERMAL_ZONE_FLOOR_4,33974.96,4104.54,313.74,0.00,0.00
+,THERMAL_ZONE_FLOOR_5,33938.67,4134.70,319.86,0.00,0.00
+,THERMAL_ZONE_FLOOR_6,33941.05,4132.33,319.86,0.00,0.00
+,THERMAL_ZONE_FLOOR_7,33967.38,4110.48,315.38,0.00,0.00
+,THERMAL_ZONE_FLOOR_8,34026.89,4066.14,300.21,0.00,0.00
+,THERMAL_ZONE_FLOOR_9,34151.03,3974.73,267.48,0.00,0.00
+,THERMAL_ZONE_FLOOR_10,34470.25,3735.04,187.95,0.00,0.00
+,Min,33938.67,3214.52,163.18,0.00,0.00
+,Max,35015.54,4134.70,319.86,0.00,0.00
+,Average,34195.79,3923.88,273.57,0.00,0.00
+,Sum,341957.86,39238.83,2735.69,0.00,0.00
+
+
+Heat Index OccupiedHours
+
+,,Safe (≤ 26.7°C) [hr],Caution (> 26.7°C, ≤ 32.2°C) [hr],Extreme Caution (> 32.2°C, ≤ 39.4°C) [hr],Danger (> 39.4°C, ≤ 51.7°C) [hr],Extreme Danger (> 51.7°C) [hr]
+,THERMAL_ZONE_FLOOR_1,8172.33,562.50,25.17,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,8056.00,663.83,40.17,0.00,0.00
+,THERMAL_ZONE_FLOOR_3,7994.67,718.33,47.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_4,7973.50,736.83,49.67,0.00,0.00
+,THERMAL_ZONE_FLOOR_5,7964.83,744.33,50.83,0.00,0.00
+,THERMAL_ZONE_FLOOR_6,7965.17,744.00,50.83,0.00,0.00
+,THERMAL_ZONE_FLOOR_7,7971.50,738.67,49.83,0.00,0.00
+,THERMAL_ZONE_FLOOR_8,7985.50,726.83,47.67,0.00,0.00
+,THERMAL_ZONE_FLOOR_9,8012.50,704.83,42.67,0.00,0.00
+,THERMAL_ZONE_FLOOR_10,8075.67,655.67,28.67,0.00,0.00
+,Min,7964.83,562.50,25.17,0.00,0.00
+,Max,8172.33,744.33,50.83,0.00,0.00
+,Average,8017.17,699.58,43.25,0.00,0.00
+,Sum,80171.67,6995.83,432.50,0.00,0.00
+
+
+Humidex Hours
+
+,,Little to no Discomfort (≤ 29) [hr],Some Discomfort (> 29, ≤ 40) [hr],Great Discomfort; Avoid Exertion (> 40, ≤ 45) [hr],Dangerous (> 45, ≤ 50) [hr],Heat Stroke Quite Possible (> 50) [hr]
+,THERMAL_ZONE_FLOOR_1,8009.83,750.17,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,7918.00,842.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_3,7872.67,887.33,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_4,7852.83,907.17,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_5,7848.00,912.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_6,7846.83,913.17,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_7,7852.17,907.83,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_8,7860.83,899.17,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_9,7881.50,878.50,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_10,7914.83,845.17,0.00,0.00,0.00
+,Min,7846.83,750.17,0.00,0.00,0.00
+,Max,8009.83,913.17,0.00,0.00,0.00
+,Average,7885.75,874.25,0.00,0.00,0.00
+,Sum,78857.50,8742.50,0.00,0.00,0.00
+
+
+Humidex OccupantHours
+
+,,Little to no Discomfort (≤ 29) [hr],Some Discomfort (> 29, ≤ 40) [hr],Great Discomfort; Avoid Exertion (> 40, ≤ 45) [hr],Dangerous (> 45, ≤ 50) [hr],Heat Stroke Quite Possible (> 50) [hr]
+,THERMAL_ZONE_FLOOR_1,34083.47,4309.76,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,33650.62,4742.61,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_3,33460.57,4932.67,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_4,33370.16,5023.08,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_5,33352.79,5040.44,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_6,33349.23,5044.01,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_7,33373.00,5020.24,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_8,33401.61,4991.63,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_9,33473.10,4920.14,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_10,33568.62,4824.61,0.00,0.00,0.00
+,Min,33349.23,4309.76,0.00,0.00,0.00
+,Max,34083.47,5044.01,0.00,0.00,0.00
+,Average,33508.32,4884.92,0.00,0.00,0.00
+,Sum,335083.18,48849.20,0.00,0.00,0.00
+
+
+Humidex OccupiedHours
+
+,,Little to no Discomfort (≤ 29) [hr],Some Discomfort (> 29, ≤ 40) [hr],Great Discomfort; Avoid Exertion (> 40, ≤ 45) [hr],Dangerous (> 45, ≤ 50) [hr],Heat Stroke Quite Possible (> 50) [hr]
+,THERMAL_ZONE_FLOOR_1,8009.83,750.17,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,7918.00,842.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_3,7872.67,887.33,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_4,7852.83,907.17,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_5,7848.00,912.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_6,7846.83,913.17,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_7,7852.17,907.83,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_8,7860.83,899.17,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_9,7881.50,878.50,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_10,7914.83,845.17,0.00,0.00,0.00
+,Min,7846.83,750.17,0.00,0.00,0.00
+,Max,8009.83,913.17,0.00,0.00,0.00
+,Average,7885.75,874.25,0.00,0.00,0.00
+,Sum,78857.50,8742.50,0.00,0.00,0.00
+
+
+Hours of Safety for Cold Events
+
+,,Hours of Safety [hr],End Time of the Safety Duration,Safe Temperature Exceedance Hours [hr],Safe Temperature Exceedance OccupantHours [hr],Safe Temperature Exceedance OccupiedHours [hr]
+,THERMAL_ZONE_FLOOR_1,0.00,01-JAN-00:00,4538.67,18903.09,4538.67
+,THERMAL_ZONE_FLOOR_2,0.00,01-JAN-00:00,4580.50,19066.54,4580.50
+,THERMAL_ZONE_FLOOR_3,0.00,01-JAN-00:00,4596.17,19139.48,4596.17
+,THERMAL_ZONE_FLOOR_4,0.00,01-JAN-00:00,4607.67,19197.53,4607.67
+,THERMAL_ZONE_FLOOR_5,0.00,01-JAN-00:00,4615.67,19235.65,4615.67
+,THERMAL_ZONE_FLOOR_6,0.00,01-JAN-00:00,4624.00,19272.49,4624.00
+,THERMAL_ZONE_FLOOR_7,0.00,01-JAN-00:00,4633.00,19304.21,4633.00
+,THERMAL_ZONE_FLOOR_8,0.00,01-JAN-00:00,4642.67,19341.97,4642.67
+,THERMAL_ZONE_FLOOR_9,0.00,01-JAN-00:00,4660.00,19377.26,4660.00
+,THERMAL_ZONE_FLOOR_10,0.00,01-JAN-00:00,4690.67,19438.59,4690.67
+,Min,0.00,-,4538.67,18903.09,4538.67
+,Max,0.00,-,4690.67,19438.59,4690.67
+,Average,0.00,-,4618.90,19227.68,4618.90
+,Sum,0.00,-,46189.00,192276.82,46189.00
+
+
+Hours of Safety for Heat Events
+
+,,Hours of Safety [hr],End Time of the Safety Duration,Safe Temperature Exceedance Hours [hr],Safe Temperature Exceedance OccupantHours [hr],Safe Temperature Exceedance OccupiedHours [hr]
+,THERMAL_ZONE_FLOOR_1,3756.17,06-JUN-12:10,107.83,680.86,107.83
+,THERMAL_ZONE_FLOOR_2,3521.50,27-MAY-17:30,151.17,918.63,151.17
+,THERMAL_ZONE_FLOOR_3,3520.33,27-MAY-16:20,174.83,1022.84,174.83
+,THERMAL_ZONE_FLOOR_4,3520.00,27-MAY-16:00,185.33,1070.20,185.33
+,THERMAL_ZONE_FLOOR_5,3520.00,27-MAY-16:00,189.33,1087.84,189.33
+,THERMAL_ZONE_FLOOR_6,3520.00,27-MAY-16:00,189.33,1090.67,189.33
+,THERMAL_ZONE_FLOOR_7,3520.33,27-MAY-16:20,187.33,1085.10,187.33
+,THERMAL_ZONE_FLOOR_8,3520.67,27-MAY-16:40,181.00,1063.25,181.00
+,THERMAL_ZONE_FLOOR_9,3521.67,27-MAY-17:40,167.17,1010.59,167.17
+,THERMAL_ZONE_FLOOR_10,3759.83,06-JUN-15:49,137.17,873.65,137.17
+,Min,3520.00,-,107.83,680.86,107.83
+,Max,3759.83,-,189.33,1090.67,189.33
+,Average,3568.05,-,167.05,990.36,167.05
+,Sum,35680.50,-,1670.50,9903.64,1670.50
+
+
+Unmet Degree-Hours
+
+,,Cooling Setpoint Unmet Degree-Hours [°C·hr],Cooling Setpoint Unmet Occupant-Weighted Degree-Hours [°C·hr],Cooling Setpoint Unmet Occupied Degree-Hours [°C·hr],Heating Setpoint Unmet Degree-Hours [°C·hr],Heating Setpoint Unmet Occupant-Weighted Degree-Hours [°C·hr],Heating Setpoint Unmet Occupied Degree-Hours [°C·hr]
+,THERMAL_ZONE_FLOOR_1,1639.71,9614.27,1639.71,51860.42,234773.11,51860.42
+,THERMAL_ZONE_FLOOR_2,2102.79,12270.33,2102.79,54191.44,243652.26,54191.44
+,THERMAL_ZONE_FLOOR_3,2371.34,13688.22,2371.34,55371.50,248527.75,55371.50
+,THERMAL_ZONE_FLOOR_4,2492.14,14299.74,2492.14,56028.59,251345.32,56028.59
+,THERMAL_ZONE_FLOOR_5,2535.85,14518.60,2535.85,56434.55,253082.64,56434.55
+,THERMAL_ZONE_FLOOR_6,2537.23,14522.84,2537.23,56727.81,254341.38,56727.81
+,THERMAL_ZONE_FLOOR_7,2506.86,14364.88,2506.86,56990.04,255473.06,56990.04
+,THERMAL_ZONE_FLOOR_8,2439.28,14017.88,2439.28,57291.37,256780.03,57291.37
+,THERMAL_ZONE_FLOOR_9,2315.96,13446.36,2315.96,57732.46,258506.57,57732.46
+,THERMAL_ZONE_FLOOR_10,2044.36,12177.30,2044.36,58523.29,261527.61,58523.29
+,Min,1639.71,9614.27,1639.71,51860.42,234773.11,51860.42
+,Max,2537.23,14522.84,2537.23,58523.29,261527.61,58523.29
+,Average,2298.55,13292.04,2298.55,56115.15,251800.97,56115.15
+,Sum,22985.52,132920.42,22985.52,561151.46,2518009.72,561151.46
+
+
+Discomfort-weighted Exceedance OccupantHours
+
+,,Very-cold Exceedance OccupantHours [hr],Cool Exceedance OccupantHours [hr],Warm Exceedance OccupantHours [hr],Very-hot Exceedance OccupantHours [hr]
+,THERMAL_ZONE_FLOOR_1,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_3,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_4,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_5,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_6,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_7,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_8,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_9,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_10,0.00,0.00,0.00,0.00
+,Min,0.00,0.00,0.00,0.00
+,Max,0.00,0.00,0.00,0.00
+,Average,0.00,0.00,0.00,0.00
+,Sum,0.00,0.00,0.00,0.00
+
+
+Discomfort-weighted Exceedance OccupiedHours
+
+,,Very-cold Exceedance OccupantHours [hr],Cool Exceedance OccupantHours [hr],Warm Exceedance OccupantHours [hr],Very-hot Exceedance OccupantHours [hr]
+,THERMAL_ZONE_FLOOR_1,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_3,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_4,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_5,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_6,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_7,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_8,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_9,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_10,0.00,0.00,0.00,0.00
+,Min,0.00,0.00,0.00,0.00
+,Max,0.00,0.00,0.00,0.00
+,Average,0.00,0.00,0.00,0.00
+,Sum,0.00,0.00,0.00,0.00
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Climatic Data Summary
+FOR:,Entire Facility
+SizingPeriod:DesignDay
+
+,,Maximum Dry Bulb [C],Daily Temperature Range [deltaC],Humidity Value,Humidity Type,Wind Speed [m/s],Wind Direction
+,None,,,,,,
+
+
+Monthly Precipitation Summary
+
+,,Monthly Total Precipitation from .epw [mm],Monthly Total Hours of Rain from .epw,Monthly Total Precipitation in Site:Precipitation [mm],Monthly Total Roof Irrigation Depth [mm],Monthly Total Rain Collection Volume [m3]
+,Jan,35.40,137,,,
+,Feb,69.00,230,,,
+,Mar,44.90,199,,,
+,Apr,26.60,93,,,
+,May,33.10,141,,,
+,Jun,97.20,215,,,
+,Jul,90.20,233,,,
+,Aug,122.13,292,,,
+,Sep,100.27,285,,,
+,Oct,99.40,267,,,
+,Nov,33.80,120,,,
+,Dec,96.90,272,,,
+
+
+Weather Statistics File
+
+,,Value
+,None,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Envelope Summary
+FOR:,Entire Facility
+Opaque Exterior
+
+,,Construction,Zone,Space,Reflectance,U-Factor with Film [W/m2-K],U-Factor no Film [W/m2-K],Gross Area [m2],Net Area [m2],Azimuth [deg],Tilt [deg],Cardinal Direction
+,EXTERNAL_WALL_F1_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F1_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F1_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F1_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F1_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F1_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F1_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F1_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F1_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F1_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,GROUND_FLOOR,GROUND_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,0.35,0.360,0.383,365.66,365.66,64.14,180.00,
+,EXTERNAL_WALL_F2_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F2_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F2_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F2_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F2_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F2_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F2_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F2_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F2_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F2_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,EXTERNAL_WALL_F3_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F3_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F3_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F3_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F3_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F3_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F3_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F3_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F3_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F3_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,EXTERNAL_WALL_F4_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F4_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F4_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F4_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F4_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F4_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F4_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F4_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F4_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F4_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,EXTERNAL_WALL_F5_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F5_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F5_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F5_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F5_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F5_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F5_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F5_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F5_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F5_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,EXTERNAL_WALL_F6_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F6_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F6_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F6_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F6_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F6_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F6_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F6_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F6_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F6_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,EXTERNAL_WALL_F7_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F7_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F7_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F7_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F7_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F7_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F7_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F7_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F7_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F7_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,EXTERNAL_WALL_F8_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F8_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F8_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F8_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F8_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F8_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F8_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F8_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F8_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F8_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,EXTERNAL_WALL_F9_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F9_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F9_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F9_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F9_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F9_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F9_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F9_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F9_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F9_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,EXTERNAL_WALL_F10_E1,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,43.31,34.64,153.86,90.00,S
+,EXTERNAL_WALL_F10_E2,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,55.77,44.62,64.08,90.00,E
+,EXTERNAL_WALL_F10_E3,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,29.52,23.62,334.09,90.00,N
+,EXTERNAL_WALL_F10_E4,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,12.67,10.14,64.82,90.00,E
+,EXTERNAL_WALL_F10_E5,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,26.13,20.90,334.27,90.00,N
+,EXTERNAL_WALL_F10_E6,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,28.19,22.55,244.13,90.00,W
+,EXTERNAL_WALL_F10_E7,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,14.51,11.61,333.97,90.00,N
+,EXTERNAL_WALL_F10_E8,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,25.69,20.56,244.14,90.00,W
+,EXTERNAL_WALL_F10_E9,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,26.78,21.42,154.48,90.00,S
+,EXTERNAL_WALL_F10_E10,EXTERNAL_WALL_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.300,0.314,14.60,11.68,244.21,90.00,W
+,BUILDING_ROOF,ROOF_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,0.35,0.137,0.140,365.66,365.66,64.08,0.00,
+
+
+Opaque Interior
+
+,,Construction,Zone,Space,Adjacent Surface,Reflectance,U-Factor with Film [W/m2-K],U-Factor no Film [W/m2-K],Gross Area [m2],Net Area [m2],Azimuth [deg],Tilt [deg],Cardinal Direction
+,CEILING_FLOOR_1,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,FLOOR_FLOOR_2,0.35,2.222,5.538,365.66,365.66,64.08,0.00,
+,FLOOR_FLOOR_2,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,CEILING_FLOOR_1,0.35,2.222,5.538,365.66,365.66,64.14,180.00,
+,CEILING_FLOOR_2,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,FLOOR_FLOOR_3,0.35,2.222,5.538,365.66,365.66,64.08,0.00,
+,FLOOR_FLOOR_3,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,CEILING_FLOOR_2,0.35,2.222,5.538,365.66,365.66,64.14,180.00,
+,CEILING_FLOOR_3,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,FLOOR_FLOOR_4,0.35,2.222,5.538,365.66,365.66,64.08,0.00,
+,FLOOR_FLOOR_4,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,CEILING_FLOOR_3,0.35,2.222,5.538,365.66,365.66,64.14,180.00,
+,CEILING_FLOOR_4,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,FLOOR_FLOOR_5,0.35,2.222,5.538,365.66,365.66,64.08,0.00,
+,FLOOR_FLOOR_5,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,CEILING_FLOOR_4,0.35,2.222,5.538,365.66,365.66,64.14,180.00,
+,CEILING_FLOOR_5,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,FLOOR_FLOOR_6,0.35,2.222,5.538,365.66,365.66,64.08,0.00,
+,FLOOR_FLOOR_6,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,CEILING_FLOOR_5,0.35,2.222,5.538,365.66,365.66,64.14,180.00,
+,CEILING_FLOOR_6,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,FLOOR_FLOOR_7,0.35,2.222,5.538,365.66,365.66,64.08,0.00,
+,FLOOR_FLOOR_7,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,CEILING_FLOOR_6,0.35,2.222,5.538,365.66,365.66,64.14,180.00,
+,CEILING_FLOOR_7,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,FLOOR_FLOOR_8,0.35,2.222,5.538,365.66,365.66,64.08,0.00,
+,FLOOR_FLOOR_8,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,CEILING_FLOOR_7,0.35,2.222,5.538,365.66,365.66,64.14,180.00,
+,CEILING_FLOOR_8,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,FLOOR_FLOOR_9,0.35,2.222,5.538,365.66,365.66,64.08,0.00,
+,FLOOR_FLOOR_9,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,CEILING_FLOOR_8,0.35,2.222,5.538,365.66,365.66,64.14,180.00,
+,CEILING_FLOOR_9,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,FLOOR_FLOOR_10,0.35,2.222,5.538,365.66,365.66,64.08,0.00,
+,FLOOR_FLOOR_10,INTERNAL_FLOOR_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,CEILING_FLOOR_9,0.35,2.222,5.538,365.66,365.66,64.14,180.00,
+
+
+Exterior Fenestration
+
+,,Construction,Zone,Space,Frame and Divider,Glass Area [m2],Frame Area [m2],Divider Area [m2],Area of One Opening [m2],Area of Multiplied Openings [m2],Glass U-Factor [W/m2-K],Glass SHGC,Glass Visible Transmittance,Frame Conductance [W/m2-K],Divider Conductance [W/m2-K],NFRC Product Type,Assembly U-Factor [W/m2-K],Assembly SHGC,Assembly Visible Transmittance,Shade Control,Parent Surface,Azimuth [deg],Tilt [deg],Cardinal Direction
+,WINDOW_F1_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E1,153.86,90.00,S
+,WINDOW_F1_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E2,64.08,90.00,E
+,WINDOW_F1_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E3,334.09,90.00,N
+,WINDOW_F1_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E4,64.82,90.00,E
+,WINDOW_F1_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E5,334.27,90.00,N
+,WINDOW_F1_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E6,244.13,90.00,W
+,WINDOW_F1_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E7,333.97,90.00,N
+,WINDOW_F1_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E8,244.14,90.00,W
+,WINDOW_F1_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E9,154.48,90.00,S
+,WINDOW_F1_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F1_E10,244.21,90.00,W
+,WINDOW_F2_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E1,153.86,90.00,S
+,WINDOW_F2_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E2,64.08,90.00,E
+,WINDOW_F2_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E3,334.09,90.00,N
+,WINDOW_F2_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E4,64.82,90.00,E
+,WINDOW_F2_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E5,334.27,90.00,N
+,WINDOW_F2_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E6,244.13,90.00,W
+,WINDOW_F2_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E7,333.97,90.00,N
+,WINDOW_F2_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E8,244.14,90.00,W
+,WINDOW_F2_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E9,154.48,90.00,S
+,WINDOW_F2_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F2_E10,244.21,90.00,W
+,WINDOW_F3_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E1,153.86,90.00,S
+,WINDOW_F3_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E2,64.08,90.00,E
+,WINDOW_F3_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E3,334.09,90.00,N
+,WINDOW_F3_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E4,64.82,90.00,E
+,WINDOW_F3_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E5,334.27,90.00,N
+,WINDOW_F3_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E6,244.13,90.00,W
+,WINDOW_F3_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E7,333.97,90.00,N
+,WINDOW_F3_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E8,244.14,90.00,W
+,WINDOW_F3_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E9,154.48,90.00,S
+,WINDOW_F3_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F3_E10,244.21,90.00,W
+,WINDOW_F4_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E1,153.86,90.00,S
+,WINDOW_F4_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E2,64.08,90.00,E
+,WINDOW_F4_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E3,334.09,90.00,N
+,WINDOW_F4_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E4,64.82,90.00,E
+,WINDOW_F4_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E5,334.27,90.00,N
+,WINDOW_F4_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E6,244.13,90.00,W
+,WINDOW_F4_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E7,333.97,90.00,N
+,WINDOW_F4_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E8,244.14,90.00,W
+,WINDOW_F4_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E9,154.48,90.00,S
+,WINDOW_F4_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F4_E10,244.21,90.00,W
+,WINDOW_F5_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E1,153.86,90.00,S
+,WINDOW_F5_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E2,64.08,90.00,E
+,WINDOW_F5_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E3,334.09,90.00,N
+,WINDOW_F5_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E4,64.82,90.00,E
+,WINDOW_F5_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E5,334.27,90.00,N
+,WINDOW_F5_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E6,244.13,90.00,W
+,WINDOW_F5_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E7,333.97,90.00,N
+,WINDOW_F5_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E8,244.14,90.00,W
+,WINDOW_F5_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E9,154.48,90.00,S
+,WINDOW_F5_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F5_E10,244.21,90.00,W
+,WINDOW_F6_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E1,153.86,90.00,S
+,WINDOW_F6_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E2,64.08,90.00,E
+,WINDOW_F6_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E3,334.09,90.00,N
+,WINDOW_F6_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E4,64.82,90.00,E
+,WINDOW_F6_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E5,334.27,90.00,N
+,WINDOW_F6_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E6,244.13,90.00,W
+,WINDOW_F6_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E7,333.97,90.00,N
+,WINDOW_F6_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E8,244.14,90.00,W
+,WINDOW_F6_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E9,154.48,90.00,S
+,WINDOW_F6_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F6_E10,244.21,90.00,W
+,WINDOW_F7_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E1,153.86,90.00,S
+,WINDOW_F7_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E2,64.08,90.00,E
+,WINDOW_F7_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E3,334.09,90.00,N
+,WINDOW_F7_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E4,64.82,90.00,E
+,WINDOW_F7_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E5,334.27,90.00,N
+,WINDOW_F7_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E6,244.13,90.00,W
+,WINDOW_F7_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E7,333.97,90.00,N
+,WINDOW_F7_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E8,244.14,90.00,W
+,WINDOW_F7_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E9,154.48,90.00,S
+,WINDOW_F7_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F7_E10,244.21,90.00,W
+,WINDOW_F8_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E1,153.86,90.00,S
+,WINDOW_F8_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E2,64.08,90.00,E
+,WINDOW_F8_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E3,334.09,90.00,N
+,WINDOW_F8_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E4,64.82,90.00,E
+,WINDOW_F8_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E5,334.27,90.00,N
+,WINDOW_F8_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E6,244.13,90.00,W
+,WINDOW_F8_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E7,333.97,90.00,N
+,WINDOW_F8_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E8,244.14,90.00,W
+,WINDOW_F8_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E9,154.48,90.00,S
+,WINDOW_F8_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F8_E10,244.21,90.00,W
+,WINDOW_F9_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E1,153.86,90.00,S
+,WINDOW_F9_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E2,64.08,90.00,E
+,WINDOW_F9_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E3,334.09,90.00,N
+,WINDOW_F9_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E4,64.82,90.00,E
+,WINDOW_F9_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E5,334.27,90.00,N
+,WINDOW_F9_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E6,244.13,90.00,W
+,WINDOW_F9_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E7,333.97,90.00,N
+,WINDOW_F9_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E8,244.14,90.00,W
+,WINDOW_F9_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E9,154.48,90.00,S
+,WINDOW_F9_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F9_E10,244.21,90.00,W
+,WINDOW_F10_E1,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,8.66,0.00,0.00,8.66,8.66,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E1,153.86,90.00,S
+,WINDOW_F10_E2,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,11.15,0.00,0.00,11.15,11.15,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E2,64.08,90.00,E
+,WINDOW_F10_E3,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,5.90,0.00,0.00,5.90,5.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E3,334.09,90.00,N
+,WINDOW_F10_E4,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,2.53,0.00,0.00,2.53,2.53,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E4,64.82,90.00,E
+,WINDOW_F10_E5,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,5.23,0.00,0.00,5.23,5.23,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E5,334.27,90.00,N
+,WINDOW_F10_E6,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,5.64,0.00,0.00,5.64,5.64,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E6,244.13,90.00,W
+,WINDOW_F10_E7,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,2.90,0.00,0.00,2.90,2.90,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E7,333.97,90.00,N
+,WINDOW_F10_E8,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,5.14,0.00,0.00,5.14,5.14,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E8,244.14,90.00,W
+,WINDOW_F10_E9,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,5.36,0.00,0.00,5.36,5.36,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E9,154.48,90.00,S
+,WINDOW_F10_E10,WINDOW_CONSTRUCTION,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,,2.92,0.00,0.00,2.92,2.92,1.600,0.551,0.702,,,,,,,No,EXTERNAL_WALL_F10_E10,244.21,90.00,W
+,Total or Average,,,,,,,,,554.35,1.600,0.551,0.702,,,,,,,,,,,
+,North Total or Average,,,,,,,,,140.33,1.600,0.551,0.702,,,,,,,,,,,
+,Non-North Total or Average,,,,,,,,,414.02,1.600,0.551,0.702,,,,,,,,,,,
+
+
+Exterior Fenestration Shaded State
+
+,,Frame and Divider,Glass U-Factor [W/m2-K],Glass SHGC,Glass Visible Transmittance,NFRC Product Type,Assembly U-Factor [W/m2-K],Assembly SHGC,Assembly Visible Transmittance
+,None,,,,,,,,
+
+
+Interior Fenestration
+
+,,Construction,Zone,Space,Area of One Opening [m2],Area of Openings [m2],Glass U-Factor [W/m2-K],Glass SHGC,Glass Visible Transmittance,Parent Surface
+,Total or Average,,,,,0.00,-,-,-,
+
+
+Exterior Door
+
+,,Construction,Zone,Space,U-Factor with Film [W/m2-K],U-Factor no Film [W/m2-K],Gross Area [m2],Parent Surface
+,None,,,,,,,
+
+
+Interior Door
+
+,,Construction,Zone,Space,U-Factor with Film [W/m2-K],U-Factor no Film [W/m2-K],Gross Area [m2],Parent Surface
+,None,,,,,,,
+
+
+Opaque Construction Layers
+
+,,Layer 1,Layer 2,Layer 3,Layer 4,Layer 5,Layer 6,Layer 7,Layer 8,Layer 9,Layer 10
+,EXTERNAL_WALL_CONSTRUCTION,Ext_Render,Ext_Concrete,Ext_Mineral_Wool,Ext_Gypsum,,,,,,
+,ROOF_CONSTRUCTION,Roof_Membrane,Roof_Insulation,Roof_Concrete,Ext_Gypsum,,,,,,
+,GROUND_FLOOR_CONSTRUCTION,Floor_Concrete,Floor_Insulation,Floor_Screed,,,,,,,
+,INTERNAL_FLOOR_CONSTRUCTION,Internal_Concrete,Internal_Gypsum,,,,,,,,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Shading Summary
+FOR:,Entire Facility
+Sunlit Fraction
+
+,,March 21 9am,March 21 noon,March 21 3pm,June 21 9am,June 21 noon,June 21 3pm,December 21 9am,December 21 noon,December 21 3pm
+,WINDOW_F1_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F1_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F1_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F1_E4,0.80,0.00,0.00,0.80,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F1_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F1_E6,0.00,0.00,1.00,0.00,0.00,1.00,0.00,0.00,1.00
+,WINDOW_F1_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F1_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F1_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F1_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F2_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F2_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F2_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F2_E4,0.80,0.00,0.00,0.80,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F2_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F2_E6,0.00,0.00,1.00,0.00,0.00,1.00,0.00,0.00,1.00
+,WINDOW_F2_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F2_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F2_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F2_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F3_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F3_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F3_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F3_E4,0.80,0.00,0.00,0.80,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F3_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F3_E6,0.00,0.00,1.00,0.00,0.00,1.00,0.00,0.00,1.00
+,WINDOW_F3_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F3_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F3_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F3_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F4_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F4_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F4_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F4_E4,0.80,0.00,0.00,0.80,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F4_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F4_E6,0.00,0.00,1.00,0.00,0.00,1.00,0.00,0.00,1.00
+,WINDOW_F4_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F4_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F4_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F4_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F5_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F5_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F5_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F5_E4,0.80,0.00,0.00,0.80,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F5_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F5_E6,0.00,0.00,1.00,0.00,0.00,1.00,0.00,0.00,1.00
+,WINDOW_F5_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F5_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F5_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F5_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F6_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F6_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F6_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F6_E4,0.80,0.00,0.00,0.80,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F6_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F6_E6,0.00,0.00,1.00,0.00,1.00,1.00,0.00,0.00,1.00
+,WINDOW_F6_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F6_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F6_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F6_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F7_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F7_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F7_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F7_E4,0.80,0.00,0.00,0.80,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F7_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F7_E6,0.00,0.00,1.00,0.00,1.00,1.00,0.00,0.00,1.00
+,WINDOW_F7_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F7_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F7_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F7_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F8_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F8_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F8_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F8_E4,0.80,0.00,0.00,0.80,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F8_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F8_E6,0.00,0.00,1.00,0.00,1.00,1.00,0.00,0.00,1.00
+,WINDOW_F8_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F8_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F8_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F8_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F9_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F9_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F9_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F9_E4,0.80,0.00,0.00,0.80,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F9_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F9_E6,0.00,1.00,1.00,0.00,1.00,1.00,0.00,0.00,1.00
+,WINDOW_F9_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F9_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F9_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F9_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F10_E1,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F10_E2,1.00,0.00,0.00,1.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F10_E3,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F10_E4,0.80,0.00,0.00,0.84,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F10_E5,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F10_E6,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F10_E7,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,WINDOW_F10_E8,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F10_E9,1.00,1.00,1.00,1.00,1.00,1.00,0.00,1.00,1.00
+,WINDOW_F10_E10,0.00,1.00,1.00,0.00,1.00,1.00,0.00,1.00,1.00
+
+
+Window Control
+
+,,Name,Type,Shaded Construction,Control,Glare Control
+,None,,,,,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Lighting Summary
+FOR:,Entire Facility
+Interior Lighting
+
+,,Zone Name,Space Name,Space Type,Lighting Power Density [W/m2],Space Area [m2],Total Power [W],End Use Subcategory,Schedule Name,Scheduled Hours/Week [hr],Hours/Week > 1% [hr],Full Load Hours/Week [hr],Return Air Fraction,Conditioned (Y/N),Consumption [GJ]
+,LIGHTS_F1,THERMAL_ZONE_FLOOR_1,THERMAL_ZONE_FLOOR_1,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,LIGHTS_F2,THERMAL_ZONE_FLOOR_2,THERMAL_ZONE_FLOOR_2,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,LIGHTS_F3,THERMAL_ZONE_FLOOR_3,THERMAL_ZONE_FLOOR_3,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,LIGHTS_F4,THERMAL_ZONE_FLOOR_4,THERMAL_ZONE_FLOOR_4,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,LIGHTS_F5,THERMAL_ZONE_FLOOR_5,THERMAL_ZONE_FLOOR_5,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,LIGHTS_F6,THERMAL_ZONE_FLOOR_6,THERMAL_ZONE_FLOOR_6,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,LIGHTS_F7,THERMAL_ZONE_FLOOR_7,THERMAL_ZONE_FLOOR_7,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,LIGHTS_F8,THERMAL_ZONE_FLOOR_8,THERMAL_ZONE_FLOOR_8,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,LIGHTS_F9,THERMAL_ZONE_FLOOR_9,THERMAL_ZONE_FLOOR_9,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,LIGHTS_F10,THERMAL_ZONE_FLOOR_10,THERMAL_ZONE_FLOOR_10,GENERAL,5.0000,365.66,1828.30,General,LIGHTING_SCHEDULE,71.31,168.00,71.31,0.0000,Y,24.47
+,Interior Lighting Total,,,,5.0000,3656.61,18283.03,,,,,,,,244.75
+
+
+Daylighting
+
+,,Zone,Control Name,Daylighting Method,Control Type,Fraction Controlled,Lighting Installed in Zone [W],Lighting Controlled [W]
+,None,,,,,,,
+
+
+Exterior Lighting
+
+,,Total Watts,Astronomical Clock/Schedule,Schedule Name,Scheduled Hours/Week [hr],Hours/Week > 1% [hr],Full Load Hours/Week [hr],Consumption [GJ]
+,Exterior Lighting Total,0.00,,,,,,0.00
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Equipment Summary
+FOR:,Entire Facility
+Central Plant
+
+,,Type,Reference Capacity [W],Reference Efficiency [W/W],Rated Capacity [W],Rated Efficiency [W/W],IPLV in SI Units [W/W],IPLV in IP Units [Btu/W-h]
+,None,,,,,,,
+
+
+Cooling Coils
+
+,,Type,Design Coil Load [W],Nominal Total Capacity [W],Nominal Sensible Capacity [W],Nominal Latent Capacity [W],Nominal Sensible Heat Ratio,Nominal Efficiency [W/W],Nominal Coil UA Value [W/C],Nominal Coil Surface Area [m2]
+,None,,,,,,,,,
+
+
+DX Cooling Coil Standard Ratings 2017
+
+,,Cooling Coil Type (1),Standard Rating Net Cooling Capacity [W][2],Standard Rating Net COP [W/W][2],EER [Btu/W-h][2],SEER User [Btu/W-h][2,3],SEER Standard [Btu/W-h][2,3],IEER [Btu/W-h][2]
+,None,,,,,,,
+
+
+DX Cooling Coil Standard Ratings 2023
+
+,,Cooling Coil Type (1),Standard Rating Net Cooling Capacity [W][2],Standard Rating Net COP2 [W/W][2,4],EER2 [Btu/W-h][2,4],SEER2 User [Btu/W-h][2,3],SEER2 Standard [Btu/W-h][2,3],IEER [Btu/W-h][2]
+,None,,,,,,,
+
+
+DX Cooling Coil ASHRAE 127 Standard Ratings Report
+
+,,DX Cooling Coil Type,Rated Net Cooling Capacity Test A [W],Rated Electric Power Test A [W],Rated Net Cooling Capacity Test B [W],Rated Electric Power Test B [W],Rated Net Cooling Capacity Test C [W],Rated Electric Power Test C [W],Rated Net Cooling Capacity Test D [W],Rated Electric Power Test D [W]
+,None,,,,,,,,,
+
+
+Heat Pump ACCA Manual S Report
+
+,,Heat Pump Name,Heat Pump Type,Heat Pump Coil Type,Sizing Method,Total Load,Sensible Load,Total Capacity,Sensible Capacity,Total Capacity Sizing Factor,Sensible Capacity Sizing Factor,Latent Capacity Sizing Factor
+,None,,,,,,,,,,,
+
+
+Water-to-Air Heat Pumps at Rated Temperatures Report
+
+,,Coil Type,Rated Total Capacity [W],Rated Sensible Capacity [W],Rated Power[W],Rated COP [W/W],Rated Air Dry-bulb Temperature [C],Rated Air Wet-bulb Temperature [C],Rated Water Temperature [C],Design Day used for Sizing
+,None,,,,,,,,,
+
+
+DX Heating Coils
+
+,,DX Heating Coil Type,Heating to Cooling Capacity Sizing Ratio,High Temperature Heating (net) Rating Capacity [W],Low Temperature Heating (net) Rating Capacity [W],HSPF [Btu/W-h],Region Number,Minimum Outdoor Dry-Bulb Temperature for Compressor Operation [C],Supplemental Heat High Shutoff Temperature [C],Airloop Name
+,None,,,,,,,,,
+
+
+DX Heating Coils AHRI 2023
+
+,,DX Heating Coil Type,High Temperature Heating (net) Rating Capacity [W],Low Temperature Heating (net) Rating Capacity [W],HSPF2 [Btu/W-h],Region Number,Minimum Outdoor Dry-Bulb Temperature for Compressor Operation [C],Airloop Name
+,None,,,,,,,
+
+
+Heating Coils
+
+,,Type,Design Coil Load [W],Nominal Total Capacity [W],Nominal Efficiency [W/W],Used as Supplementary Heat,Airloop Name,Plantloop Name
+,None,,,,,,,
+
+
+Fans
+
+,,Type,Total Efficiency [W/W],Delta Pressure [pa],Max Air Flow Rate [m3/s],Rated Electricity Rate [W],Rated Power Per Max Air Flow Rate [W-s/m3],Motor Heat In Air Fraction,Fan Energy Index,End Use Subcategory,Design Day Name for Fan Sizing Peak,Date/Time for Fan Sizing Peak,Purpose,Is Autosized,Motor Efficiency,Motor Heat to Zone Fraction,Motor Loss Zone Name,Speed Control Method,Number of Speeds,Airloop Name
+,None,,,,,,,,,,,,,,,,,,,
+
+
+Fan Power Fractions
+
+,,Type,Flow Frac 0.0,Flow Frac 0.1,Flow Frac 0.2,Flow Frac 0.3,Flow Frac 0.4,Flow Frac 0.5,Flow Frac 0.6,Flow Frac 0.7,Flow Frac 0.8,Flow Frac 0.9,Flow Frac 1.0
+,None,,,,,,,,,,,,
+Values are the fraction of full-load power at each flow fraction including any part-load adjustments specified in the fan object.
+
+
+Pumps
+
+,,Type,Control,Head [pa],Water Flow [m3/s],Electricity Rate [W],Power Per Water Flow Rate [W-s/m3],Motor Efficiency [W/W],End Use Subcategory,Is Autosized,Plantloop Name,Plantloop Branch Name
+,DISTRICT_HEATING_PUMP,Pump:ConstantSpeed,Intermittent,150000.00,0.001200,250.00,208333.33,0.90,General,No,DISTRICT_HEATING_LOOP,SUPPLY_PUMP_BRANCH
+
+
+Service Water Heating
+
+,,Type,Storage Volume [m3],Input [W],Thermal Efficiency [W/W],Recovery Efficiency [W/W],Energy Factor,Fuel Type,Set Point Schedule Name for Heater 1,Set Point at 11am First Wednesday for Heater 1 [C],Days with Same 11am Value for Heater 1,Month Assumed for Heater 1,Set Point Schedule Name for Heater 2,Set Point at 11am First Wednesday for Heater 2 [C],Days with Same 11am Value for Heater 2,Month Assumed for Heater 2,Peak Use Water Flow Rate [m3/s],Use Flow Rate Fraction Schedule Name,Ambient Temperature Zone Name
+,None,,,,,,,,,,,,,,,,,,
+
+
+Water Use
+
+,,Zone,End-Use Subcategory,WaterUse Connection Name,Peak Water Flow Rate [m3/s],Peak Flow Multipler Schedule,Peak Flow Multipler Schedule Maximum,Target Temperature Schedule,Target Temperature  Schedule Maximum [C],Hot Supply Temperature Schedule,Hot Supply Temperature  Schedule Maximum [C],Cold Supply Temperature Schedule,Cold Supply Temperature  Schedule Minimum [C],Sensible Fraction Schedule,Sensible Fraction  Schedule Maximum,Latent Fraction Schedule,Latent Fraction  Schedule Maximum
+,None,,,,,,,,,,,,,,,,
+
+
+WaterUse Connections
+
+,,Drain Water Heat Exchanger Type,Drain Water Heat Exchanger Destination,Drain Water Heat Exchanger U-Factor Times Area,Average Heat Recovery Effectiveness,Hot Water Supply Temperature Schedule,Hot Water Supply Temperature Schedule Maximum [C],Cold Water Supply Temperature Schedule,Cold Water Supply Temperature Schedule Minimum [C],PlantLoop Name,Branch Name,Supply Water Storage Tank Name,Reclamation Water Storage Tank Name
+,None,,,,,,,,,,,,
+
+
+Chillers
+
+,,Type,Reference Capacity[W],TypeReference Efficiency [W/W],Rated Capacity [W],Rated Efficiency [W/W],IPLV in SI Units [W/W],IPLV in IP Units [Btu/W-h],Minimum Part Load Ratio,Fuel Type,Rated Entering Condenser Temperature [C],Rated Leaving Evaporator Temperature [C],Reference Entering Condenser Temperature [C],Reference Leaving Evaporator Temperature [C],Design Size Reference Chilled Water Flow Rate [kg/s],Design Size Reference Condenser Fluid Flow Rate [kg/s],Plantloop Name,Plantloop Branch Name,Condenser Loop Name,Condenser Loop Branch Name,Heat Recovery Plantloop Name,Heat Recovery Plantloop Branch Name,Recovery Relative Capacity Fraction
+,None,,,,,,,,,,,,,,,,,,,,,,
+
+
+Boilers
+
+,,Type,Reference Capacity [W],Reference Efficiency[W/W],Rated Capacity [W],Rated Efficiency [W/W],Minimum Part Load Ratio,Fuel Type,Parasitic Electric Load [W],Plantloop Name,Plantloop Branch Name
+,None,,,,,,,,,,
+
+
+AWHPs
+
+,,Type,Reference Capacity[W],Reference COP,Minimum Part Load Ratio,Design Size Reference Air Temperature [C],Entering Water Temperature [C],Leaving Water Temperature [C],Design Size Reference Air Flow Rate [kg/s],Design Size Reference Water Flow Rate [kg/s],Plantloop Name,Plantloop Branch Name
+,None,,,,,,,,,,,
+
+
+Cooling Towers and Fluid Coolers
+
+,,Type,Fluid Type,Range [C],Approach [C],Design Fan Power [W],Design Inlet Air Wet-Bulb Temperature [C],Design Water Flow Rate [m3/s],Leaving Water Setpoint Temperature [C],Condenser Loop Name,Condenser Loop Branch Name
+,None,,,,,,,,,,
+
+
+PlantLoop or CondenserLoop
+
+,,Type,Provides Heating,Provides Cooling,Maximum Loop Flow Rate [m3/s],Minimum Loop Flow Rate [m3/s],Design Supply Temperature [C],Design Return Temperature [C],Design Capacity [W]
+,DISTRICT_HEATING_LOOP,PlantLoop,Yes,No,0.001200,0.000000,N/A,N/A,N/A
+
+
+Air Terminals
+
+,,Zone Name,Minimum Flow [m3/s],Minimum Outdoor Flow [m3/s],Supply Cooling Setpoint [C],Supply Heating Setpoint [C],Heating Capacity [W],Cooling Capacity [W],Type of Input Object,Heat/Reheat Coil Object Type,Chilled Water Coil Object Type,PIU Heating Control Type,Fan Object Type,Fan Name,PIU Fan Control Type,Primary Air Flow Rate [m3/s],Secondary Air Flow Rate [m3/s],Minimum Flow Schedule Name,Maximum Flow During Reheat [m3/s],Minimum Outdoor Flow Schedule Name
+,None,,,,,,,,,,,,,,,,,,,
+
+
+Air Heat Recovery
+
+,,Type,Plate/Rotary,Heat Recovery Active,Sensible Effectiveness at 100% Heating Air Flow,Sensible Effectiveness at 100% Cooling Air Flow,Latent Effectiveness at 100% Heating Air Flow,Latent Effectiveness at 100% Cooling Air Flow,Supply Air Flow Rate [m3/s],Exhaust Air Flow Rate [m3/s],Zone HVAC Name,Airloop Name,OA System Name,OA Controller Name
+,None,,,,,,,,,,,,,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Control Summary
+FOR:,Entire Facility
+SetpointManager:OutdoorAirReset
+
+,,Setpoint Nodes,Setpoint Node PlantLoop Name,Control Type,Setpoint at Outdoor Low Temperature [C],Setpoint at Outdoor High Temperature [C],Outdoor Low Temperature [C],Outdoor High Temperature [C],Schedule Name,Setpoint at Outdoor Low Temperature 2 [C],Setpoint at Outdoor High Temperature 2 [C],Outdoor Low Temperature 2 [C],Outdoor High Temperature 2 [C]
+,None,,,,,,,,,,,,
+
+
+SetpointManager:ReturnTemperature
+
+,,Type,Plant Loop Supply Outlet Node,Plant Loop Supply Inlet Node,PlantLoop Name,Minimum Supply Temperature Setpoint [C],Maximum Supply Temperature Setpoint [C],Return Temperature Setpoint Input Type,Return Temperature Setpoint [C],Return Temperature Setpoint Schedule Name
+,None,,,,,,,,,
+
+
+AvailabilityManager:Scheduled
+
+,,AvailabilityManager Name,Type,Schedule Name
+,None,,,
+
+
+PlantEquipmentOperation Load Based
+
+,,Plant Loop Name,Name,Type,Schedule Name,Index,Lower Limit [W],Upper Limit [W],Equipment List Name,Equipment
+,1,DISTRICT_HEATING_LOOP,DISTRICT_HEATING_UNCONTROLLED_OPERATION,PLANTEQUIPMENTOPERATION:UNCONTROLLED,ALWAYS_ON,1,0.00,0.00,DISTRICT_HEATING_EQUIPMENT_LIST,PURCHASED_DISTRICT_HEATING
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,HVAC Sizing Summary
+FOR:,Entire Facility
+Space Sensible Cooling
+
+,,Calculated Design Load [W],User Design Load [W],User Design Load per Area [W/m2],Calculated Design Air Flow [m3/s],User Design Air Flow [m3/s],Design Day Name,Date/Time Of Peak {TIMESTAMP},Thermostat Setpoint Temperature at Peak Load [C],Indoor Temperature at Peak Load [C],Indoor Humidity Ratio at Peak Load [kgWater/kgDryAir],Outdoor Temperature at Peak Load [C],Outdoor Humidity Ratio at Peak Load [kgWater/kgDryAir],Minimum Outdoor Air Flow Rate [m3/s],Heat Gain Rate from DOAS [W]
+,None,,,,,,,,,,,,,,
+The Design Load is the space sensible load only. It does not include any system effects or ventilation loads. Values shown include multipliers.
+
+
+Zone Sensible Cooling
+
+,,Calculated Design Load [W],User Design Load [W],User Design Load per Area [W/m2],Calculated Design Air Flow [m3/s],User Design Air Flow [m3/s],Design Day Name,Date/Time Of Peak {TIMESTAMP},Thermostat Setpoint Temperature at Peak Load [C],Indoor Temperature at Peak Load [C],Indoor Humidity Ratio at Peak Load [kgWater/kgDryAir],Outdoor Temperature at Peak Load [C],Outdoor Humidity Ratio at Peak Load [kgWater/kgDryAir],Minimum Outdoor Air Flow Rate [m3/s],Heat Gain Rate from DOAS [W]
+,None,,,,,,,,,,,,,,
+The Design Load is the zone sensible load only. It does not include any system effects or ventilation loads. Values shown include multipliers.
+
+
+Space Sensible Heating
+
+,,Calculated Design Load [W],User Design Load [W],User Design Load per Area [W/m2],Calculated Design Air Flow [m3/s],User Design Air Flow [m3/s],Design Day Name,Date/Time Of Peak {TIMESTAMP},Thermostat Setpoint Temperature at Peak Load [C],Indoor Temperature at Peak Load [C],Indoor Humidity Ratio at Peak Load [kgWater/kgDryAir],Outdoor Temperature at Peak Load [C],Outdoor Humidity Ratio at Peak Load [kgWater/kgDryAir],Minimum Outdoor Air Flow Rate [m3/s],Heat Gain Rate from DOAS [W]
+,None,,,,,,,,,,,,,,
+The Design Load is the space sensible load only. It does not include any system effects or ventilation loads. Values shown include multipliers.
+
+
+Zone Sensible Heating
+
+,,Calculated Design Load [W],User Design Load [W],User Design Load per Area [W/m2],Calculated Design Air Flow [m3/s],User Design Air Flow [m3/s],Design Day Name,Date/Time Of Peak {TIMESTAMP},Thermostat Setpoint Temperature at Peak Load [C],Indoor Temperature at Peak Load [C],Indoor Humidity Ratio at Peak Load [kgWater/kgDryAir],Outdoor Temperature at Peak Load [C],Outdoor Humidity Ratio at Peak Load [kgWater/kgDryAir],Minimum Outdoor Air Flow Rate [m3/s],Heat Gain Rate from DOAS [W]
+,None,,,,,,,,,,,,,,
+The Design Load is the zone sensible load only. It does not include any system effects or ventilation loads. Values shown include multipliers.
+
+
+System Design Air Flow Rates
+
+,,Calculated cooling [m3/s],User cooling [m3/s],Calculated heating [m3/s],User heating [m3/s],Adjusted cooling [m3/s],Adjusted heating [m3/s],Adjusted main [m3/s],Calculated Heating Air Flow Ratio [],User Heating Air Flow Ratio []
+,None,,,,,,,,,
+
+
+Plant Loop Coincident Design Fluid Flow Rate Adjustments
+
+,,Previous Design Volume Flow Rate [m3/s],Algorithm Volume Flow Rate [m3/s],Coincident Design Volume Flow Rate [m3/s],Coincident Size Adjusted,Peak Sizing Period Name,Peak Day into Period {TIMESTAMP}[day],Peak Hour Of Day {TIMESTAMP}[hr],Peak Step Start Minute {TIMESTAMP}[min]
+,None,,,,,,,,
+
+
+Coil Sizing Summary
+
+,,Coil Type,HVAC Type,HVAC Name,Coil Final Gross Total Capacity [W],Coil Final Gross Sensible Capacity [W],Coil Final Reference Air Volume Flow Rate [m3/s],Coil Final Reference Plant Fluid Volume Flow Rate [m3/s],Coil U-value Times Area Value [W/K],Design Day Name at Sensible Ideal Loads Peak,Date/Time at Sensible Ideal Loads Peak,Design Day Name at Air Flow Ideal Loads Peak,Date/Time at Air Flow Ideal Loads Peak,Coil Total Capacity at Ideal Loads Peak [W],Coil Sensible Capacity at Ideal Loads Peak [W],Coil Air Volume Flow Rate at Ideal Loads Peak [m3/s],Coil Entering Air Drybulb at Ideal Loads Peak [C],Coil Entering Air Wetbulb at Ideal Loads Peak [C],Coil Entering Air Humidity Ratio at Ideal Loads Peak [kgWater/kgDryAir],Coil Leaving Air Drybulb at Ideal Loads Peak [C],Coil Leaving Air Wetbulb at Ideal Loads Peak [C],Coil Leaving Air Humidity Ratio at Ideal Loads Peak [kgWater/kgDryAir],Outdoor Air Drybulb at Ideal Loads Peak [C],Outdoor Air Humidity Ratio at Ideal Loads Peak [kgWater/kgDryAir],Outdoor Air Wetbulb at Ideal Loads Peak [C],Outdoor Air Flow Percentage at Ideal Loads Peak [%],Zone Air Drybulb at Ideal Loads Peak [C],Zone Air Humidity Ratio at Ideal Loads Peak [kgWater/kgDryAir],Zone Air Relative Humidity at Ideal Loads Peak [%],Zone Sensible Heat Gain at Ideal Loads Peak [W],Zone Latent Heat Gain at Ideal Loads Peak [W],Coil Total Capacity at Rating Conditions [W],Coil Sensible Capacity at Rating Conditions [W]
+,None,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Coil Sizing Details
+FOR:,Entire Facility
+Coils
+
+,,Coil Type,Coil Location,HVAC Type,HVAC Name,Zone Name(s),System Sizing Method Concurrence,System Sizing Method Capacity,System Sizing Method Air Flow,Autosized Coil Capacity?,Autosized Coil Airflow?,Autosized Coil Water Flow?,OA Pretreated prior to coil inlet?,Coil Final Gross Total Capacity [W],Coil Final Gross Sensible Capacity [W],Coil Final Reference Air Volume Flow Rate [m3/s],Coil Final Reference Plant Fluid Volume Flow Rate [m3/s],Coil U-value Times Area Value [W/K],Terminal Unit Reheat Coil Multiplier,DX Coil Capacity Increase Ratio from Too Low Flow/Capacity Ratio,DX Coil Capacity Decrease Ratio from Too High Flow/Capacity Ratio,Moist Air Heat Capacity [J/kg-K],Dry Air Heat Capacity [J/kg-K],Standard Air Density Adjusted for Elevation [kg/m3],Supply Fan Name for Coil,Supply Fan Type for Coil,Supply Fan Maximum Air Volume Flow Rate [m3/s],Supply Fan Maximum Air Mass Flow Rate [kg/s],Plant Name for Coil,Plant Fluid Specific Heat Capacity [J/kg-K],Plant Fluid Density [kg/m3],Plant Maximum Fluid Mass Flow Rate [kg/s],Plant Design Fluid Return Temperature [C],Plant Design Fluid Supply Temperature [C],Plant Design Fluid Temperature Difference [deltaC],Plant Design Capacity [W],Coil Capacity Percentage of Plant Design Capacity [%],Coil Fluid Flow Rate Percentage of Plant Design Flow Rate [%],Design Day Name at Sensible Ideal Loads Peak,Date/Time at Sensible Ideal Loads Peak,Design Day Name at Total Ideal Loads Peak,Date/Time at Total Ideal Loads Peak,Design Day Name at Air Flow Ideal Loads Peak,Date/Time at Air Flow Ideal Loads Peak,Peak Load Type to Size On,Coil Total Capacity at Ideal Loads Peak [W],Coil Sensible Capacity at Ideal Loads Peak [W],Coil Off-Rating Capacity Modifier at Ideal Loads Peak [ ],Coil Air Mass Flow Rate at Ideal Loads Peak [kg/s],Coil Air Volume Flow Rate at Ideal Loads Peak [m3/s],Coil Entering Air Drybulb at Ideal Loads Peak [C],Coil Entering Air Wetbulb at Ideal Loads Peak [C],Coil Entering Air Humidity Ratio at Ideal Loads Peak [kgWater/kgDryAir],Coil Entering Air Enthalpy at Ideal Loads Peak [J/kg],Coil Leaving Air Drybulb at Ideal Loads Peak [C],Coil Leaving Air Wetbulb at Ideal Loads Peak [C],Coil Leaving Air Humidity Ratio at Ideal Loads Peak [kgWater/kgDryAir],Coil Leaving Air Enthalpy at Ideal Loads Peak [J/kg],Coil Plant Fluid Mass Flow Rate at Ideal Loads Peak [kg/s],Coil Entering Plant Fluid Temperature at Ideal Loads Peak [C],Coil Leaving Plant Fluid Temperature at Ideal Loads Peak [C],Coil Plant Fluid Temperature Difference at Ideal Loads Peak [deltaC],Supply Fan Air Heat Gain at Ideal Loads Peak [W],Coil and Fan Net Total Capacity at Ideal Loads Peak [W],Outdoor Air Drybulb at Ideal Loads Peak [C],Outdoor Air Humidity Ratio at Ideal Loads Peak [kgWater/kgDryAir],Outdoor Air Wetbulb at Ideal Loads Peak [C],Outdoor Air Volume Flow Rate at Ideal Loads Peak [m3/s],Outdoor Air Flow Percentage at Ideal Loads Peak [%],System Return Air Drybulb at Ideal Loads Peak [C],System Return Air Humidity Ratio at Ideal Loads Peak [kgWater/kgDryAir],Zone Air Drybulb at Ideal Loads Peak [C],Zone Air Humidity Ratio at Ideal Loads Peak [kgWater/kgDryAir],Zone Air Relative Humidity at Ideal Loads Peak [%],Zone Sensible Heat Gain at Ideal Loads Peak [W],Zone Latent Heat Gain at Ideal Loads Peak [W],Coil Total Capacity at Rating Conditions [W],Coil Sensible Capacity at Rating Conditions [W],Coil Air Mass Flow Rate at Rating Conditions [kg/s],Coil Entering Air Drybulb at Rating Conditions [C],Coil Entering Air Wetbulb at Rating Conditions [C],Coil Entering Air Humidity Ratio at Rating Conditions [kgWater/kgDryAir],Coil Entering Air Enthalpy at Rating Conditions [J/kg],Coil Leaving Air Drybulb at Rating Conditions [C],Coil Leaving Air Wetbulb at Rating Conditions [C],Coil Leaving Air Humidity Ratio at Rating Conditions [kgWater/kgDryAir],Coil Leaving Air Enthalpy at Rating Conditions [J/kg]
+,None,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+
+
+Coil Connections
+
+,,Coil Name,Coil Type,Coil Location,HVAC Type,HVAC Name,Zone Name(s),Supply Fan Name for HVAC,Supply Fan Type for HVAC,Airloop Name,Plant Name for Coil,Plant Loop Name
+,None,,,,,,,,,,,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,System Summary
+FOR:,Entire Facility
+Economizer
+
+,,High Limit Shutoff Control,Minimum Outdoor Air [m3/s],Maximum Outdoor Air [m3/s],Return Air Temp Limit,Return Air Enthalpy Limit,Outdoor Air Temperature Limit [C],Outdoor Air Enthalpy Limit [C],AirLoopHVAC:OutdoorAirSystem Name
+,None,,,,,,,,
+
+
+Demand Controlled Ventilation using Controller:MechanicalVentilation
+
+,,Controller:MechanicalVentilation Name,Outdoor Air Per Person [m3/s-person],Outdoor Air Per Area [m3/s-m2],Outdoor Air Per Zone [m3/s],Outdoor Air ACH [ach],Outdoor Air Method,Outdoor Air Schedule Name,Air Distribution Effectiveness in Cooling Mode,Air Distribution Effectiveness in Heating Mode,Air Distribution Effectiveness Schedule Name,Type
+,None,,,,,,,,,,,
+
+
+Time Not Comfortable Based on Simple ASHRAE 55-2004
+
+,,Winter Clothes [hr],Summer Clothes [hr],Summer or Winter Clothes [hr]
+,THERMAL_ZONE_FLOOR_1,7365.17,7639.67,6476.00
+,THERMAL_ZONE_FLOOR_2,7489.17,7608.33,6559.00
+,THERMAL_ZONE_FLOOR_3,7552.17,7623.00,6622.17
+,THERMAL_ZONE_FLOOR_4,7576.33,7632.17,6646.67
+,THERMAL_ZONE_FLOOR_5,7585.67,7635.17,6655.50
+,THERMAL_ZONE_FLOOR_6,7588.33,7635.67,6658.83
+,THERMAL_ZONE_FLOOR_7,7589.17,7633.67,6655.83
+,THERMAL_ZONE_FLOOR_8,7585.50,7632.17,6647.50
+,THERMAL_ZONE_FLOOR_9,7578.17,7636.33,6638.33
+,THERMAL_ZONE_FLOOR_10,7565.17,7607.00,6602.67
+,Facility,7770.00,7983.50,6829.00
+Aggregated over the RunPeriods for Weather
+
+
+Time Setpoint Not Met
+
+,,During Heating [hr],During Cooling [hr],During Occupied Heating [hr],During Occupied Cooling [hr]
+,THERMAL_ZONE_FLOOR_1,5744.50,755.50,5744.50,755.50
+,THERMAL_ZONE_FLOOR_2,5706.00,904.67,5706.00,904.67
+,THERMAL_ZONE_FLOOR_3,5684.83,987.83,5684.83,987.83
+,THERMAL_ZONE_FLOOR_4,5680.33,1022.83,5680.33,1022.83
+,THERMAL_ZONE_FLOOR_5,5680.50,1035.33,5680.50,1035.33
+,THERMAL_ZONE_FLOOR_6,5684.17,1036.67,5684.17,1036.67
+,THERMAL_ZONE_FLOOR_7,5688.50,1027.83,5688.50,1027.83
+,THERMAL_ZONE_FLOOR_8,5698.50,1012.00,5698.50,1012.00
+,THERMAL_ZONE_FLOOR_9,5714.83,984.33,5714.83,984.33
+,THERMAL_ZONE_FLOOR_10,5753.00,932.17,5753.00,932.17
+,Facility,5824.00,1064.33,5824.00,1064.33
+Aggregated over the RunPeriods for Weather
+
+
+Thermostat Schedules
+
+,,Thermostat Name 1,Control Type Schedule,Control Type,Control Type Name,Heating Schedule,Cooling Schedule
+,THERMAL_ZONE_FLOOR_1,THERMOSTAT_F1,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F1,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+,THERMAL_ZONE_FLOOR_2,THERMOSTAT_F2,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F2,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+,THERMAL_ZONE_FLOOR_3,THERMOSTAT_F3,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F3,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+,THERMAL_ZONE_FLOOR_4,THERMOSTAT_F4,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F4,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+,THERMAL_ZONE_FLOOR_5,THERMOSTAT_F5,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F5,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+,THERMAL_ZONE_FLOOR_6,THERMOSTAT_F6,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F6,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+,THERMAL_ZONE_FLOOR_7,THERMOSTAT_F7,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F7,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+,THERMAL_ZONE_FLOOR_8,THERMOSTAT_F8,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F8,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+,THERMAL_ZONE_FLOOR_9,THERMOSTAT_F9,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F9,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+,THERMAL_ZONE_FLOOR_10,THERMOSTAT_F10,THERMOSTAT_CONTROL_TYPE,DualSetPointWithDeadBand,DUAL_SETPOINT_F10,HEATING_SETPOINT_SCHEDULE,COOLING_SETPOINT_SCHEDULE
+
+
+Fan Operation
+
+,,Occupied Time [hr],Occupied Continuous Fan [hr],Occupied Cycling Fan [hr],Occupied Fan Off [hr],Unoccupied Time [hr],Unoccupied Continuous Fan [hr],Unoccupied Cycling Fan [hr],Unoccupied Fan Off [hr]
+,None,,,,,,,,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,HVAC Topology
+FOR:,Entire Facility
+Air Loop Supply Side Component Arrangement
+
+,,Airloop Name,Splitter Name,Supply Branch Name,Supply Branch Type,Component Type,Component Name,Sub-Component Type,Sub-Component Name,Sub-Sub-Component Type,Sub-Sub-Component Name,Mixer Name
+,None,,,,,,,,,,,
+
+
+Air Loop Demand Side Component Arrangement
+
+,,Airloop Name,Supply Branch Name,Supply Branch Type,Supply Path Component Type,Supply Path Component Name,Terminal Unit Type,Terminal Unit Name,Zone Name,Return Path Component Type,Return Path Component Name
+,None,,,,,,,,,,
+
+
+Zone Equipment Component Arrangement
+
+,,Zone Name,Component Type,Component Name,Sub-Component Type,Sub-Component Name,Sub-Sub-Component Type,Sub-Sub-Component Name
+,1,THERMAL_ZONE_FLOOR_1,,,,,,
+,2,THERMAL_ZONE_FLOOR_1,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F1,,,,
+,3,THERMAL_ZONE_FLOOR_2,,,,,,
+,4,THERMAL_ZONE_FLOOR_2,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F2,,,,
+,5,THERMAL_ZONE_FLOOR_3,,,,,,
+,6,THERMAL_ZONE_FLOOR_3,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F3,,,,
+,7,THERMAL_ZONE_FLOOR_4,,,,,,
+,8,THERMAL_ZONE_FLOOR_4,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F4,,,,
+,9,THERMAL_ZONE_FLOOR_5,,,,,,
+,10,THERMAL_ZONE_FLOOR_5,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F5,,,,
+,11,THERMAL_ZONE_FLOOR_6,,,,,,
+,12,THERMAL_ZONE_FLOOR_6,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F6,,,,
+,13,THERMAL_ZONE_FLOOR_7,,,,,,
+,14,THERMAL_ZONE_FLOOR_7,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F7,,,,
+,15,THERMAL_ZONE_FLOOR_8,,,,,,
+,16,THERMAL_ZONE_FLOOR_8,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F8,,,,
+,17,THERMAL_ZONE_FLOOR_9,,,,,,
+,18,THERMAL_ZONE_FLOOR_9,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F9,,,,
+,19,THERMAL_ZONE_FLOOR_10,,,,,,
+,20,THERMAL_ZONE_FLOOR_10,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F10,,,,
+
+
+Plant Loop Component Arrangement
+
+,,Loop Type,Loop Name,Side,Splitter Name,Branch Name,Component Type,Component Name,Mixer Name
+,1,PlantLoop,DISTRICT_HEATING_LOOP,Supply,,,,,
+,2,PlantLoop,DISTRICT_HEATING_LOOP,Supply,,SUPPLY_PUMP_BRANCH,PIPE:ADIABATIC,SUPPLY_INLET_PIPE,
+,3,PlantLoop,DISTRICT_HEATING_LOOP,Supply,,SUPPLY_PUMP_BRANCH,PUMP:CONSTANTSPEED,DISTRICT_HEATING_PUMP,
+,4,PlantLoop,DISTRICT_HEATING_LOOP,Supply,SUPPLY_SPLITTER,DISTRICT_HEATING_BRANCH,DISTRICTHEATING:WATER,PURCHASED_DISTRICT_HEATING,SUPPLY_MIXER
+,5,PlantLoop,DISTRICT_HEATING_LOOP,Supply,SUPPLY_SPLITTER,SUPPLY_BYPASS_BRANCH,PIPE:ADIABATIC,SUPPLY_BYPASS_PIPE,SUPPLY_MIXER
+,6,PlantLoop,DISTRICT_HEATING_LOOP,Supply,,SUPPLY_OUTLET_BRANCH,PIPE:ADIABATIC,SUPPLY_OUTLET_PIPE,
+,7,PlantLoop,DISTRICT_HEATING_LOOP,Demand,,,,,
+,8,PlantLoop,DISTRICT_HEATING_LOOP,Demand,,DEMAND_INLET_BRANCH,PIPE:ADIABATIC,DEMAND_INLET_PIPE,
+,9,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F1,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F1,DEMAND_MIXER
+,10,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F2,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F2,DEMAND_MIXER
+,11,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F3,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F3,DEMAND_MIXER
+,12,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F4,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F4,DEMAND_MIXER
+,13,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F5,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F5,DEMAND_MIXER
+,14,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F6,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F6,DEMAND_MIXER
+,15,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F7,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F7,DEMAND_MIXER
+,16,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F8,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F8,DEMAND_MIXER
+,17,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F9,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F9,DEMAND_MIXER
+,18,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,RADIATOR_BRANCH_F10,ZONEHVAC:BASEBOARD:CONVECTIVE:WATER,HYDRONIC_RADIATOR_F10,DEMAND_MIXER
+,19,PlantLoop,DISTRICT_HEATING_LOOP,Demand,DEMAND_SPLITTER,DEMAND_BYPASS_BRANCH,PIPE:ADIABATIC,DEMAND_BYPASS_PIPE,DEMAND_MIXER
+,20,PlantLoop,DISTRICT_HEATING_LOOP,Demand,,DEMAND_OUTLET_BRANCH,PIPE:ADIABATIC,DEMAND_OUTLET_PIPE,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Outdoor Air Summary
+FOR:,Entire Facility
+Average Outdoor Air During Occupied Hours
+
+,,Average Number of Occupants,Nominal Number of Occupants,Zone Volume [m3],Mechanical Ventilation [ach],Infiltration [ach],AFN Infiltration [ach],Simple Ventilation [ach]
+,THERMAL_ZONE_FLOOR_1,4.39,10.97,1151.83,0.000,0.308,0.000,0.599
+,THERMAL_ZONE_FLOOR_2,4.39,10.97,1151.83,0.000,0.308,0.000,0.599
+,THERMAL_ZONE_FLOOR_3,4.39,10.97,1151.83,0.000,0.308,0.000,0.599
+,THERMAL_ZONE_FLOOR_4,4.39,10.97,1151.83,0.000,0.308,0.000,0.599
+,THERMAL_ZONE_FLOOR_5,4.39,10.97,1151.83,0.000,0.308,0.000,0.599
+,THERMAL_ZONE_FLOOR_6,4.39,10.97,1151.83,0.000,0.308,0.000,0.599
+,THERMAL_ZONE_FLOOR_7,4.39,10.97,1151.83,0.000,0.308,0.000,0.599
+,THERMAL_ZONE_FLOOR_8,4.39,10.97,1151.83,0.000,0.308,0.000,0.599
+,THERMAL_ZONE_FLOOR_9,4.39,10.97,1151.83,0.000,0.308,0.000,0.599
+,THERMAL_ZONE_FLOOR_10,4.39,10.97,1151.83,0.000,0.308,0.000,0.598
+Values shown for a single zone without multipliers
+
+
+Minimum Outdoor Air During Occupied Hours
+
+,,Average Number of Occupants,Nominal Number of Occupants,Zone Volume [m3],Mechanical Ventilation [ach],Infiltration [ach],AFN Infiltration [ach],Simple Ventilation [ach]
+,THERMAL_ZONE_FLOOR_1,4.39,10.97,1151.83,0.000,0.025,0.000,0.049
+,THERMAL_ZONE_FLOOR_2,4.39,10.97,1151.83,0.000,0.025,0.000,0.049
+,THERMAL_ZONE_FLOOR_3,4.39,10.97,1151.83,0.000,0.025,0.000,0.048
+,THERMAL_ZONE_FLOOR_4,4.39,10.97,1151.83,0.000,0.025,0.000,0.048
+,THERMAL_ZONE_FLOOR_5,4.39,10.97,1151.83,0.000,0.025,0.000,0.048
+,THERMAL_ZONE_FLOOR_6,4.39,10.97,1151.83,0.000,0.025,0.000,0.048
+,THERMAL_ZONE_FLOOR_7,4.39,10.97,1151.83,0.000,0.025,0.000,0.048
+,THERMAL_ZONE_FLOOR_8,4.39,10.97,1151.83,0.000,0.025,0.000,0.048
+,THERMAL_ZONE_FLOOR_9,4.39,10.97,1151.83,0.000,0.025,0.000,0.048
+,THERMAL_ZONE_FLOOR_10,4.39,10.97,1151.83,0.000,0.025,0.000,0.048
+Values shown for a single zone without multipliers
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Outdoor Air Details
+FOR:,Entire Facility
+Mechanical Ventilation Parameters by Zone
+
+,,AirLoop Name,Average Number of Occupants,Nominal Number of Occupants,Zone Volume [m3],Zone Area [m2],Design Zone Outdoor Airflow - Voz [m3/s],Minimum Dynamic Target Ventilation - Voz-dyn-min [m3/s],Zone Multiplier
+,THERMAL_ZONE_FLOOR_1,,4.39,10.97,1151.83,365.66,,0.000,1
+,THERMAL_ZONE_FLOOR_2,,4.39,10.97,1151.83,365.66,,0.000,1
+,THERMAL_ZONE_FLOOR_3,,4.39,10.97,1151.83,365.66,,0.000,1
+,THERMAL_ZONE_FLOOR_4,,4.39,10.97,1151.83,365.66,,0.000,1
+,THERMAL_ZONE_FLOOR_5,,4.39,10.97,1151.83,365.66,,0.000,1
+,THERMAL_ZONE_FLOOR_6,,4.39,10.97,1151.83,365.66,,0.000,1
+,THERMAL_ZONE_FLOOR_7,,4.39,10.97,1151.83,365.66,,0.000,1
+,THERMAL_ZONE_FLOOR_8,,4.39,10.97,1151.83,365.66,,0.000,1
+,THERMAL_ZONE_FLOOR_9,,4.39,10.97,1151.83,365.66,,0.000,1
+,THERMAL_ZONE_FLOOR_10,,4.39,10.97,1151.83,365.66,,0.000,1
+,Total Facility,,43.95,109.70,11518.31,3656.61,0.0000,0.000,
+Values shown for a single zone without multipliers. Total Facility includes multipliers.
+
+
+Total Outdoor Air by Zone
+
+,,Mechanical Ventilation [m3],Natural Ventilation [m3],Total Ventilation [m3],Infiltration [m3],Total Ventilation and Infiltration [m3],Dynamic Target Ventilation - Voz-dyn [m3],Time Below Voz-dyn [hr],Time At Voz-dyn [hr],Time Above Voz-dyn [hr],Time Above Zero When Unoccupied [hr],Zone Multiplier
+,THERMAL_ZONE_FLOOR_1,0.00,6085285.98,6085285.98,3132130.77,9217416.75,0.00,0.00,0.00,8760.00,0.00,1
+,THERMAL_ZONE_FLOOR_2,0.00,6085730.24,6085730.24,3132359.44,9218089.68,0.00,0.00,0.00,8760.00,0.00,1
+,THERMAL_ZONE_FLOOR_3,0.00,6086174.57,6086174.57,3132588.14,9218762.71,0.00,0.00,0.00,8760.00,0.00,1
+,THERMAL_ZONE_FLOOR_4,0.00,6086618.97,6086618.97,3132816.87,9219435.84,0.00,0.00,0.00,8760.00,0.00,1
+,THERMAL_ZONE_FLOOR_5,0.00,6087063.43,6087063.43,3133045.64,9220109.07,0.00,0.00,0.00,8760.00,0.00,1
+,THERMAL_ZONE_FLOOR_6,0.00,6087507.95,6087507.95,3133274.44,9220782.39,0.00,0.00,0.00,8760.00,0.00,1
+,THERMAL_ZONE_FLOOR_7,0.00,6087952.54,6087952.54,3133503.27,9221455.81,0.00,0.00,0.00,8760.00,0.00,1
+,THERMAL_ZONE_FLOOR_8,0.00,6088397.20,6088397.20,3133732.13,9222129.33,0.00,0.00,0.00,8760.00,0.00,1
+,THERMAL_ZONE_FLOOR_9,0.00,6088841.92,6088841.92,3133961.03,9222802.95,0.00,0.00,0.00,8760.00,0.00,1
+,THERMAL_ZONE_FLOOR_10,0.00,6089286.70,6089286.70,3134189.96,9223476.66,0.00,0.00,0.00,8760.00,0.00,1
+,Total Facility,0.00,60872859.50,60872859.50,31331601.69,92204461.19,0.00,0.00,0.00,8760.00,0.00,
+Values shown for a single zone without multipliers. Total Facility includes multipliers.
+
+
+Average Outdoor Air During Occupancy by Zone - Flow Rates
+
+,,Mechanical Ventilation [m3/s],Natural Ventilation [m3/s],Total Ventilation [m3/s],Infiltration [m3/s],Total Ventilation and Infiltration [m3/s],Dynamic Target Ventilation - Voz-dyn [m3/s],Time Below Voz-dyn [hr],Time At Voz-dyn [hr],Time Above Voz-dyn [hr],Zone Multiplier
+,THERMAL_ZONE_FLOOR_1,0.0000,0.1930,0.1930,0.0993,0.2923,0.0000,0.00,0.00,8760.00,1
+,THERMAL_ZONE_FLOOR_2,0.0000,0.1930,0.1930,0.0993,0.2923,0.0000,0.00,0.00,8760.00,1
+,THERMAL_ZONE_FLOOR_3,0.0000,0.1930,0.1930,0.0993,0.2923,0.0000,0.00,0.00,8760.00,1
+,THERMAL_ZONE_FLOOR_4,0.0000,0.1930,0.1930,0.0993,0.2923,0.0000,0.00,0.00,8760.00,1
+,THERMAL_ZONE_FLOOR_5,0.0000,0.1930,0.1930,0.0993,0.2924,0.0000,0.00,0.00,8760.00,1
+,THERMAL_ZONE_FLOOR_6,0.0000,0.1930,0.1930,0.0994,0.2924,0.0000,0.00,0.00,8760.00,1
+,THERMAL_ZONE_FLOOR_7,0.0000,0.1930,0.1930,0.0994,0.2924,0.0000,0.00,0.00,8760.00,1
+,THERMAL_ZONE_FLOOR_8,0.0000,0.1931,0.1931,0.0994,0.2924,0.0000,0.00,0.00,8760.00,1
+,THERMAL_ZONE_FLOOR_9,0.0000,0.1931,0.1931,0.0994,0.2925,0.0000,0.00,0.00,8760.00,1
+,THERMAL_ZONE_FLOOR_10,0.0000,0.1931,0.1931,0.0994,0.2925,0.0000,0.00,0.00,8760.00,1
+,Total Facility,0.0000,1.9303,1.9303,0.9935,2.9238,0.0000,0.00,0.00,8760.00,
+Values shown for a single zone without multipliers. Total Facility includes multipliers.
+
+
+Total Outdoor Air by AirLoop
+
+,,Mechanical Ventilation [m3],Natural Ventilation [m3],Total Ventilation [m3],Sum Zone Dynamic Target Ventilation - Voz-sum-dyn [m3],Time Below Voz-sum-dyn [hr],Time At Voz-sum-dyn [hr],Time Above Voz-sum-dyn [hr],Time Above Zero When Unoccupied [hr]
+,None,,,,,,,,
+Values shown include multipliers.
+
+
+Average Outdoor Air During Occupancy by AirLoop
+
+,,Mechanical Ventilation [m3/s],Natural Ventilation [m3/s],Total Ventilation [m3/s],Sum Zone Dynamic Target Ventilation - Voz-sum-dyn [m3/s],Time Below Voz-sum-dyn [hr],Time At Voz-sum-dyn [hr],Time Above Voz-sum-dyn [hr]
+,None,,,,,,,
+Values shown include multipliers.
+
+
+Outdoor Air Controller Limiting Factors by AirLoop
+
+,,No Limiting Factor [hr],Limits and Scheduled Limits [hr],Economizer [hr],Exhaust Flow [hr],Mixed Air Flow [hr],High Humidity [hr],Demand Controlled Ventilation [hr],Night Ventilation [hr],Demand Limiting [hr],Energy Management System [hr]
+,None,,,,,,,,,,
+
+
+Average Outdoor Air for Limiting Factors During Occupancy
+
+,,No Limiting Factor [m3/s],Limits and Scheduled Limits [m3/s],Economizer [m3/s],Exhaust Flow [m3/s],Mixed Air Flow [m3/s],High Humidity [m3/s],Demand Controlled Ventilation [m3/s],Night Ventilation [m3/s],Demand Limiting [m3/s],Energy Management System [m3/s]
+,None,,,,,,,,,,
+Values shown include multipliers.
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Object Count Summary
+FOR:,Entire Facility
+Surfaces by Class
+
+,,Total,Outdoors
+,Wall,100,100
+,Floor,10,1
+,Roof,10,1
+,Internal Mass,0,0
+,Building Detached Shading,0,0
+,Fixed Detached Shading,0,0
+,Window,100,100
+,Door,0,0
+,Glass Door,0,0
+,Shading,0,0
+,Overhang,0,0
+,Fin,0,0
+,Tubular Daylighting Device Dome,0,0
+,Tubular Daylighting Device Diffuser,0,0
+
+
+HVAC
+
+,,Count
+,HVAC Air Loops,0
+,Conditioned Zones,10
+,Unconditioned Zones,0
+,Supply Plenums,0
+,Return Plenums,0
+
+
+Input Fields
+
+,,Count
+,IDF Objects,445
+,Defaulted Fields,234
+,Fields with Defaults,1535
+,Autosized Fields,0
+,Autosizable Fields,34
+,Autocalculated Fields,41
+,Autocalculatable Fields,481
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Energy Meters
+FOR:,Entire Facility
+Annual and Peak Values - Electricity
+
+,,Electricity Annual Value [GJ],Electricity Minimum Value [W],Timestamp of Minimum {TIMESTAMP},Electricity Maximum Value [W],Timestamp of Maximum {TIMESTAMP}
+,Electricity:Facility,475.54,4753.59,01-JAN-00:40,24383.60,02-JAN-08:10
+,Electricity:Building,475.38,4753.59,01-JAN-00:10,24133.60,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_1,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,Electricity:SpaceType:GENERAL,475.38,4753.59,01-JAN-00:10,24133.60,01-JAN-08:10
+,InteriorLights:Electricity,244.75,1828.30,01-JAN-00:10,14626.42,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_1,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,InteriorLights:Electricity:SpaceType:GENERAL,244.75,1828.30,01-JAN-00:10,14626.42,01-JAN-08:10
+,General:InteriorLights:Electricity,244.75,1828.30,01-JAN-00:10,14626.42,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_1,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:SpaceType:GENERAL,244.75,1828.30,01-JAN-00:10,14626.42,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_2,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_2,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_2,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_3,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_3,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_3,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_4,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_4,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_4,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_5,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_5,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_5,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_6,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_6,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_6,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_7,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_7,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_7,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_8,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_8,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_8,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_9,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_9,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_9,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,Electricity:Zone:THERMAL_ZONE_FLOOR_10,47.54,475.36,01-JAN-00:10,2413.36,01-JAN-08:10
+,InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_10,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,General:InteriorLights:Electricity:Zone:THERMAL_ZONE_FLOOR_10,24.47,182.83,01-JAN-00:10,1462.64,01-JAN-08:10
+,InteriorEquipment:Electricity,230.63,2925.28,01-JAN-00:10,9507.18,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_1,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,InteriorEquipment:Electricity:SpaceType:GENERAL,230.63,2925.28,01-JAN-00:10,9507.18,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity,230.63,2925.28,01-JAN-00:10,9507.18,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_1,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:SpaceType:GENERAL,230.63,2925.28,01-JAN-00:10,9507.18,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_2,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_2,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_3,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_3,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_4,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_4,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_5,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_5,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_6,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_6,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_7,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_7,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_8,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_8,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_9,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_9,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_10,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Plug Loads:InteriorEquipment:Electricity:Zone:THERMAL_ZONE_FLOOR_10,23.06,292.53,01-JAN-00:10,950.72,01-JAN-06:10
+,Fans:Electricity,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_1,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_1,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_2,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_2,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_3,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_3,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_4,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_4,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_5,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_5,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_6,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_6,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_7,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_7,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_8,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_8,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_9,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_9,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_10,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Ventilation (simple):Fans:Electricity:Zone:THERMAL_ZONE_FLOOR_10,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,ElectricityPurchased:Facility,475.54,4753.59,01-JAN-00:40,24383.60,02-JAN-08:10
+,ElectricityPurchased:Plant,475.54,4753.59,01-JAN-00:40,24383.60,02-JAN-08:10
+,Cogeneration:ElectricityPurchased,475.54,4753.59,01-JAN-00:40,24383.60,02-JAN-08:10
+,General:Cogeneration:ElectricityPurchased,475.54,4753.59,01-JAN-00:40,24383.60,02-JAN-08:10
+,ElectricitySurplusSold:Facility,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,ElectricitySurplusSold:Plant,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Cogeneration:ElectricitySurplusSold,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cogeneration:ElectricitySurplusSold,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,ElectricityNet:Facility,475.54,4753.59,01-JAN-00:40,24383.60,02-JAN-08:10
+,ElectricityNet:Plant,475.54,4753.59,01-JAN-00:40,24383.60,02-JAN-08:10
+,Cogeneration:ElectricityNet,475.54,4753.59,01-JAN-00:40,24383.60,02-JAN-08:10
+,General:Cogeneration:ElectricityNet,475.54,4753.59,01-JAN-00:40,24383.60,02-JAN-08:10
+,Electricity:Plant,0.16,0.00,01-JAN-00:40,250.00,01-JAN-00:10
+,Pumps:Electricity,0.16,0.00,01-JAN-00:40,250.00,01-JAN-00:10
+,General:Pumps:Electricity,0.16,0.00,01-JAN-00:40,250.00,01-JAN-00:10
+Values shown are for all completed run periods - including any simulations run during sizing periods
+
+
+Annual and Peak Values - Natural Gas
+
+,,Natural Gas Annual Value [GJ],Natural Gas Minimum Value [W],Timestamp of Minimum {TIMESTAMP},Natural Gas Maximum Value [W],Timestamp of Maximum {TIMESTAMP}
+,None,,,,,
+Values shown are for all completed run periods - including any simulations run during sizing periods
+
+
+Annual and Peak Values - Cooling
+
+,,Cooling Annual Value [GJ],Cooling Minimum Value [W],Timestamp of Minimum {TIMESTAMP},Cooling Maximum Value [W],Timestamp of Maximum {TIMESTAMP}
+,None,,,,,
+Values shown are for all completed run periods - including any simulations run during sizing periods
+
+
+Annual and Peak Values - Water
+
+,,Annual Value [m3],Minimum Value [m3/s],Timestamp of Minimum {TIMESTAMP},Maximum Value [m3/s],Timestamp of Maximum {TIMESTAMP}
+,None,,,,,
+Values shown are for all completed run periods - including any simulations run during sizing periods
+
+
+Annual and Peak Values - Other by Weight/Mass
+
+,,Annual Value [kg],Minimum Value [kg/s],Timestamp of Minimum {TIMESTAMP},Maximum Value [kg/s],Timestamp of Maximum {TIMESTAMP}
+,Carbon Equivalent:Facility,0.00,0.000,01-JAN-00:10,0.000,01-JAN-00:10
+,CarbonEquivalentEmissions:Carbon Equivalent,0.00,0.000,01-JAN-00:10,0.000,01-JAN-00:10
+Values shown are for all completed run periods - including any simulations run during sizing periods
+
+
+Annual and Peak Values - Other Volumetric
+
+,,Annual Value [m3],Minimum Value [m3/s],Timestamp of Minimum {TIMESTAMP},Maximum Value [m3/s],Timestamp of Maximum {TIMESTAMP}
+,None,,,,,
+Values shown are for all completed run periods - including any simulations run during sizing periods
+
+
+Annual and Peak Values - Other Liquid/Gas
+
+,,Annual Value [L],Minimum Value [L],Timestamp of Minimum {TIMESTAMP},Maximum Value [L],Timestamp of Maximum {TIMESTAMP}
+,None,,,,,
+Values shown are for all completed run periods - including any simulations run during sizing periods
+
+
+Annual and Peak Values - Other
+
+,,Annual Value [GJ],Minimum Value [W],Timestamp of Minimum {TIMESTAMP},Maximum Value [W],Timestamp of Maximum {TIMESTAMP}
+,EnergyTransfer:Facility,0.31,0.00,01-JAN-00:40,1321.72,05-JAN-17:40
+,EnergyTransfer:Building,0.16,0.00,01-JAN-00:40,660.86,05-JAN-17:40
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_1,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Heating:EnergyTransfer,0.16,0.00,01-JAN-00:40,660.86,05-JAN-17:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_1,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Heating:EnergyTransfer,0.16,0.00,01-JAN-00:40,660.86,05-JAN-17:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_1,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Cooling:EnergyTransfer,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_1,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_1,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_2,0.00,0.00,01-JAN-00:10,25.38,02-JAN-17:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_2,0.00,0.00,01-JAN-00:10,25.38,02-JAN-17:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_2,0.00,0.00,01-JAN-00:10,25.38,02-JAN-17:40
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_2,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_2,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_3,0.01,0.00,01-JAN-00:30,60.94,05-JAN-17:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_3,0.01,0.00,01-JAN-00:30,60.94,05-JAN-17:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_3,0.01,0.00,01-JAN-00:30,60.94,05-JAN-17:40
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_3,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_3,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_4,0.02,0.00,01-JAN-00:40,82.43,05-JAN-17:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_4,0.02,0.00,01-JAN-00:40,82.43,05-JAN-17:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_4,0.02,0.00,01-JAN-00:40,82.43,05-JAN-17:40
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_4,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_4,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_5,0.02,0.00,01-JAN-00:40,92.79,05-JAN-17:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_5,0.02,0.00,01-JAN-00:40,92.79,05-JAN-17:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_5,0.02,0.00,01-JAN-00:40,92.79,05-JAN-17:40
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_5,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_5,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_6,0.03,0.00,01-JAN-00:40,97.58,05-JAN-17:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_6,0.03,0.00,01-JAN-00:40,97.58,05-JAN-17:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_6,0.03,0.00,01-JAN-00:40,97.58,05-JAN-17:40
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_6,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_6,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_7,0.03,0.00,01-JAN-00:40,98.66,05-JAN-17:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_7,0.03,0.00,01-JAN-00:40,98.66,05-JAN-17:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_7,0.03,0.00,01-JAN-00:40,98.66,05-JAN-17:40
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_7,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_7,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_8,0.03,0.00,01-JAN-00:40,94.85,05-JAN-17:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_8,0.03,0.00,01-JAN-00:40,94.85,05-JAN-17:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_8,0.03,0.00,01-JAN-00:40,94.85,05-JAN-17:40
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_8,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_8,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_9,0.02,0.00,01-JAN-00:40,88.04,02-DEC-22:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_9,0.02,0.00,01-JAN-00:40,88.04,02-DEC-22:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_9,0.02,0.00,01-JAN-00:40,88.04,02-DEC-22:40
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_9,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_9,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_10,0.02,0.00,01-JAN-00:30,104.48,02-DEC-22:40
+,Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_10,0.02,0.00,01-JAN-00:30,104.48,02-DEC-22:40
+,General:Heating:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_10,0.02,0.00,01-JAN-00:30,104.48,02-DEC-22:40
+,Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_10,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Cooling:EnergyTransfer:Zone:THERMAL_ZONE_FLOOR_10,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,DistrictHeatingWater:Facility,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,DistrictHeatingWater:Plant,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,Heating:DistrictHeatingWater,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,General:Heating:DistrictHeatingWater,0.00,0.00,01-JAN-00:10,0.00,01-JAN-00:10
+,EnergyTransfer:HVAC,0.16,0.00,01-JAN-00:40,660.86,05-JAN-17:40
+,Baseboard:EnergyTransfer,0.16,0.00,01-JAN-00:40,660.86,05-JAN-17:40
+,PlantLoopHeatingDemand:Facility,0.16,0.00,01-JAN-00:40,660.86,05-JAN-17:40
+,PlantLoopHeatingDemand:HVAC,0.16,0.00,01-JAN-00:40,660.86,05-JAN-17:40
+,Baseboard:PlantLoopHeatingDemand,0.16,0.00,01-JAN-00:40,660.86,05-JAN-17:40
+Values shown are for all completed run periods - including any simulations run during sizing periods
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Sensible Heat Gain Summary
+FOR:,Entire Facility
+Annual Building Sensible Heat Gain Components
+
+,,HVAC Zone Eq & Other Sensible Air Heating [GJ],HVAC Zone Eq & Other Sensible Air Cooling [GJ],HVAC Terminal Unit Sensible Air Heating [GJ],HVAC Terminal Unit Sensible Air Cooling [GJ],HVAC Input Heated Surface Heating [GJ],HVAC Input Cooled Surface Cooling [GJ],People Sensible Heat Addition [GJ],Lights Sensible Heat Addition [GJ],Equipment Sensible Heat Addition [GJ],Window Heat Addition [GJ],Interzone Air Transfer Heat Addition [GJ],Infiltration Heat Addition [GJ],Opaque Surface Conduction and Other Heat Addition [GJ],Equipment Sensible Heat Removal [GJ],Window Heat Removal [GJ],Interzone Air Transfer Heat Removal [GJ],Infiltration Heat Removal [GJ],Opaque Surface Conduction and Other Heat Removal [GJ]
+,THERMAL_ZONE_FLOOR_1,0.000,0.000,0.000,0.000,0.000,0.000,12.897,24.475,23.063,51.774,0.000,0.002,0.000,0.000,-13.253,0.000,-85.739,-13.219
+,THERMAL_ZONE_FLOOR_2,0.000,0.000,0.000,0.000,0.000,0.000,12.826,24.475,23.063,51.052,0.000,0.006,0.002,0.000,-12.839,0.000,-84.398,-14.186
+,THERMAL_ZONE_FLOOR_3,0.006,0.000,0.000,0.000,0.000,0.000,12.795,24.475,23.063,50.949,0.000,0.012,0.000,0.000,-12.676,0.000,-83.857,-14.767
+,THERMAL_ZONE_FLOOR_4,0.015,0.000,0.000,0.000,0.000,0.000,12.787,24.475,23.063,50.901,0.000,0.016,0.002,0.000,-12.596,0.000,-83.569,-15.093
+,THERMAL_ZONE_FLOOR_5,0.022,0.000,0.000,0.000,0.000,0.000,12.788,24.475,23.063,50.876,0.000,0.018,0.000,0.000,-12.548,0.000,-83.385,-15.307
+,THERMAL_ZONE_FLOOR_6,0.025,0.000,0.000,0.000,0.000,0.000,12.795,24.475,23.063,50.895,0.000,0.019,0.000,0.000,-12.515,0.000,-83.231,-15.526
+,THERMAL_ZONE_FLOOR_7,0.026,0.000,0.000,0.000,0.000,0.000,12.808,24.475,23.063,50.943,0.000,0.019,0.001,0.000,-12.481,0.000,-83.037,-15.818
+,THERMAL_ZONE_FLOOR_8,0.026,0.000,0.000,0.000,0.000,0.000,12.829,24.475,23.063,51.051,0.000,0.020,0.000,0.000,-12.431,0.000,-82.709,-16.323
+,THERMAL_ZONE_FLOOR_9,0.022,0.000,0.000,0.000,0.000,0.000,12.860,24.475,23.063,51.417,0.000,0.021,0.000,0.000,-12.323,0.000,-82.067,-17.467
+,THERMAL_ZONE_FLOOR_10,0.015,0.000,0.000,0.000,0.000,0.000,12.918,24.475,23.063,52.449,0.000,0.036,0.000,0.000,-12.081,0.000,-80.698,-20.177
+,Total Facility,0.157,0.000,0.000,0.000,0.000,0.000,128.303,244.748,230.629,512.307,0.000,0.169,0.006,0.000,-125.742,0.000,-832.689,-157.882
+
+
+Peak Cooling Sensible Heat Gain Components
+
+,,Time of Peak {TIMESTAMP},HVAC Zone Eq & Other Sensible Air Heating [W],HVAC Zone Eq & Other Sensible Air Cooling [W],HVAC Terminal Unit Sensible Air Heating [W],HVAC Terminal Unit Sensible Air Cooling [W],HVAC Input Heated Surface Heating [W],HVAC Input Cooled Surface Cooling [W],People Sensible Heat Addition [W],Lights Sensible Heat Addition [W],Equipment Sensible Heat Addition [W],Window Heat Addition [W],Interzone Air Transfer Heat Addition [W],Infiltration Heat Addition [W],Opaque Surface Conduction and Other Heat Addition [W],Equipment Sensible Heat Removal [W],Window Heat Removal [W],Interzone Air Transfer Heat Removal [W],Infiltration Heat Removal [W],Opaque Surface Conduction and Other Heat Removal [W]
+,THERMAL_ZONE_FLOOR_1,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_3,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_4,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_5,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_6,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_7,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_8,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_9,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_10,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Total Facility,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+Peak Heating Sensible Heat Gain Components
+
+,,Time of Peak {TIMESTAMP},HVAC Zone Eq & Other Sensible Air Heating [W],HVAC Zone Eq & Other Sensible Air Cooling [W],HVAC Terminal Unit Sensible Air Heating [W],HVAC Terminal Unit Sensible Air Cooling [W],HVAC Input Heated Surface Heating [W],HVAC Input Cooled Surface Cooling [W],People Sensible Heat Addition [W],Lights Sensible Heat Addition [W],Equipment Sensible Heat Addition [W],Window Heat Addition [W],Interzone Air Transfer Heat Addition [W],Infiltration Heat Addition [W],Opaque Surface Conduction and Other Heat Addition [W],Equipment Sensible Heat Removal [W],Window Heat Removal [W],Interzone Air Transfer Heat Removal [W],Infiltration Heat Removal [W],Opaque Surface Conduction and Other Heat Removal [W]
+,THERMAL_ZONE_FLOOR_1,-,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,THERMAL_ZONE_FLOOR_2,02-JAN-17:40,25.38,0.00,0.00,0.00,0.00,0.00,391.71,639.91,950.72,0.00,0.00,0.00,2679.27,0.00,-1054.79,0.00,-3632.20,0.00
+,THERMAL_ZONE_FLOOR_3,05-JAN-17:40,60.94,0.00,0.00,0.00,0.00,0.00,394.91,639.91,950.72,0.00,0.00,0.00,3733.76,0.00,-1222.22,0.00,-4558.02,0.00
+,THERMAL_ZONE_FLOOR_4,05-JAN-17:40,82.43,0.00,0.00,0.00,0.00,0.00,394.91,639.91,950.72,0.00,0.00,0.00,3647.19,0.00,-1208.98,0.00,-4506.18,0.00
+,THERMAL_ZONE_FLOOR_5,05-JAN-17:40,92.79,0.00,0.00,0.00,0.00,0.00,394.91,639.91,950.72,0.00,0.00,0.00,3610.14,0.00,-1203.18,0.00,-4485.29,0.00
+,THERMAL_ZONE_FLOOR_6,05-JAN-17:40,97.58,0.00,0.00,0.00,0.00,0.00,394.91,639.91,950.72,0.00,0.00,0.00,3598.19,0.00,-1201.37,0.00,-4479.93,0.00
+,THERMAL_ZONE_FLOOR_7,05-JAN-17:40,98.66,0.00,0.00,0.00,0.00,0.00,394.91,639.91,950.72,0.00,0.00,0.00,3602.82,0.00,-1202.14,0.00,-4484.88,0.00
+,THERMAL_ZONE_FLOOR_8,05-JAN-17:40,94.85,0.00,0.00,0.00,0.00,0.00,394.91,639.91,950.72,0.00,0.00,0.00,3630.28,0.00,-1207.12,0.00,-4503.55,0.00
+,THERMAL_ZONE_FLOOR_9,02-DEC-22:40,88.04,0.00,0.00,0.00,0.00,0.00,65.82,914.15,292.53,0.00,0.00,0.00,2223.24,0.00,-819.50,0.00,-2764.28,0.00
+,THERMAL_ZONE_FLOOR_10,02-DEC-22:40,104.48,0.00,0.00,0.00,0.00,0.00,65.82,914.15,292.53,0.00,0.00,0.00,2163.25,0.00,-812.58,0.00,-2727.65,0.00
+,Total Facility,05-JAN-17:40,660.86,0.00,0.00,0.00,0.00,0.00,3949.13,6399.06,9507.18,0.00,0.00,0.00,37707.68,0.00,-12297.72,0.00,-45926.18,0.00
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,LEED Summary
+FOR:,Entire Facility
+Sec1.1A-General Information
+
+,,Data
+,Weather File,ANNUAL_SIMULATION ** Dalsjofors VG SWE SRC-TMYx WMO#=025361
+,Total gross floor area [m2],3656.61
+
+
+EAp2-1. Space Usage Type
+
+,,Space Area [m2],Regularly Occupied Area [m2],Unconditioned Area [m2],Typical Hours/Week in Operation [hr/wk]
+,THERMAL_ZONE_FLOOR_1,365.66,365.66,0.00,168.00
+,THERMAL_ZONE_FLOOR_2,365.66,365.66,0.00,168.00
+,THERMAL_ZONE_FLOOR_3,365.66,365.66,0.00,168.00
+,THERMAL_ZONE_FLOOR_4,365.66,365.66,0.00,168.00
+,THERMAL_ZONE_FLOOR_5,365.66,365.66,0.00,168.00
+,THERMAL_ZONE_FLOOR_6,365.66,365.66,0.00,168.00
+,THERMAL_ZONE_FLOOR_7,365.66,365.66,0.00,168.00
+,THERMAL_ZONE_FLOOR_8,365.66,365.66,0.00,168.00
+,THERMAL_ZONE_FLOOR_9,365.66,365.66,0.00,168.00
+,THERMAL_ZONE_FLOOR_10,365.66,365.66,0.00,168.00
+,Totals,3656.61,3656.61,0.00,
+
+
+EAp2-2. Advisory Messages
+
+,,Data
+,Number of hours heating loads not met,5824.00
+,Number of hours cooling loads not met,1064.33
+,Number of hours not met,6888.33
+
+
+EAp2-3. Energy Type Summary
+
+,,Utility Rate,Virtual Rate [$/unit energy],Units of Energy,Units of Demand
+,None,,,,
+
+
+EAp2-4/5. Performance Rating Method Compliance
+
+,,Electricity Energy Use [GJ],Electricity Demand [W],Natural Gas Energy Use [GJ],Natural Gas Demand [W],Gasoline Use [GJ],Gasoline Demand [W],Diesel Use [GJ],Diesel Demand [W],Coal Use [GJ],Coal Demand [W],Fuel Oil No 1 Use [GJ],Fuel Oil No 1 Demand [W],Fuel Oil No 2 Use [GJ],Fuel Oil No 2 Demand [W],Propane Use [GJ],Propane Demand [W],Other Fuel 1 Use [GJ],Other Fuel 1 Demand [W],Other Fuel 2 Use [GJ],Other Fuel 2 Demand [W],District Cooling Use [GJ],District Cooling Demand [W],District Heating Water Use [GJ],District Heating Water Demand [W],District Heating Steam Use [GJ],District Heating Steam Demand [W]
+,Heating -- General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Cooling -- General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Lighting -- General,244.75,14626.42,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Lighting -- Not Subdivided,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Interior Equipment -- Plug Loads,230.63,9507.18,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Exterior Equipment -- Not Subdivided,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Fans -- Ventilation (simple),0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Pumps -- General,0.16,250.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Rejection -- Not Subdivided,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Humidification -- Not Subdivided,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Heat Recovery -- Not Subdivided,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Water Systems -- Not Subdivided,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Refrigeration -- Not Subdivided,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+,Generators -- General,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+
+
+EAp2-6. Energy Use Summary
+
+,,Process Subtotal [GJ],Total Energy Use [GJ]
+,Electricity,230.63,475.54
+,Natural Gas,0.00,0.00
+,Additional,0.00,0.00
+,Total,230.63,475.54
+
+
+EAp2-7. Energy Cost Summary
+
+,,Process Subtotal [$],Total Energy Cost [$]
+,Electricity,0.00,
+,Natural Gas,0.00,
+,Additional,0.00,
+,Total,0.00,
+Process energy cost based on ratio of process to total energy.
+
+
+L-1. Renewable Energy Source Summary
+
+,,Rated Capacity [kW],Annual Energy Generated [GJ]
+,Photovoltaic,0.00,0.00
+,Wind,0.00,0.00
+
+
+EAp2-17a. Energy Use Intensity - Electricity
+
+,,Electricity [MJ/m2]
+,Interior Lighting (All),66.93
+,Space Heating,0.00
+,Space Cooling,0.00
+,Fans (All),0.00
+,Service Water Heating,0.00
+,Receptacle Equipment,63.07
+,Miscellaneous (All),130.05
+,Subtotal,130.05
+
+
+EAp2-17b. Energy Use Intensity - Natural Gas
+
+,,Natural Gas [MJ/m2]
+,Space Heating,0.00
+,Service Water Heating,0.00
+,Miscellaneous (All),0.00
+,Subtotal,0.00
+
+
+EAp2-17c. Energy Use Intensity - Additional
+
+,,Additional [MJ/m2]
+,Subtotal,0.00
+,Miscellaneous,0.00
+
+
+EAp2-18. End Use Percentage
+
+,,Percent [%]
+,Interior Lighting (All),51.47
+,Space Heating,0.00
+,Space Cooling,0.00
+,Fans (All),0.00
+,Service Water Heating,0.00
+,Receptacle Equipment,48.50
+,Miscellaneous,0.03
+
+
+Schedules-Equivalent Full Load Hours (Schedule Type=Fraction)
+
+,,Equivalent Full Load Hours of Operation Per Year [hr],Hours > 1% [hr]
+,ALWAYS_ON,8760.,8760.
+,OCCUPANCY_SCHEDULE,3500.,8760.
+,LIGHTING_SCHEDULE,3719.,8760.
+,EQUIPMENT_SCHEDULE,4380.,8760.
+,HEATING_AVAILABILITY,8760.,8760.
+
+
+Schedules-SetPoints (Schedule Type=Temperature)
+
+,,First Object Used,Month Assumed,11am First Wednesday [C],Days with Same 11am Value,11pm First Wednesday [C],Days with Same 11pm Value
+,HEATING_SETPOINT_SCHEDULE,DUAL_SETPOINT_F1,January,21.00,365,18.00,365
+,COOLING_SETPOINT_SCHEDULE,DUAL_SETPOINT_F1,July,26.00,365,26.00,365
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Annual CO2 Resilience Summary
+FOR:,Entire Facility
+CO2 Level Hours
+
+,,Safe (<= 1000 ppm) [hr],Caution (> 1000, <= 5000 ppm) [hr],Hazard (> 5000 ppm) [hr]
+,None,,,
+
+
+CO2 Level OccupantHours
+
+,,Safe (<= 1000 ppm) [hr],Caution (> 1000, <= 5000 ppm) [hr],Hazard (> 5000 ppm) [hr]
+,None,,,
+
+
+CO2 Level OccupiedHours
+
+,,Safe (<= 1000 ppm) [hr],Caution (> 1000, <= 5000 ppm) [hr],Hazard (> 5000 ppm) [hr]
+,None,,,
+
+
+----------------------------------------------------------------------------------------------------
+REPORT:,Annual Visual Resilience Summary
+FOR:,Entire Facility
+Illuminance Level Hours
+
+,,A Bit Dark (<= 100 lux) [hr],Dim (> 100, <= 300 lux) [hr],Adequate (> 300, <= 500 lux) [hr],Bright (>500 lux) [hr]
+,None,,,,
+
+
+Illuminance Level OccupantHours
+
+,,A Bit Dark (<= 100 lux) [hr],Dim (> 100, <= 300 lux) [hr],Adequate (> 300, <= 500 lux) [hr],Bright (>500 lux) [hr]
+,None,,,,
+
+
+Illuminance Level OccupiedHours
+
+,,A Bit Dark (<= 100 lux) [hr],Dim (> 100, <= 300 lux) [hr],Adequate (> 300, <= 500 lux) [hr],Bright (>500 lux) [hr]
+,None,,,,
+
+

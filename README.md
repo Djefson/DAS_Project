@@ -6,7 +6,7 @@
  
                          
 
-# eppd
+# EPPD : stands for EnergyPlus Post-Processing and Data analysis.
 
 An open-source Python library for programmatic manipulation of EnergyPlus IDF files, concurrent execution of multiple EnergyPlus simulations, and processing simulation outputs.
 
@@ -23,10 +23,6 @@ The library loads EnergyPlus IDF models into a pandas MultiIndex Series and retu
 - LLM-assisted workflow generation
 
 ---
-
-## Tutorials
-
-Download the [examples] folder to run sample scripts. The whole folder is needed because the scripts reference IDF files in the `refbld/` subfolder.
 
 ## Installation
 
@@ -69,6 +65,16 @@ A single import exposes everything needed for a full simulation workflow:
 | **Systems** | `createsys`, `PlantConfig`, `pltsys`, `dhwsys` |
 | **Simulation** | `run_batch`, `setup_param_db`, `run_parametric`, `runs_to_parquet` |
 | **Post-processing** | `read_xml`, `read_eso`, `get_batch_xml`, `get_batch_eso` |
+
+
+##     Name	Full text /     meaning	Purpose
+
+Eidx	Energy Index : 	      Used to identify and access EnergyPlus model parameters, such as lighting power density (LPD) and equipment power density (EPD).
+
+Sobj	Simulation Object :   Refers to an object representing simulation data or settings.
+
+read_eso : 	                  Read EnergyPlus ESO (EnergyPlus Simulation Output) file	Reads and parses EnergyPlus simulation output into a Pandas DataFrame.
+
 
 ---
 
@@ -139,6 +145,21 @@ Air distribution options: `cv`, `vavhw`, `vavel`, `fcu`, `cb`, `ahp`, `whp`, `vr
 Baseboard options: `_bhw` or `_bel` to add a hot water or electric baseboard.
 
 ---
+## Simulation Scenarios
+
+DAS_Project EnergyPlus simulations, the scenario names mean:
+
+1. Baseline – Reference Building Scenario. The original building model with its standard lighting and electrical equipment settings.
+
+2. LPD_reduced – Lighting Power Density Reduced by 20%. The original lighting power density is multiplied by 0.8 (an 80% remaining level).
+
+3. EPD_1WSF – Equipment Power Density set to 1 Watt per Square Foot (W/ft²). This converts to approximately 10.764 W/m².
+
+Abbreviations:
+- LPD = Lighting Power Density.
+- EPD = Equipment Power Density.
+- WSF = Watt per Square Foot (W/ft²).
+
 
 ### 3. Batch Simulation
 
@@ -185,7 +206,6 @@ plt.show()
 ```
 
 ---
-
 
 ### 5. Parametric Study
 
@@ -243,16 +263,80 @@ Once set up, Claude will understand eppd's API and can generate complete simulat
 
 ---
 
+## Run all three EnergyPlus simulations 
+
+1. ## Activate your project environment
+
+cd ~/Desktop/DAS_Project
+
+source .venv/bin/activate
+
+export PYTHONPATH="$PWD"
+
+
+Check that EnergyPlus is available:
+
+/Applications/EnergyPlus-26-1-0/energyplus --version
+
+
+2. ## Run all three simulations
+
+python skills/eppd-modeler/scripts/case_template.py
+
+
+## Visualzations
+
+
+cd ~/Desktop/DAS_Project
+
+source .venv/bin/activate
+export PYTHONPATH="$PWD"
+
+python visualize_reference_plots.py \
+    --data-dir results \
+    --eso-dir . \
+    --output-dir visualizations/reference_plots
+
+
+# **OSM-Building-Modeler**
+
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+# **Run OSM Simulations**
+
+mkdir -p skills/osm-building-modeler/output/energyplus_visualization_run
+
+/Applications/EnergyPlus-26-1-0/energyplus \
+  -w skills/eppd-modeler/export/SWE_VG_Dalsjofors.025361_TMYx.2011-2025.epw \
+  -d skills/osm-building-modeler/output/energyplus_visualization_run \
+  skills/osm-building-modeler/output/Swedish_Apartment_Building.idf
+
+------------------------------------------------------------------------
+
+## Running OSM Generator
+
+
+cd ~/Desktop/DAS_Project
+source .venv/bin/activate
+
+PYTHONPATH="$PWD" python \
+skills/osm-building-modeler/generate_osm_building.py
+
+------------------------------------------------------------------------
+
+# **Generating Plots & Figures**
+
+PYTHONPATH="$PWD" python \
+skills/osm-building-modeler/scripts/visualize_energyplus_results.py \
+  --sql skills/osm-building-modeler/output/energyplus_visualization_run/eplusout.sql \
+  --metadata skills/osm-building-modeler/output/building_metadata.json \
+  --output-dir visualizations/energyplus_results
+
+-------------------------------------------------------------------------
+
 ## Edited and Improved by
 
    Joseph NISHIMWE
    Email: joseph.nishimwe20@gmail.com
    M.Sc in informatics / Assistant Researcher Department of Information Technology
    University of Borås / Sweden
-   
----
-
-
-
-
-

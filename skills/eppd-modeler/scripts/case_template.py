@@ -13,7 +13,7 @@ weadir = (
     / "skills"
     / "eppd-modeler"
     / "export"
-    / "DEU_BW_Stuttgart.AP.107380_TMYx_fixed.epw"
+    / "SWE_VG_Dalsjofors.025361_TMYx.2011-2025.epw"
 ).resolve()
 
 # Input IDF model
@@ -22,7 +22,7 @@ idf_path = (
     / "skills"
     / "eppd-modeler"
     / "export"
-    / "Geometry.idf"
+    / "Boras DAS FILE.idf"
 ).resolve()
 
 # Verify input files exist before running

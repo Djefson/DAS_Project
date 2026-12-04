@@ -1,0 +1,5 @@
+EnergyPlus Starting
+EnergyPlus, Version 26.1.0-6f2e40d102, YMD=2026.11.25 11:56
+**FATAL:Errors occurred on processing input file. Preceding condition(s) cause termination.
+EnergyPlus Run Time=00hr 00min  0.08sec
+Program terminated: EnergyPlus Terminated--Error(s) Detected.

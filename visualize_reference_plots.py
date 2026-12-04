@@ -202,7 +202,7 @@ def box_plot(df: pd.DataFrame, cols: list[str],
         data,
         patch_artist=True,
         showfliers=False,
-        tick_labels=[c.replace(" [", "\n[")[:38] for c in chosen],
+        labels=[c.replace(" [", "\n[")[:38] for c in chosen],
     )
 
     colors = list(SYSTEM_PALETTE.values())
@@ -577,44 +577,352 @@ def monthly_prediction_plot(df: pd.DataFrame, output_dir: Path,
     return 1
 
 
+
+
+# ------------------------------------------------------------
+# 8. EnergyPlus ESO scenario comparisons
+# ------------------------------------------------------------
+
+SCENARIOS = {
+    "baseline": "Baseline",
+    "lpd_reduced": "Lighting -20%",
+    "epd_1wsf": "Equipment 1 W/sqft",
+}
+
+METER_VARIABLE = "DistrictHeatingWater:Facility"
+TEMPERATURE_VARIABLE = "Zone Mean Radiant Temperature"
+JOULES_PER_KWH = 3_600_000.0
+
+
+def load_scenario_data(eso_dir: Path):
+    """
+    Read hourly ESO outputs for the three EnergyPlus scenarios.
+
+    The ESO parser returns a DataFrame with MultiIndex columns:
+    (variable, zone). The district-heating meter has an empty zone name.
+    """
+    try:
+        from eppd.postprocess import read_eso
+    except ImportError as exc:
+        raise RuntimeError(
+            "Could not import read_eso from eppd.postprocess. "
+            "Run this script from the DAS_Project directory with "
+            "PYTHONPATH set to the project root."
+        ) from exc
+
+    heating = {}
+    temperatures = {}
+
+    for scenario, label in SCENARIOS.items():
+        eso_path = eso_dir / f"{scenario}.eso"
+
+        if not eso_path.is_file():
+            print(f"[SKIP] Missing ESO file: {eso_path}")
+            continue
+
+        try:
+            # The parser's year is used only to construct a calendar index.
+            # 2011 is a non-leap reference year; it is not a claim about
+            # the actual historical date represented by a TMY weather file.
+            df = read_eso(eso_path, year=2011)
+        except Exception as exc:
+            print(f"[ERROR] Could not parse {eso_path}: {exc}")
+            continue
+
+        if not isinstance(df.columns, pd.MultiIndex):
+            print(
+                f"[SKIP] {scenario}: expected MultiIndex ESO columns, "
+                "but received a different column format."
+            )
+            continue
+
+        variables = df.columns.get_level_values("variable")
+
+        meter_cols = [
+            col for col in df.columns
+            if col[0] == METER_VARIABLE
+        ]
+        temp_cols = [
+            col for col in df.columns
+            if col[0] == TEMPERATURE_VARIABLE
+        ]
+
+        if not meter_cols:
+            print(f"[SKIP] {scenario}: {METER_VARIABLE!r} not found.")
+            continue
+        if not temp_cols:
+            print(f"[SKIP] {scenario}: {TEMPERATURE_VARIABLE!r} not found.")
+            continue
+
+        meter = pd.to_numeric(df[meter_cols[0]], errors="coerce").dropna()
+        radiant = pd.to_numeric(df[temp_cols[0]], errors="coerce").dropna()
+
+        if meter.empty or radiant.empty:
+            print(f"[SKIP] {scenario}: selected ESO series is empty.")
+            continue
+
+        # The hourly meter output is joules per reporting interval.
+        # For 1-hour intervals, kWh per interval is numerically equal
+        # to interval-average kW.
+        meter_kwh = meter / JOULES_PER_KWH
+        meter_kwh.name = label
+        radiant.name = label
+
+        heating[scenario] = meter_kwh
+        temperatures[scenario] = radiant
+
+        print(
+            f"[ESO] {scenario}: {len(df):,} rows; "
+            f"annual district heating={meter_kwh.sum():,.2f} kWh; "
+            f"peak hourly-average demand={meter_kwh.max():.3f} kW"
+        )
+
+    return heating, temperatures
+
+
+def scenario_annual_energy(heating: dict, output_dir: Path) -> int:
+    if not heating:
+        return 0
+
+    labels = [SCENARIOS[key] for key in heating]
+    totals = [float(series.sum()) for series in heating.values()]
+
+    fig, ax = plt.subplots()
+    bars = ax.bar(labels, totals)
+    ax.bar_label(bars, fmt="%.0f", padding=3)
+    ax.set_ylabel("Annual district heating (kWh)")
+    ax.set_title("Annual district heating by scenario")
+    ax.tick_params(axis="x", labelrotation=12)
+
+    save_plot(fig, output_dir, "Scenario_Annual_District_Heating")
+    return 1
+
+
+def scenario_monthly_energy(heating: dict, output_dir: Path) -> int:
+    if not heating:
+        return 0
+
+    fig, ax = plt.subplots()
+    month_labels = [
+        "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+        "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+    ]
+
+    for series in heating.values():
+        monthly = series.groupby(series.index.month).sum().reindex(
+            range(1, 13), fill_value=0
+        )
+        ax.plot(
+            month_labels, monthly.to_numpy(),
+            marker="o", linewidth=2, label=series.name,
+        )
+
+    ax.set_ylabel("District heating (kWh)")
+    ax.set_title("Monthly district heating by scenario")
+    ax.legend()
+    ax.tick_params(axis="x", labelrotation=0)
+
+    save_plot(fig, output_dir, "Scenario_Monthly_District_Heating")
+    return 1
+
+
+def scenario_peak_demand(heating: dict, output_dir: Path) -> int:
+    if not heating:
+        return 0
+
+    labels = [series.name for series in heating.values()]
+    peaks = [float(series.max()) for series in heating.values()]
+
+    fig, ax = plt.subplots()
+    bars = ax.bar(labels, peaks)
+    ax.bar_label(bars, fmt="%.3f", padding=3)
+    ax.set_ylabel("Peak hourly-average district-heating demand (kW)")
+    ax.set_title("Peak hourly-average district-heating demand")
+    ax.tick_params(axis="x", labelrotation=12)
+
+    save_plot(fig, output_dir, "Scenario_Peak_Hourly_Average_Demand")
+    return 1
+
+
+def scenario_hourly_profile(heating: dict, output_dir: Path) -> int:
+    if not heating:
+        return 0
+
+    fig, ax = plt.subplots()
+    plotted = False
+
+    for series in heating.values():
+        profile = series.iloc[:168]
+        if profile.empty:
+            continue
+        ax.plot(
+            np.arange(len(profile)),
+            profile.to_numpy(),
+            linewidth=1.5,
+            label=series.name,
+        )
+        plotted = True
+
+    if not plotted:
+        plt.close(fig)
+        return 0
+
+    ax.set_xlabel("Hour from start of simulation")
+    ax.set_ylabel("Hourly-average district-heating demand (kW)")
+    ax.set_title("First 168 hours: district-heating demand")
+    ax.legend()
+
+    save_plot(fig, output_dir, "Scenario_First_Week_Hourly_Profile")
+    return 1
+
+
+def scenario_radiant_temperature(
+    temperatures: dict, output_dir: Path
+) -> int:
+    if not temperatures:
+        return 0
+
+    fig, ax = plt.subplots()
+    plotted = False
+
+    for series in temperatures.values():
+        daily = series.resample("D").mean().dropna()
+        if daily.empty:
+            continue
+        ax.plot(
+            daily.index,
+            daily.to_numpy(),
+            linewidth=1.2,
+            label=series.name,
+        )
+        plotted = True
+
+    if not plotted:
+        plt.close(fig)
+        return 0
+
+    ax.set_xlabel("Simulation calendar date (reference year 2011)")
+    ax.set_ylabel("Mean radiant temperature (°C)")
+    ax.set_title("Daily mean zone radiant temperature by scenario")
+    ax.legend()
+    ax.xaxis.set_major_locator(mdates.MonthLocator())
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b"))
+
+    save_plot(fig, output_dir, "Scenario_Daily_Mean_Radiant_Temperature")
+    return 1
+
+
+def scenario_summary(heating: dict, output_dir: Path) -> int:
+    """Save a CSV summary of annual, average, and peak heating demand."""
+    if not heating:
+        return 0
+
+    rows = []
+    for key, series in heating.items():
+        rows.append({
+            "scenario": key,
+            "label": SCENARIOS[key],
+            "annual_district_heating_kWh": float(series.sum()),
+            "average_hourly_demand_kW": float(series.mean()),
+            "peak_hourly_average_demand_kW": float(series.max()),
+            "peak_timestamp_reference_calendar": (
+                str(series.idxmax()) if len(series) else ""
+            ),
+        })
+
+    output_dir.mkdir(parents=True, exist_ok=True)
+    summary_path = output_dir / "scenario_summary.csv"
+    pd.DataFrame(rows).to_csv(summary_path, index=False)
+    print(f"[SAVED] {summary_path}")
+    return 0
+
+
+def generate_scenario_visualizations(
+    eso_dir: Path, output_dir: Path
+) -> int:
+    """Generate scenario-comparison plots directly from ESO files."""
+    heating, temperatures = load_scenario_data(eso_dir)
+
+    if not heating:
+        print(
+            "[INFO] No scenario plots generated. Check that baseline.eso, "
+            "lpd_reduced.eso and epd_1wsf.eso exist in --eso-dir."
+        )
+        return 0
+
+    plot_functions = [
+        lambda: scenario_annual_energy(heating, output_dir),
+        lambda: scenario_monthly_energy(heating, output_dir),
+        lambda: scenario_peak_demand(heating, output_dir),
+        lambda: scenario_hourly_profile(heating, output_dir),
+        lambda: scenario_radiant_temperature(temperatures, output_dir),
+        lambda: scenario_summary(heating, output_dir),
+    ]
+
+    count = 0
+    for function in plot_functions:
+        try:
+            count += function()
+        except Exception as exc:
+            print(f"[WARNING] Scenario plot could not be generated: {exc}")
+
+    return count
+
+
 # ------------------------------------------------------------
 # Main program
 # ------------------------------------------------------------
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Generate reference-style plots from simulation CSV data."
+        description=(
+            "Generate reference-style plots from CSV files and "
+            "EnergyPlus ESO scenario outputs."
+        )
     )
     parser.add_argument(
         "--data-dir", type=Path, default=Path("results"),
         help="Directory containing EnergyPlus or analysis CSV files.",
     )
     parser.add_argument(
+        "--eso-dir", type=Path, default=Path("."),
+        help=(
+            "Directory containing baseline.eso, lpd_reduced.eso "
+            "and epd_1wsf.eso. Defaults to the current directory."
+        ),
+    )
+    parser.add_argument(
         "--output-dir", type=Path,
         default=Path("visualizations/reference_plots"),
-        help="Directory where plots will be saved.",
+        help="Directory where all plots and the scenario summary are saved.",
     )
     args = parser.parse_args()
 
-    if not args.data_dir.exists():
-        raise SystemExit(f"Data directory does not exist: {args.data_dir}")
-
     args.output_dir.mkdir(parents=True, exist_ok=True)
-
-    csv_files = sorted(args.data_dir.rglob("eplusout.csv"))
-    if not csv_files:
-        csv_files = sorted(args.data_dir.rglob("*.csv"))
-
-    if not csv_files:
-        raise SystemExit(
-            f"No CSV files found in {args.data_dir.resolve()}. "
-            "Run EnergyPlus with --readvars first."
-        )
-
     total_plots = 0
 
+    # --------------------------------------------------------
+    # Original CSV-based visualizations
+    # --------------------------------------------------------
+    csv_files = []
+    if args.data_dir.exists():
+        csv_files = sorted(args.data_dir.rglob("eplusout.csv"))
+        if not csv_files:
+            csv_files = sorted(args.data_dir.rglob("*.csv"))
+    else:
+        print(
+            f"[INFO] CSV data directory not found: {args.data_dir}. "
+            "Skipping CSV visualizations and continuing with ESO files."
+        )
+
+    if not csv_files:
+        print(
+            f"[INFO] No CSV files found under {args.data_dir}. "
+            "Skipping CSV visualizations."
+        )
+
     for path in csv_files:
-        source = slug(path.parent.name or path.stem)
+        source_name = slug(path.parent.name or path.stem)
 
         try:
             df = read_csv(path)
@@ -633,22 +941,29 @@ def main() -> None:
             print("[SKIP] No numeric columns found.")
             continue
 
-        # Generate plots supported by this dataset.
         plot_functions = [
-            lambda: box_plot(df, cols, args.output_dir, source),
-            lambda: energy_heatmap(df, cols, args.output_dir, source),
-            lambda: scatter_plot(df, cols, args.output_dir, source),
-            lambda: weekday_area_plot(df, cols, args.output_dir, source),
-            lambda: correlation_heatmap(df, cols, args.output_dir, source),
-            lambda: prediction_plots(df, args.output_dir, source),
-            lambda: monthly_prediction_plot(df, args.output_dir, source),
+            lambda: box_plot(df, cols, args.output_dir, source_name),
+            lambda: energy_heatmap(df, cols, args.output_dir, source_name),
+            lambda: scatter_plot(df, cols, args.output_dir, source_name),
+            lambda: weekday_area_plot(df, cols, args.output_dir, source_name),
+            lambda: correlation_heatmap(df, cols, args.output_dir, source_name),
+            lambda: prediction_plots(df, args.output_dir, source_name),
+            lambda: monthly_prediction_plot(df, args.output_dir, source_name),
         ]
 
         for function in plot_functions:
             try:
                 total_plots += function()
             except Exception as exc:
-                print(f"[WARNING] A plot could not be generated: {exc}")
+                print(f"[WARNING] A CSV plot could not be generated: {exc}")
+
+    # --------------------------------------------------------
+    # ESO-based scenario comparison visualizations
+    # --------------------------------------------------------
+    scenario_output_dir = args.output_dir / "scenario_comparison"
+    total_plots += generate_scenario_visualizations(
+        args.eso_dir, scenario_output_dir
+    )
 
     print(
         f"\nFinished. Generated {total_plots} plot(s).\n"

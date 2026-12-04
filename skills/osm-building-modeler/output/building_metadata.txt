@@ -1,0 +1,48 @@
+OPENSTREETMAP TO ENERGYPLUS BUILDING METADATA
+=======================================================
+
+Address: Fjällgatan 32, 504 61 Borås, Sweden
+Latitude: 57.7215884
+Longitude: 12.9050223
+UTM EPSG: 32633
+
+OPENSTREETMAP INFORMATION
+-------------------------------------------------------
+Building type: apartments
+OSM height tag: 31.5
+OSM building:levels: Not available
+OSM building:material: Not available
+OSM building:use: Not available
+Distance from address: 0.00 m
+
+MODEL GEOMETRY
+-------------------------------------------------------
+Footprint area: 365.66 m2
+Number of floors: 10
+Total building height: 31.50 m
+Floor height: 3.15 m
+Estimated total floor area: 3656.60 m2
+Floor estimate source: Estimated from OSM height
+Height estimate source: OSM height tag
+
+ENERGYPLUS MODEL
+-------------------------------------------------------
+EnergyPlus version: 26.1
+IDF file: Swedish_Apartment_Building.idf
+Thermal zones: 10
+Walls: Generated from OSM footprint
+Ground floor: Ground boundary condition
+Intermediate floors: Interzone surface boundaries
+Roof: Outdoors boundary condition
+
+MODELLING LIMITATIONS
+-------------------------------------------------------
+1. Construction properties are placeholders.
+2. No windows or glazing have been generated.
+3. No occupancy or internal gains have been added.
+4. No HVAC or ventilation systems have been added.
+5. No measured building dimensions have been verified.
+6. No calibration has been performed.
+
+The model must be developed further before it is used
+for realistic building energy calibration.
