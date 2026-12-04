@@ -45,3 +45,7 @@ eplusout.csv
 
 # Generated visualization and temporary simulation directories
 visualizations/energyplus_results/
+
+# Large uncompressed EnergyPlus hourly exports
+visualizations/energyplus_results/energyplus_hourly_variables.csv
+visualizations/energyplus_results/energyplus_hourly_long.csv
