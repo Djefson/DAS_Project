@@ -333,7 +333,7 @@ skills/osm-building-modeler/scripts/visualize_energyplus_results.py \
   --output-dir visualizations/energyplus_results
 
 # **Week and Day Area Plot**
-<img width="771" height="522" alt="Screenshot 2026-12-04<img width="1078" height="547" alt="Screenshot 2026-12-04 at 21 54 59" src="https://github.com/user-attachments/assets/2937cdc1-0d27-43b2-82a0-a515b7d0f66f" />
+<img width="1078" height="547" alt="Screenshot 2026-12-04 at 21 54 59" src="https://github.com/user-attachments/assets/2937cdc1-0d27-43b2-82a0-a515b7d0f66f" />
 # **Heatmap Correlations Plot**
 <img width="935" height="776" alt="Screenshot 2026-12-04 at 21 53 54" src="https://github.com/user-attachments/assets/f22d55ba-9e93-4f7f-af7d-2e3c20e1f3ed" />
 # **Monthly Energy by Meter**
