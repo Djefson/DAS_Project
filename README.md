@@ -352,6 +352,16 @@ skills/osm-building-modeler/scripts/visualize_energyplus_results.py \
 
 <img width="1429" height="774" alt="Screenshot 2026-12-04 at 21 51 38" src="https://github.com/user-attachments/assets/2148a9b4-a677-4fa1-a276-e38d266727b2" />
 
+## Fjallgatan 32 building footprints
+
+
+<img width="1423" height="506" alt="Screenshot 2026-12-05 at 15 17 33" src="https://github.com/user-attachments/assets/018d9a80-e727-4b0f-a101-d93e95b4d80f" />
+
+## Boras buildings footprints
+
+<img width="1413" height="515" alt="Screenshot 2026-12-05 at 15 22 10" src="https://github.com/user-attachments/assets/6758c451-7ed6-4db7-b32b-dd83af7a30a7" />
+
+
 -------------------------------------------------------------------------
 
 ## Edited and Improved by
