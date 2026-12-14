@@ -783,22 +783,3 @@ The DAS_Project brings together several complementary areas of research and deve
 
 The overall objective is to develop a reproducible and extensible environment for investigating building energy performance and supporting data-driven analysis of district heating networks.
 
----
-
-<div align="center">
-
-# 🌱 Turning Building Data into Energy Insights
-
-**DAS_Project**
-
-*Building Simulation · Geospatial Intelligence · Data Analytics · Energy Research*
-
-<br/>
-
-⭐ **If you find this project interesting, consider starring the repository and following its development.**
-
-<br/>
-
-[⬆️ Back to Top](#-data-analytics-for-peak-load-stabilization-in-district-heating-networks-das)
-
-</div>
