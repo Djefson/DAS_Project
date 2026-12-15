@@ -12,7 +12,7 @@
 [![EnergyPlus](https://img.shields.io/badge/EnergyPlus-26.1-FF6F00?style=for-the-badge)](https://energyplus.net/)
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-Geospatial-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white)](https://www.openstreetmap.org/)
-[![License](https://img.shields.io/badge/License-See%20Repository-blue?style=for-the-badge)](LICENSE)
+
 
 <br/>
 
